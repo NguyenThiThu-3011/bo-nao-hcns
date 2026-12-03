@@ -77,3 +77,6 @@ tags: [nhat-ky]
 - ⚠️ Thay đổi ghi nhận: Luật PCCC 2001, NĐ 136/2020, NĐ 50/2024, NĐ 83/2017 hết hiệu lực từ 01/7/2025; thủ tục giấy phép lao động gộp bước chấp thuận nhu cầu (NĐ 219); cơ quan môi trường nay là Bộ Nông nghiệp và Môi trường.
 - ⏰ Mốc: 15/6 và 15/12 báo cáo PCCC (PC04); 01/7/2027 lắp thiết bị truyền tin báo cháy.
 - Khoảng trống: Luật BVMT 72/2020, nghị định xử phạt môi trường và hóa chất, văn bản hướng dẫn Luật ATVSLĐ, TT 36/2025/TT-BCA.
+
+## [2026-12-03] query | Đã học hết các văn bản PCCC, ATVSLĐ, môi trường, lao động nước ngoài chưa?
+- Trả lời: chưa hết. Đã đọc kỹ các điều áp dụng cho doanh nghiệp; còn bỏ biểu mẫu, phụ lục, phần dành cho cơ quan nhà nước; môi trường mới đọc một phần; còn thiếu văn bản hướng dẫn. Không lưu trang mới (thông tin đã có ở dòng "Phạm vi đọc" từng trang tóm tắt).
