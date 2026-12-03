@@ -85,3 +85,11 @@ tags: [nhat-ky]
 - Thu cung cấp thông tin: phường Đào Viên (Bắc Ninh); nước thải chỉ sinh hoạt, đấu nối khu công nghiệp.
 - Kết luận: vùng lương II (NĐ 399/2026 Phụ lục mục 11); không phải quan trắc nước thải (NĐ 08/2022 Điều 97 khoản 2); vẫn phải quan trắc môi trường lao động, quản lý chất thải nguy hại.
 - Sửa: [[nguyen-thi-thu]], [[bao-ve-moi-truong]] (thêm mục 4 "Áp dụng cho công ty Thu"), [[nghi-dinh-399-2026-nd-cp]], [[tien-luong-va-lam-them-gio]], [[lich-nghia-vu-hcns]]. Không tạo trang mới.
+
+## [2026-12-03] ingest | Giấy phép môi trường Công ty TNHH Piusys (2023)
+- Thu gửi file GPMT_PIUSYS.pdf (scan 14 trang) và hỏi có phải quan trắc khí thải không. OCR tiếng Việt; trang bảng khí thải xem bằng ảnh.
+- Nguồn mới trong `raw/`: `giay-phep-moi-truong-piusys-2023.pdf`.
+- Tạo tóm tắt nguồn: [[giay-phep-moi-truong-piusys-2023]].
+- Sửa: [[bao-ve-moi-truong]] (viết lại mục 4 cho công ty Thu + phân tích quan trắc khí thải), [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]] (thêm Phụ lục II, XXIX, tần suất Điều 98 khoản 4), [[nguyen-thi-thu]], [[lich-nghia-vu-hcns]], [[index]], [[tong-quan]].
+- Kết luận: không quan trắc khí thải tự động (giấy phép ghi rõ). Quan trắc định kỳ: giấy phép ghi "theo báo cáo đề xuất cấp GPMT"; theo NĐ 08 hiện hành không bắt buộc với cơ sở ngoài Phụ lục II xả dưới 50.000 m³/h (nhận định, cần xem báo cáo đề xuất).
+- ⚠️ Khác thông tin ban đầu: ngoài nước thải sinh hoạt còn nước rửa bồn trộn (xử lý như CTNH). ⚠️ Cơ quan cấp phép (UBND thị xã Quế Võ) không còn sau sắp xếp 2025 — chưa rõ cơ quan quản lý mới.

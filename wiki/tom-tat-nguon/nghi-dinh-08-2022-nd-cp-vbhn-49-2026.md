@@ -45,8 +45,13 @@ tags: [moi-truong, ehs, chat-thai-nguy-hai, quan-trac, nghi-dinh]
 > ⚠️ THAY ĐỔI: Từ 2025–2026, cơ quan quản lý đổi tên thành **Bộ Nông nghiệp và Môi trường**; nhiều chỗ "cấp huyện" đổi thành **cấp xã**; Phụ lục XXVIII (đối tượng quan trắc nước thải) **đã thay bởi NĐ 48/2026**. Tài liệu môi trường cũ của công ty có thể còn ghi tên cũ.
 - Mình **chưa đọc** quy định về **báo cáo công tác bảo vệ môi trường hằng năm** (hạn nộp, mẫu). Nội dung này nằm ở Luật BVMT và Thông tư hướng dẫn, wiki chưa có. Mình không ghi hạn để tránh sai.
 
+## Ghi chú thêm (phần phụ lục đã tra)
+- **Phụ lục XXIX STT 9**: cơ sở không thuộc Phụ lục II chỉ phải quan trắc bụi, khí thải **định kỳ** khi tổng lưu lượng **từ 50.000 m³/giờ**; không phải quan trắc tự động (nguồn: nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf, Phụ lục XXIX).
+- **Phụ lục II** (thay bởi NĐ 48/2026): 18 loại hình có nguy cơ ô nhiễm. Có "hóa chất vô cơ cơ bản", phân bón, thuốc bảo vệ thực vật; **không có** sản xuất polyme hữu cơ như Polyurethane (đọc lướt; nhận định của Claude).
+- Tần suất quan trắc khí thải định kỳ (Điều 98 khoản 4): cơ sở hoạt động liên tục có đánh giá tác động môi trường 3 tháng/lần (kim loại nặng, hữu cơ 6 tháng/lần); không có đánh giá tác động môi trường **6 tháng/lần** (kim loại nặng, hữu cơ 1 năm/lần).
+
 ## Câu hỏi mở
-- Nhà máy của Thu đã có **giấy phép môi trường** chưa, do ai cấp, hiệu lực đến khi nào?
+- ~~Nhà máy của Thu đã có giấy phép môi trường chưa?~~ → Có: [[giay-phep-moi-truong-piusys-2023]].
 - Nước thải có đấu nối vào trạm xử lý của khu công nghiệp không? Có ống khói, hệ thống xử lý khí thải không?
 
 ## Liên quan

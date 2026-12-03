@@ -20,6 +20,7 @@ nguon:
   - raw/nghi-dinh-105-2025-nd-cp.pdf
   - raw/nghi-dinh-106-2025-nd-cp.pdf
   - raw/nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf
+  - raw/giay-phep-moi-truong-piusys-2023.pdf
 tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat, pccc, atvsld, moi-truong]
 ---
 # Lịch nghĩa vụ HCNS: phải làm gì – hạn khi nào – căn cứ
@@ -57,6 +58,8 @@ tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat, pccc, atvsld, moi-truo
 | 🔥 **Thiết bị truyền tin báo cháy** kết nối Cơ sở dữ liệu PCCC | **Chậm nhất 01/7/2027** ⏰ | Luật PCCC và CNCH Điều 54 khoản 4 | Công ty 40–60 tr (NĐ 106 Điều 28 khoản 6) |
 | 🌿 **Quan trắc nước thải định kỳ** (nếu không đấu nối khu công nghiệp) — *công ty Thu: **không áp dụng**, vì chỉ có nước thải sinh hoạt đấu nối khu công nghiệp* | 3 tháng/lần (cơ sở có đánh giá tác động môi trường) hoặc 6 tháng/lần, theo giấy phép môi trường | NĐ 08/2022 Điều 97 khoản 3 | (nghị định xử phạt môi trường chưa nạp) |
 | 🌿 **Báo cáo lưu giữ chất thải nguy hại quá 1 năm** (nếu có) | Hằng năm | NĐ 08/2022 Điều 71 khoản 1 điểm c | — |
+| 🌿 **Quan trắc khí thải định kỳ** (công ty Thu: ống OK1, 12.000 m³/h) | Theo báo cáo đề xuất cấp GPMT; NĐ 08 hiện hành không bắt buộc dưới 50.000 m³/h — **cần kiểm tra lại** | GPMT Phụ lục 2; NĐ 08/2022 Điều 98, Phụ lục XXIX | — |
+| 🌿 **Nhật ký vận hành** hệ thống xử lý nước thải 5 m³/ngày và hệ thống than hoạt tính | Hằng ngày, thường xuyên | GPMT Phụ lục 1 mục B.3, Phụ lục 2 mục B | — |
 | 🌿 **Báo cáo công tác bảo vệ môi trường** | Hằng năm (hạn cụ thể chưa kiểm chứng) | Luật BVMT, thông tư (chưa nạp) | — |
 (nguồn: các văn bản và điều ghi trong bảng)
 
