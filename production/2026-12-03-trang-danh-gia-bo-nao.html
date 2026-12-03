@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bộ não – nguyễn thị thu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ấm, gọn, như một phiếu đánh giá cá nhân
+   IDEA: tấm "bản đồ não" — các vùng sáng dần theo mức hiểu
+   PICTURE: vòng đo lớn hiển thị phần trăm, cạnh danh sách mảng
+   COLOUR and TYPE: nền trắng, xanh lá đậm làm chủ, vàng nhấn; Be Vietnam Pro
+   LAYOUT: tên trang trên cùng, vòng đo + bảng mức độ, rồi phần thiếu và việc tiếp theo */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10140f);--ink:light-dark(#18201a,#e9efe8);--mut:light-dark(#5b665d,#a6b2a7);--main:light-dark(#1f5d3a,#6fcf97);--soft:light-dark(#e8f1ea,#1c2a20);--acc:#f2b705;--line:light-dark(#dfe6e0,#2a362d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1100px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 6px;text-wrap:balance;font-weight:800}
+h2{font-size:24px;line-height:1.2;margin:0 0 14px}
+.sub{color:var(--mut);margin:0}
+.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:28px}
+.gauge{position:relative;aspect-ratio:1;max-width:300px;width:100%}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge .num{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.gauge b{font-size:clamp(44px,9vw,64px);line-height:1;color:var(--main)}
+.gauge span{color:var(--mut);font-size:14px}
+.arc{transition:stroke-dashoffset 1.2s ease}
+@media(prefers-reduced-motion:reduce){.arc{transition:none}}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.tag{display:inline-block;white-space:nowrap;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
+.l0{background:var(--line);color:var(--mut)}.l1{background:#fde9a8;color:#5a4300}.l2{background:var(--soft);color:var(--main)}.l3{background:var(--main);color:var(--bg)}
+.dots{display:flex;gap:4px;margin-top:6px}.dots i{width:22px;height:6px;border-radius:3px;background:var(--line)}.dots i.on{background:var(--main)}
+.gap li,.next li{margin-bottom:10px}
+.next{counter-reset:n;list-style:none;padding:0;display:grid;gap:12px}
+.next li{counter-increment:n;background:var(--soft);border-radius:12px;padding:14px 16px 14px 56px;position:relative;margin:0}
+.next li::before{content:counter(n);position:absolute;left:16px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#2b2100;font-weight:800;display:grid;place-content:center}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:600px){.top{grid-template-columns:1fr}.gauge{max-width:220px;margin:0 auto}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut);font-size:13px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band">
+  <h1>Bộ não – nguyễn thị thu</h1>
+  <p class="sub">Claude tự đánh giá mức hiểu về chủ nhân bộ não. Trang không chứa thông tin riêng tư cụ thể.</p>
+
+  <div class="top">
+    <div class="gauge" aria-label="Mức hiểu ước tính 45 phần trăm">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="12"/>
+        <circle class="arc" id="arc" cx="60" cy="60" r="52" fill="none" stroke="var(--main)" stroke-width="12" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"/>
+      </svg>
+      <div class="num"><b>45%</b><span>mức hiểu ước tính</span></div>
+    </div>
+    <div>
+      <h2>1. Các mảng đã biết</h2>
+      <table class="stack">
+        <thead><tr><th>Mảng</th><th>Mức độ</th><th>Mô tả chung</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h2>2. Các mảng còn thiếu hoặc còn mờ</h2>
+  <ul class="gap">
+    <li><b>Sở thích, cuộc sống ngoài công việc</b>: gần như chưa biết gì.</li>
+    <li><b>Dự án kinh doanh phụ</b>: mới biết ý định, chưa rõ sản phẩm, khách hàng, tiến độ.</li>
+    <li><b>Kinh nghiệm và thế mạnh nghề nghiệp</b>: chưa rõ quá trình làm nghề, điểm mạnh, điểm muốn cải thiện.</li>
+    <li><b>Một ngày làm việc điển hình</b>: chưa rõ lịch, việc ưu tiên, việc hay bị dồn.</li>
+    <li><b>Đội nhóm và cách phối hợp</b>: chưa rõ quy mô phòng ban, ai hỗ trợ, ai cần báo cáo.</li>
+    <li><b>Cách học ưa thích</b>: mới biết thích ngắn gọn, tiết kiệm; chưa rõ thích đọc, nghe hay xem.</li>
+  </ul>
+</section>
+
+<section class="band">
+  <h2>3. Phần trăm ước tính hiểu bạn: 45%</h2>
+  <p>Hiểu khá chắc phần <b>công việc chuyên môn</b> và <b>cách muốn được hỗ trợ</b>. Phần <b>con người, sở thích, dự án riêng</b> còn rất mỏng. Con số là ước lượng của Claude, không phải phép đo.</p>
+</section>
+
+<section class="band">
+  <h2>4. Ba việc nên làm tiếp</h2>
+  <ol class="next">
+    <li><b>Kể về dự án kinh doanh phụ</b>: định bán gì, cho ai, đang ở bước nào, mong Claude giúp phần nào.</li>
+    <li><b>Mô tả một tuần làm việc điển hình</b>: việc lặp lại, việc tốn thời gian nhất, việc muốn giao cho máy.</li>
+    <li><b>Chia sẻ vài sở thích và cách học yêu thích</b>: để Claude chọn ví dụ, giọng văn và hình thức trình bày hợp hơn.</li>
+  </ol>
+  <p class="note">Trang do Claude tạo từ bộ não thứ hai của dự án.</p>
+</section>
+
+<script>
+{
+  const L=['Chưa có','Sơ sài','Khá','Đầy đủ'];
+  const data=[
+    ['Công việc',3,'Đã biết rõ vai trò, lĩnh vực phụ trách và các mảng pháp lý liên quan.'],
+    ['Cách làm việc',3,'Đã biết rõ cách muốn được hỗ trợ: làm trước, hỏi sau, luôn ghi nguồn.'],
+    ['Phong cách giao tiếp',3,'Đã biết cách xưng hô, giọng văn và hình thức trình bày ưa thích.'],
+    ['Bối cảnh nơi làm việc',2,'Đã biết loại hình doanh nghiệp và các yêu cầu tuân thủ chính.'],
+    ['Mục tiêu',2,'Đã biết mục tiêu ngắn hạn và hướng đi dài hạn, chưa rõ cách đo kết quả.'],
+    ['Công cụ đang dùng',2,'Đã biết các công cụ văn phòng và mạng xã hội thường dùng.'],
+    ['Dự án riêng',1,'Mới biết có ý định xây kênh bán hàng, chưa rõ chi tiết.'],
+    ['Đội nhóm, quan hệ công việc',1,'Mới biết nét chung về người phải phục vụ và làm việc cùng.'],
+    ['Cách học',1,'Mới biết thích ngắn gọn, tiết kiệm thời gian.'],
+    ['Sở thích',0,'Chưa có thông tin.']
+  ];
+  document.getElementById('rows').innerHTML=data.map(([m,l,d])=>
+    `<tr><td><b>${m}</b></td><td><span class="tag l${l}">${L[l]}</span><div class="dots">${[1,2,3].map(i=>`<i class="${i<=l?'on':''}"></i>`).join('')}</div></td><td>${d}</td></tr>`).join('');
+  const arc=document.getElementById('arc');
+  requestAnimationFrame(()=>{arc.style.strokeDashoffset=String(326.7*(1-0.45))});
+}
+</script>
+</body>
+</html>

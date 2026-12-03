@@ -99,3 +99,7 @@ tags: [nhat-ky]
 - Nguồn mới: `raw/bao-cao-de-xuat-gpmt-piusys-2023.pdf`. Tạo [[bao-cao-de-xuat-gpmt-piusys-2023]].
 - Kết luận: dự án không thuộc Phụ lục II NĐ 08; không thuộc đối tượng quan trắc chất thải tự động, liên tục, định kỳ → xác nhận không phải quan trắc khí thải định kỳ.
 - Sửa: [[bao-ve-moi-truong]], [[giay-phep-moi-truong-piusys-2023]], [[lich-nghia-vu-hcns]], [[nguyen-thi-thu]], [[index]], [[tong-quan]].
+
+## [2026-12-03] produce | Trang "Bộ não – nguyễn thị thu" (tự đánh giá mức hiểu người dùng)
+- File: `production/2026-12-03-trang-danh-gia-bo-nao.html`, đăng thành trang web riêng tư (Thu tự bật chia sẻ).
+- Nội dung: 10 mảng có chấm mức độ, mảng còn thiếu, ước tính 45%, 3 việc nên làm. Không chứa thông tin riêng tư cụ thể.
