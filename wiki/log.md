@@ -103,3 +103,6 @@ tags: [nhat-ky]
 ## [2026-12-03] produce | Trang "Bộ não – nguyễn thị thu" (tự đánh giá mức hiểu người dùng)
 - File: `production/2026-12-03-trang-danh-gia-bo-nao.html`, đăng thành trang web riêng tư (Thu tự bật chia sẻ).
 - Nội dung: 10 mảng có chấm mức độ, mảng còn thiếu, ước tính 45%, 3 việc nên làm. Không chứa thông tin riêng tư cụ thể.
+
+## [2026-12-03] query | Kênh bán hàng TikTok: không lộ mặt/nhân vật AI, decor nhà và mẹ bé
+- Thu chia sẻ định hướng kênh. Tạo trang tổng hợp [[ke-hoach-kenh-ban-hang]] (bản nháp 1). Sửa [[nguyen-thi-thu]], [[index]], [[tong-quan]].

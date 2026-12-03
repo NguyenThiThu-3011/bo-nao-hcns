@@ -63,4 +63,5 @@ tags: [muc-luc]
 ## Khác
 - [[tong-quan]] — Trang tổng quan: wiki này nói về gì, hiện trạng nguồn.
 - [[log]] — Nhật ký hoạt động chỉ-thêm (append-only) theo thời gian.
+- [[ke-hoach-kenh-ban-hang]] — (tổng hợp) Kế hoạch kênh TikTok không lộ mặt: decor nhà và mẹ bé, 4 nhóm nội dung, 10 video đầu, nhịp làm.
 - [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất + 🦺 ATVSLĐ + 🔥 PCCC + 🌿 môi trường + lao động nước ngoài, có cột mức phạt theo NĐ 283/2026, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.

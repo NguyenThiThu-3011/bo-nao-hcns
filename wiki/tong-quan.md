@@ -49,7 +49,7 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 | Trang khái niệm | 15 |
 | Trang tóm tắt nguồn | 23 |
 | Trang so sánh | 1 |
-| Trang tổng hợp | 1 |
+| Trang tổng hợp | 2 |
 | Cập nhật lần cuối | 2026-12-03 |
 
 ## Hệ thống văn bản đã nạp

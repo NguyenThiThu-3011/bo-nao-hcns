@@ -34,6 +34,7 @@ tags: [nguoi-dung, ho-so, hcns]
 - Dài hạn: có thêm thu nhập nhờ AI.
 - 30 ngày tới (từ 03/12/2026): làm tốt công việc HCNS và xây một kênh bán hàng TikTok.
 (nguồn: như trên, mục 5)
+- Kênh bán hàng (Thu chia sẻ 03/12/2026): video **không lộ mặt hoặc nhân vật AI**; bán **decor nhà cửa** và **mẹ và bé**. Thu sắp sinh em bé. Kế hoạch: [[ke-hoach-kenh-ban-hang]].
 
 ## Công cụ đang dùng
 Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùng AI thường xuyên (nguồn: như trên, mục 6).
@@ -62,7 +63,7 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
 - ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, cơ quan nào nay quản lý giấy phép môi trường (sau khi bỏ cấp thị xã)?
-- Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
+- ~~Kênh TikTok định bán gì?~~ → Decor nhà cửa, mẹ và bé. Còn hỏi: đã có tài khoản TikTok, TikTok Shop chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 
 ## Liên quan
