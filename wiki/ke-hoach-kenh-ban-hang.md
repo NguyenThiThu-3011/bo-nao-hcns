@@ -13,6 +13,7 @@ tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 ## 1. Định vị
 | Mục | Đề xuất |
 |---|---|
+| Tài khoản | **thuthattha.review** (Thu cung cấp 03/12/2026). Tên gợi ý "Thu thật thà review" → hợp với kiểu **review thật, nói thật ưu nhược** |
 | Câu định vị | "Mẹ bầu làm đẹp tổ ấm mới, chuẩn bị đón con" — một câu chuyện thật nối hai nhóm hàng |
 | Hình thức | Quay **tay, góc nhà, đồ vật** (không lộ mặt) + giọng đọc thật hoặc giọng AI. Nhân vật AI dùng làm "người dẫn" ở đầu, cuối video |
 | Cách bán | Bắt đầu bằng **tiếp thị liên kết** (affiliate: gắn link sản phẩm của shop khác, hưởng hoa hồng) để **không ôm hàng**; có đơn đều mới tính nhập hàng |
@@ -51,7 +52,7 @@ tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 
 ## Câu hỏi mở
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?
-- Đã có tài khoản TikTok, TikTok Shop chưa?
+- ~~Đã có tài khoản TikTok chưa?~~ → Có: thuthattha.review. Còn hỏi: đã bật TikTok Shop / tiếp thị liên kết chưa?
 
 ## Liên quan
 - [[nguyen-thi-thu]] · [[lao-dong-nu-va-thai-san]]

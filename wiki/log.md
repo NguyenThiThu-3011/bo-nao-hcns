@@ -106,3 +106,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Kênh bán hàng TikTok: không lộ mặt/nhân vật AI, decor nhà và mẹ bé
 - Thu chia sẻ định hướng kênh. Tạo trang tổng hợp [[ke-hoach-kenh-ban-hang]] (bản nháp 1). Sửa [[nguyen-thi-thu]], [[index]], [[tong-quan]].
+
+## [2026-12-03] query | Thu cung cấp tài khoản TikTok
+- Ghi tài khoản thuthattha.review vào [[nguyen-thi-thu]] và [[ke-hoach-kenh-ban-hang]].

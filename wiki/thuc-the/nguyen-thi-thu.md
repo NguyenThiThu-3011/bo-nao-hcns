@@ -63,7 +63,7 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
 - ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, cơ quan nào nay quản lý giấy phép môi trường (sau khi bỏ cấp thị xã)?
-- ~~Kênh TikTok định bán gì?~~ → Decor nhà cửa, mẹ và bé. Còn hỏi: đã có tài khoản TikTok, TikTok Shop chưa?
+- ~~Kênh TikTok định bán gì?~~ → Decor nhà cửa, mẹ và bé. Tài khoản TikTok: **thuthattha.review** (Thu cho biết 03/12/2026). Còn hỏi: đã mở TikTok Shop / tiếp thị liên kết chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 
 ## Liên quan
