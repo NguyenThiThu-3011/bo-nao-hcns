@@ -118,3 +118,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Mục tiêu kênh 5–7 tr/tháng; Thu muốn Claude tự liên kết tài khoản, dựng và đăng video
 - Thêm mục 8 vào [[ke-hoach-kenh-ban-hang]]; cập nhật [[nguyen-thi-thu]]. Claude dựng video được, không đăng thay được.
+
+## [2026-12-03] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 2)
+- Mức hiểu ước tính 45% → 60%. Nâng: Mục tiêu (Đầy đủ), Dự án riêng (Khá), Cách học (Khá), Sở thích (Sơ sài). Trang công khai, không chứa thông tin riêng tư cụ thể.
