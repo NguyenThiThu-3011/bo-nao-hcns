@@ -109,3 +109,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Thu cung cấp tài khoản TikTok
 - Ghi tài khoản thuthattha.review vào [[nguyen-thi-thu]] và [[ke-hoach-kenh-ban-hang]].
+
+## [2026-12-03] query | Ý tưởng kênh bán hàng có ổn không, cần thêm gì?
+- Thêm mục 6 "Đánh giá ý tưởng" vào [[ke-hoach-kenh-ban-hang]]. Thu sẽ học kênh bán hàng dần mỗi ngày.

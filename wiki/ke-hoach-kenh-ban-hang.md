@@ -50,7 +50,24 @@ tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 - Không quay lộ địa chỉ, biển số nhà, giấy tờ.
 - Thu đang là người lao động: kiểm tra hợp đồng, nội quy công ty có hạn chế làm thêm, bán hàng không (câu hỏi mở cũ trong [[nguyen-thi-thu]]). Quyền lợi thai sản của chính Thu: [[lao-dong-nu-va-thai-san]].
 
+## 6. Đánh giá ý tưởng (nhận định của Claude, 03/12/2026)
+| Điểm mạnh | Điểm cần chỉnh |
+|---|---|
+| Câu chuyện thật (nhà mới + mang thai) → dễ tin | Hai nhóm hàng dễ làm kênh bị loãng lúc đầu → **chọn 1 nhóm dẫn đầu**: decor trước, mẹ và bé tăng dần theo thai kỳ |
+| Không lộ mặt → dễ bắt đầu, ít ngại | **Nhân vật AI có thể ngược với tên "thật thà review"** → nên dùng **tay thật, giọng thật**; AI chỉ để viết kịch bản, dựng video |
+| Tiếp thị liên kết → không ôm hàng | Thời gian hạn chế (đi làm toàn thời gian, sắp sinh) → cần quay dồn, quay trữ |
+| Thời điểm đẹp: nhà vừa xong, sắp có em bé | Chưa có **mục tiêu đo được** (số video, người theo dõi, đơn, thu nhập, số giờ mỗi tuần) |
+
+Ý nên thêm:
+- Làm **series có số tập**: "Nhà mới của mẹ bầu – tập 1, 2, 3…" để người xem theo dõi.
+- Nội dung **theo ngân sách**: "decor góc nhà dưới 200k", "đồ sơ sinh cần mua và nên bỏ qua".
+- **So sánh 2 sản phẩm** thật, nói rõ nhược điểm (hợp tên kênh).
+- Lấy **câu hỏi bình luận** làm video tiếp theo.
+- Đồ mẹ và bé: chỉ review đồ **đã dùng thật**; không nói công dụng sức khỏe.
+- Thuế với thu nhập từ tiếp thị liên kết: mình **không chắc** quy định hiện hành, cần tra khi có thu nhập đều.
+
 ## Câu hỏi mở
+- Mục tiêu cụ thể của Thu cho kênh (30 ngày, 3 tháng, 1 năm)?
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?
 - ~~Đã có tài khoản TikTok chưa?~~ → Có: thuthattha.review. Còn hỏi: đã bật TikTok Shop / tiếp thị liên kết chưa?
 
