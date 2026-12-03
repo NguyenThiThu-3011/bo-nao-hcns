@@ -5,6 +5,7 @@ ngay_tao: 2026-12-03
 ngay_cap_nhat: 2026-12-03
 nguon:
   - raw/nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf
+  - raw/luat-atvsld-2015-vbhn-14-2024-phan-1.pdf
 tags: [moi-truong, ehs, checklist]
 ---
 # Bảo vệ môi trường tại nhà máy
@@ -39,6 +40,20 @@ tags: [moi-truong, ehs, checklist]
 | Luật | Luật ATVSLĐ Điều 18 ([[an-toan-ve-sinh-lao-dong]]) | Luật BVMT, NĐ 08 Điều 97, 98 |
 | Tần suất | ≥ 1 lần/năm | Theo giấy phép môi trường (thường 3 hoặc 6 tháng) |
 | Phạt nếu không làm | NĐ 283/2026 Điều 38 | Nghị định xử phạt môi trường (chưa nạp) |
+
+## 4. Áp dụng cho công ty Thu
+Thông tin Thu cung cấp ngày 03/12/2026: nhà máy ở **phường Đào Viên, Bắc Ninh**, trong khu công nghiệp. Nước thải **chỉ là nước thải sinh hoạt**, **đấu nối vào hệ thống xử lý của khu công nghiệp**, không xả thẳng ra môi trường.
+
+| Việc | Có phải làm? | Lý do |
+|---|---|---|
+| Quan trắc nước thải định kỳ, tự động | **Không** | Cơ sở đấu nối vào hệ thống xử lý nước thải tập trung được loại trừ (NĐ 08/2022 Điều 97 khoản 2) |
+| Hợp đồng đấu nối, đóng phí xử lý nước thải với khu công nghiệp | **Có**, giữ hồ sơ | Nhận định của Claude: thực tế khu công nghiệp nào cũng yêu cầu; nước thải phải đạt giới hạn tiếp nhận của khu công nghiệp |
+| Quan trắc bụi, khí thải | **Chưa rõ** | Tùy công ty có ống khói, hệ thống hút bụi, xử lý khí thải không (NĐ 08 Điều 98) |
+| Quản lý chất thải nguy hại (giẻ dầu, bóng đèn, hộp mực, bao bì hóa chất…) | **Có**, nếu phát sinh | NĐ 08 Điều 71 |
+| Chất thải rắn công nghiệp thông thường, rác sinh hoạt | **Có** | NĐ 08 Điều 66 |
+| Kế hoạch ứng phó sự cố môi trường | Theo giấy phép môi trường | NĐ 08 Điều 109 khoản 1 |
+| Quan trắc **môi trường lao động** (trong xưởng) | **Vẫn phải làm**, ≥ 1 lần/năm | Luật ATVSLĐ Điều 18. Đây là việc khác với quan trắc nước thải |
+| Giấy phép môi trường | **Mình không chắc** | Diện phải có giấy phép nằm ở Luật BVMT, wiki chưa nạp |
 
 ## Câu hỏi mở
 - Công ty có giấy phép môi trường chưa? Ai giữ? Hạn đến bao giờ?

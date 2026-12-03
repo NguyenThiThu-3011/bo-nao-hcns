@@ -55,7 +55,7 @@ tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat, pccc, atvsld, moi-truo
 | 🔥 **Thực tập phương án chữa cháy, CNCH** | ≥ 1 lần/năm | NĐ 105/2025 Điều 16 | Công ty 30–40 tr (NĐ 106 Điều 26 khoản 4) |
 | 🔥 **Huấn luyện nghiệp vụ PCCC** | 5 năm/lần; bồi dưỡng hằng năm | NĐ 105/2025 Điều 29 | — |
 | 🔥 **Thiết bị truyền tin báo cháy** kết nối Cơ sở dữ liệu PCCC | **Chậm nhất 01/7/2027** ⏰ | Luật PCCC và CNCH Điều 54 khoản 4 | Công ty 40–60 tr (NĐ 106 Điều 28 khoản 6) |
-| 🌿 **Quan trắc nước thải định kỳ** (nếu không đấu nối khu công nghiệp) | 3 tháng/lần (cơ sở có đánh giá tác động môi trường) hoặc 6 tháng/lần, theo giấy phép môi trường | NĐ 08/2022 Điều 97 khoản 3 | (nghị định xử phạt môi trường chưa nạp) |
+| 🌿 **Quan trắc nước thải định kỳ** (nếu không đấu nối khu công nghiệp) — *công ty Thu: **không áp dụng**, vì chỉ có nước thải sinh hoạt đấu nối khu công nghiệp* | 3 tháng/lần (cơ sở có đánh giá tác động môi trường) hoặc 6 tháng/lần, theo giấy phép môi trường | NĐ 08/2022 Điều 97 khoản 3 | (nghị định xử phạt môi trường chưa nạp) |
 | 🌿 **Báo cáo lưu giữ chất thải nguy hại quá 1 năm** (nếu có) | Hằng năm | NĐ 08/2022 Điều 71 khoản 1 điểm c | — |
 | 🌿 **Báo cáo công tác bảo vệ môi trường** | Hằng năm (hạn cụ thể chưa kiểm chứng) | Luật BVMT, thông tư (chưa nạp) | — |
 (nguồn: các văn bản và điều ghi trong bảng)

@@ -89,6 +89,7 @@ tags: [tien-luong, lam-them-gio, thang-bang-luong]
 
 ## Câu hỏi mở
 - ~~Mức lương tối thiểu vùng ở Bắc Ninh?~~ → Đã có: [[nghi-dinh-399-2026-nd-cp]] (từ 01/01/2027).
+- Công ty Thu ở **phường Đào Viên → vùng II**: từ 01/01/2027 mức tối thiểu 5.080.000 đ/tháng ([[nghi-dinh-399-2026-nd-cp]], Phụ lục mục 11).
 - Phụ cấp, khoản bổ sung nào phải đóng BHXH? → Cần nạp Luật BHXH 2024.
 
 ## Liên quan

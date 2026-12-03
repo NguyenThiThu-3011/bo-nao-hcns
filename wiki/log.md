@@ -80,3 +80,8 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Đã học hết các văn bản PCCC, ATVSLĐ, môi trường, lao động nước ngoài chưa?
 - Trả lời: chưa hết. Đã đọc kỹ các điều áp dụng cho doanh nghiệp; còn bỏ biểu mẫu, phụ lục, phần dành cho cơ quan nhà nước; môi trường mới đọc một phần; còn thiếu văn bản hướng dẫn. Không lưu trang mới (thông tin đã có ở dòng "Phạm vi đọc" từng trang tóm tắt).
+
+## [2026-12-03] query | Công ty ở phường Đào Viên, nước thải sinh hoạt đấu nối khu công nghiệp → áp dụng gì?
+- Thu cung cấp thông tin: phường Đào Viên (Bắc Ninh); nước thải chỉ sinh hoạt, đấu nối khu công nghiệp.
+- Kết luận: vùng lương II (NĐ 399/2026 Phụ lục mục 11); không phải quan trắc nước thải (NĐ 08/2022 Điều 97 khoản 2); vẫn phải quan trắc môi trường lao động, quản lý chất thải nguy hại.
+- Sửa: [[nguyen-thi-thu]], [[bao-ve-moi-truong]] (thêm mục 4 "Áp dụng cho công ty Thu"), [[nghi-dinh-399-2026-nd-cp]], [[tien-luong-va-lam-them-gio]], [[lich-nghia-vu-hcns]]. Không tạo trang mới.

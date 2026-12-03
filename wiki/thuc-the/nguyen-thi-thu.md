@@ -18,6 +18,8 @@ tags: [nguoi-dung, ho-so, hcns]
 | Tuổi | 30–45 |
 | Nơi sống | Bắc Ninh |
 | Vị trí | Trưởng phòng HCNS, doanh nghiệp nước ngoài |
+| Địa điểm công ty | **Phường Đào Viên, Bắc Ninh**, trong khu công nghiệp → **vùng lương II** ([[nghi-dinh-399-2026-nd-cp]]) (Thu cho biết 03/12/2026) |
+| Nước thải | Chỉ nước thải sinh hoạt, **đấu nối khu công nghiệp**, không xả ra môi trường → không phải quan trắc nước thải ([[bao-ve-moi-truong]]) |
 (nguồn: ho-so-nguyen-thi-thu-2026-12-03.md, mục 1–2)
 
 ## Công việc hằng ngày
@@ -56,7 +58,7 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
-- ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, có giấy phép môi trường chưa, nhà máy ở phường/xã nào (để xác định vùng lương)?
+- ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, có giấy phép môi trường chưa, có khí thải không?
 - Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 

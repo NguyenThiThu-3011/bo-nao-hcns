@@ -69,7 +69,8 @@ tags: [tien-luong, luong-toi-thieu, bac-ninh, nghi-dinh]
 - Bản đầu mình tải (4 trang) không có Phụ lục. Bản dùng trong `raw/` là bản đầy đủ 10 trang.
 
 ## Câu hỏi mở
-- Nhà máy của công ty Thu ở phường, xã nào? Có chi nhánh ở vùng khác không?
+- ~~Nhà máy của công ty Thu ở phường, xã nào?~~ → **Phường Đào Viên** (Thu cho biết ngày 03/12/2026). Đào Viên có trong danh sách **vùng II** (Phụ lục mục 11) → từ 01/01/2027 lương tối thiểu **5.080.000 đ/tháng, 24.400 đ/giờ**.
+- Công ty có chi nhánh ở vùng khác không?
 
 ## Liên quan
 - [[tien-luong-va-lam-them-gio]] · [[nghi-dinh-283-2026-nd-cp]] · [[lich-nghia-vu-hcns]] · [[nguyen-thi-thu]]
