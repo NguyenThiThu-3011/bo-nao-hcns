@@ -124,3 +124,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Thu gửi 6 ảnh nhà để nắm gu decor
 - Thêm mục 9 "Gu thẩm mỹ và các góc nhà" vào [[ke-hoach-kenh-ban-hang]]; cập nhật [[nguyen-thi-thu]]. Ảnh không lưu vào kho (riêng tư).
+
+## [2026-12-03] query | Không có tiền mua đồ decor thì làm video gắn link thế nào?
+- Thêm mục 10 vào [[ke-hoach-kenh-ban-hang]] (5 cách 0 đồng/ít tiền, 2 cách không nên).

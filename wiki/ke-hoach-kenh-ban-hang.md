@@ -105,6 +105,16 @@ Chia việc:
 Phong cách chung: **hiện đại ấm, sang nhẹ, nhiều cây xanh và ánh sáng vàng buổi tối**. Sản phẩm hợp: rèm, đèn (dây, rọi, ngủ), cây và chậu, gối tựa, thảm, kệ, đồ phòng bé tông hồng – kem.
 Lưu ý khi quay: tránh lộ mặt tiền, biển số xe, camera an ninh, công tắc điều khiển.
 
+## 10. Làm video gắn link khi chưa có tiền mua đồ (nhận định của Claude)
+| # | Cách | Chi phí | Ghi chú |
+|---|---|---|---|
+| 1 | **Gắn link đồ đã có sẵn trong nhà** (rèm, đèn dây, cây, chậu, ghế xếp, bàn kính, robot hút bụi…) | 0 đ | Tìm sản phẩm giống hoặc tương tự trên TikTok Shop/Shopee; nói rõ "mẫu tương tự" |
+| 2 | **Xin mẫu miễn phí** qua chương trình tiếp thị liên kết | 0 đ | TikTok Shop có tính năng xin mẫu cho nhà sáng tạo; điều kiện (số người theo dõi…) mình không chắc |
+| 3 | **Nhắn shop nhỏ xin hợp tác** đổi hàng lấy video | 0 đ | Khi kênh có vài chục video đẹp |
+| 4 | **Vòng xoay món rẻ**: mua 1 món 30–100k → video → hoa hồng mua món tiếp | Rất ít | Hợp series phòng cho con |
+| 5 | **Video không cần sản phẩm**: sắp xếp lại đồ có sẵn, mẹo bố trí, không khí buổi tối | 0 đ | Để tăng người theo dõi |
+| ✗ | Mua rồi trả hàng, hoặc dùng ảnh AI giả như đồ thật | — | **Không nên**: có thể vi phạm chính sách sàn, ngược tên "thật thà review" |
+
 ## Câu hỏi mở
 - Mục tiêu cụ thể của Thu cho kênh (30 ngày, 3 tháng, 1 năm)?
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?
