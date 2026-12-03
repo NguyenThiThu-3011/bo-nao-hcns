@@ -22,7 +22,7 @@ tags: [nguoi-dung, ho-so, hcns]
 | Địa điểm công ty | **Phường Đào Viên, Bắc Ninh**, trong khu công nghiệp → **vùng lương II** ([[nghi-dinh-399-2026-nd-cp]]) (Thu cho biết 03/12/2026) |
 | Công ty | **Công ty TNHH Piusys**, sản xuất Polyurethane 2.000 tấn/năm, Lô V-2.4 KCN Quế Võ II ([[giay-phep-moi-truong-piusys-2023]]) |
 | Nước thải | Sinh hoạt: xử lý tại chỗ 5 m³/ngày rồi **đấu nối KCN**; nước rửa bồn trộn: thuê đơn vị xử lý → không phải quan trắc nước thải ([[bao-ve-moi-truong]]) |
-| Khí thải | 1 ống, 12.000 m³/giờ, than hoạt tính; không quan trắc tự động; định kỳ: xem [[bao-ve-moi-truong]] mục 4 |
+| Khí thải | 1 ống, 12.000 m³/giờ, than hoạt tính; **không phải quan trắc** tự động và định kỳ ([[bao-cao-de-xuat-gpmt-piusys-2023]]) |
 (nguồn: ho-so-nguyen-thi-thu-2026-12-03.md, mục 1–2)
 
 ## Công việc hằng ngày
@@ -61,7 +61,7 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
-- ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, báo cáo đề xuất cấp GPMT ghi tần suất quan trắc khí thải thế nào?
+- ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, cơ quan nào nay quản lý giấy phép môi trường (sau khi bỏ cấp thị xã)?
 - Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 

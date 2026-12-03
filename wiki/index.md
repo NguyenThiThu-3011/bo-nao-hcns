@@ -54,6 +54,7 @@ tags: [muc-luc]
 - [[nghi-dinh-106-2025-nd-cp]] — Xử phạt PCCC (sửa bởi NĐ 69/2026, NĐ 347/2026). Công ty phạt × 2, tối đa 100 tr.
 - [[luat-atvsld-2015-vbhn-14-2024]] — Luật An toàn, vệ sinh lao động 84/2015 (bản hợp nhất 2024): khám sức khỏe, quan trắc, tai nạn lao động, bộ máy ATVSLĐ.
 - [[giay-phep-moi-truong-piusys-2023]] — 🏭 Giấy phép môi trường của công ty Thu (Piusys, 06/7/2023, hạn 10 năm): khí thải 12.000 m³/h, CTNH ≈ 17,6 tấn/năm, nước thải đấu nối KCN.
+- [[bao-cao-de-xuat-gpmt-piusys-2023]] — 🏭 Báo cáo đề xuất GPMT của công ty Thu: xác nhận không phải quan trắc khí thải, nước thải (tự động, định kỳ).
 - [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]] — Hướng dẫn Luật BVMT (bản hợp nhất 4/2026): chất thải, chất thải nguy hại, quan trắc nước thải, khí thải, sự cố môi trường.
 
 ## So sánh

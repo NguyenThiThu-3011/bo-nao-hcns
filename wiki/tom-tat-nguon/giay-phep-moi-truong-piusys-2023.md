@@ -62,7 +62,7 @@ Khu CTNH 20 m²: tường gạch, sàn bê tông kín, mái che, **có dụng c�
 - Khí thải: theo NĐ 08/2022 hiện hành, cơ sở **không thuộc** loại hình có nguy cơ ô nhiễm (Phụ lục II) chỉ phải quan trắc khí thải định kỳ khi tổng lưu lượng **từ 50.000 m³/giờ** (NĐ 08 Điều 98 khoản 1 điểm c, khoản 3; Phụ lục XXIX STT 9). Xem phân tích ở [[bao-ve-moi-truong]] mục 4.
 
 ## Câu hỏi mở
-- **Báo cáo đề xuất cấp GPMT** (hồ sơ công ty nộp năm 2023) ghi chương trình quan trắc khí thải thế nào?
+- ~~Báo cáo đề xuất ghi chương trình quan trắc thế nào?~~ → **Không thuộc đối tượng quan trắc định kỳ, tự động** ([[bao-cao-de-xuat-gpmt-piusys-2023]], tr. 50).
 - Đã có kết quả vận hành thử nghiệm năm 2024 và văn bản thông báo kết quả chưa?
 - Đơn vị nào đang thu gom CTNH và nước rửa bồn trộn? Chứng từ CTNH có đủ liên cuối không?
 

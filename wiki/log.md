@@ -93,3 +93,9 @@ tags: [nhat-ky]
 - Sửa: [[bao-ve-moi-truong]] (viết lại mục 4 cho công ty Thu + phân tích quan trắc khí thải), [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]] (thêm Phụ lục II, XXIX, tần suất Điều 98 khoản 4), [[nguyen-thi-thu]], [[lich-nghia-vu-hcns]], [[index]], [[tong-quan]].
 - Kết luận: không quan trắc khí thải tự động (giấy phép ghi rõ). Quan trắc định kỳ: giấy phép ghi "theo báo cáo đề xuất cấp GPMT"; theo NĐ 08 hiện hành không bắt buộc với cơ sở ngoài Phụ lục II xả dưới 50.000 m³/h (nhận định, cần xem báo cáo đề xuất).
 - ⚠️ Khác thông tin ban đầu: ngoài nước thải sinh hoạt còn nước rửa bồn trộn (xử lý như CTNH). ⚠️ Cơ quan cấp phép (UBND thị xã Quế Võ) không còn sau sắp xếp 2025 — chưa rõ cơ quan quản lý mới.
+
+## [2026-12-03] ingest | Báo cáo đề xuất cấp GPMT — Công ty TNHH Piusys (2023)
+- Thu gửi file scan 58 trang, yêu cầu tiết kiệm token → chỉ OCR mục lục và Chương VI (tr. 49–50).
+- Nguồn mới: `raw/bao-cao-de-xuat-gpmt-piusys-2023.pdf`. Tạo [[bao-cao-de-xuat-gpmt-piusys-2023]].
+- Kết luận: dự án không thuộc Phụ lục II NĐ 08; không thuộc đối tượng quan trắc chất thải tự động, liên tục, định kỳ → xác nhận không phải quan trắc khí thải định kỳ.
+- Sửa: [[bao-ve-moi-truong]], [[giay-phep-moi-truong-piusys-2023]], [[lich-nghia-vu-hcns]], [[nguyen-thi-thu]], [[index]], [[tong-quan]].

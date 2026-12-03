@@ -43,11 +43,11 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 ## Hiện trạng
 | Chỉ số | Giá trị |
 |---|---|
-| Số nguồn trong `raw/` | **25 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 1 giấy phép môi trường của công ty) |
-| Số nguồn đã nạp | 25 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
+| Số nguồn trong `raw/` | **26 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) |
+| Số nguồn đã nạp | 26 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
 | Trang thực thể | 2 |
 | Trang khái niệm | 15 |
-| Trang tóm tắt nguồn | 22 |
+| Trang tóm tắt nguồn | 23 |
 | Trang so sánh | 1 |
 | Trang tổng hợp | 1 |
 | Cập nhật lần cuối | 2026-12-03 |
@@ -85,7 +85,7 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 ## Khoảng trống cần bổ sung (nguồn nên tìm)
 | Ưu tiên | Văn bản cần nạp | Để trả lời câu hỏi |
 |---|---|---|
-| 1 | **Báo cáo đề xuất cấp GPMT** của công ty (2023); **Luật Bảo vệ môi trường 72/2020** (bản hợp nhất) và thông tư hướng dẫn | Giấy phép môi trường, hạn báo cáo công tác BVMT hằng năm |
+| 1 | **Luật Bảo vệ môi trường 72/2020** (bản hợp nhất) và thông tư hướng dẫn | Giấy phép môi trường, hạn báo cáo công tác BVMT hằng năm |
 | 2 | Nghị định xử phạt về **môi trường** và về **hóa chất** | Mức phạt EHS còn thiếu |
 | 3 | Nghị định, thông tư hướng dẫn Luật ATVSLĐ (huấn luyện, bộ phận ATVSLĐ, báo cáo) | Số giờ huấn luyện, ngưỡng lập Hội đồng ATVSLĐ, hạn báo cáo |
 | 4 | Thông tư 36/2025/TT-BCA (hướng dẫn PCCC) | Mẫu biểu, chi tiết kỹ thuật PCCC |
