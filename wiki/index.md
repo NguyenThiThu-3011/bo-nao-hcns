@@ -19,7 +19,7 @@ tags: [muc-luc]
 - [[hop-dong-lao-dong]] — Loại hợp đồng, 10 nội dung bắt buộc, thử việc, phụ lục, chuyển việc, hợp đồng đào tạo, bảo mật.
 - [[cham-dut-hop-dong-lao-dong]] — Báo trước, đơn phương chấm dứt, trường hợp cấm, hậu quả trái luật, checklist thủ tục nghỉ việc.
 - [[tro-cap-thoi-viec-mat-viec-lam]] — Công thức, cách làm tròn, lương tính trợ cấp, ví dụ minh họa.
-- [[tien-luong-va-lam-them-gio]] — Nghĩa vụ trả lương, quy đổi lương, giới hạn và đơn giá làm thêm giờ, lương ngừng việc.
+- [[tien-luong-va-lam-them-gio]] — Lương tối thiểu vùng 2027 (Bắc Ninh), nghĩa vụ trả lương, quy đổi lương, giới hạn và đơn giá làm thêm giờ, lương ngừng việc.
 - [[thoi-gio-lam-viec-nghi-ngoi]] — Giờ làm, nghỉ lễ 11 ngày, phép năm, nghỉ việc riêng.
 - [[noi-quy-lao-dong]] — 9 nội dung bắt buộc, quy trình ban hành và đăng ký (10 ngày, hiệu lực sau 15 ngày).
 - [[ky-luat-lao-dong]] — 4 hình thức, 4 trường hợp sa thải, thời hiệu, quy trình 7 bước, bồi thường thiệt hại.
@@ -43,6 +43,8 @@ tags: [muc-luc]
 - [[thong-tu-02-2026-tt-bct]] — Bố cục mẫu Biện pháp/Kế hoạch ứng phó sự cố; quy trình và báo cáo diễn tập (Mẫu 04).
 - [[qd-cong-bo-tthc-luat-hoa-chat]] — QĐ 87/QĐ-BCT 18/01/2026: công bố thủ tục hành chính hóa chất; xác nhận số hiệu bộ văn bản mới.
 - [[danh-muc-tthc-hoa-chat-moi]] — Danh mục 39 thủ tục mới, 2 sửa đổi, 42 bãi bỏ (bản dự thảo kèm QĐ 87).
+- [[nghi-dinh-283-2026-nd-cp]] — Mức phạt lao động, BHXH, ATVSLĐ, lao động nước ngoài (hiệu lực 10/9/2026, thay NĐ 12/2022). Công ty phạt × 2.
+- [[nghi-dinh-399-2026-nd-cp]] — Lương tối thiểu vùng từ 01/01/2027: vùng II 5.080.000 đ; danh sách phường, xã Bắc Ninh theo vùng.
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.
@@ -50,4 +52,4 @@ tags: [muc-luc]
 ## Khác
 - [[tong-quan]] — Trang tổng quan: wiki này nói về gì, hiện trạng nguồn.
 - [[log]] — Nhật ký hoạt động chỉ-thêm (append-only) theo thời gian.
-- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.
+- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất + 🦺 ATVSLĐ, có cột mức phạt theo NĐ 283/2026, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.

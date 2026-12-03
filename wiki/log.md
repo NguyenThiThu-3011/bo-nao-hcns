@@ -57,3 +57,12 @@ tags: [nhat-ky]
 - ⚠️ Thay đổi ghi nhận: Luật Hóa chất 2007, NĐ 113/2017, NĐ 82/2022, TT 32/2017, TT 17/2022 đã hết hiệu lực (wiki chưa có các văn bản cũ này nên không có trang để đánh dấu hai phía).
 - ⚠️ Mâu thuẫn trong văn bản (có thể do OCR): NĐ 25 Điều 27 và Điều 31 dẫn khác phụ lục; TT 01 Điều 2 dẫn nhóm 1 ở Phụ lục II NĐ 24 (thực tế Phụ lục III). Ghi ở trang tóm tắt tương ứng.
 - ⏰ Mốc gấp: 31/12/2026 (chuyển Biện pháp sang Kế hoạch nếu tổng tỉ lệ ≥ 1; hóa chất mới vào danh mục). Hằng năm: báo cáo hoạt động hóa chất trước 15/02.
+
+## [2026-12-03] ingest | NĐ 283/2026/NĐ-CP (xử phạt lao động, BHXH) và NĐ 399/2026/NĐ-CP (lương tối thiểu vùng 2027)
+- Chị Thu giao tự đi học văn bản hiện hành. Thư viện Pháp luật chặn máy tự động (HTTP 403) → lấy bản chính thức: NĐ 283 từ Công báo số 448 (28/7/2026); NĐ 399 bản đủ phụ lục từ datafiles.chinhphu.vn. Cả hai là PDF có chữ, không cần OCR.
+- Nguồn mới trong `raw/` (chỉ đọc): `nghi-dinh-283-2026-nd-cp.pdf`, `nghi-dinh-399-2026-nd-cp.pdf`.
+- Phạm vi đọc: NĐ 283 đọc kỹ Điều 1–7, 11–13, 15–18, 21–26, 31–38, 43–44, 66–67; NĐ 399 đọc toàn bộ điều khoản + Phụ lục mục Bắc Ninh.
+- Tạo tóm tắt nguồn: [[nghi-dinh-283-2026-nd-cp]], [[nghi-dinh-399-2026-nd-cp]].
+- Sửa: [[lich-nghia-vu-hcns]] (điền cột mức phạt, thêm 🦺 ATVSLĐ và 💰 rà soát lương trước 01/01/2027), [[tien-luong-va-lam-them-gio]], [[index]].
+- ⚠️ Thay đổi ghi nhận: NĐ 12/2022 hết hiệu lực từ 10/9/2026; NĐ 293/2025 hết áp dụng từ 01/01/2027. Mức phạt trong NĐ 283 là mức cá nhân, công ty × 2 (Điều 7).
+- Phát hiện: nghị định hiện hành về lao động nước ngoài là NĐ 219/2025/NĐ-CP (07/8/2025), được NĐ 283 Điều 13 dẫn chiếu.

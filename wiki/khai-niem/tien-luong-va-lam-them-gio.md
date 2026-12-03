@@ -6,11 +6,24 @@ ngay_cap_nhat: 2026-12-03
 nguon:
   - raw/bo-luat-lao-dong-2019.doc
   - raw/nghi-dinh-145-2020-nd-cp.doc
+  - raw/nghi-dinh-399-2026-nd-cp.pdf
+  - raw/nghi-dinh-283-2026-nd-cp.pdf
 tags: [tien-luong, lam-them-gio, thang-bang-luong]
 ---
 # Tiền lương và làm thêm giờ
 
-> Tiền lương gồm **mức lương theo công việc hoặc chức danh + phụ cấp lương + các khoản bổ sung khác**. Mức lương không được thấp hơn **lương tối thiểu vùng** (nguồn: bo-luat-lao-dong-2019.doc, Điều 90). Mức lương tối thiểu vùng do Chính phủ công bố theo từng thời kỳ. Wiki **chưa có nguồn** về mức hiện hành (nguồn: như trên, Điều 91).
+> Tiền lương gồm **mức lương theo công việc hoặc chức danh + phụ cấp lương + các khoản bổ sung khác**. Mức lương không được thấp hơn **lương tối thiểu vùng** (nguồn: bo-luat-lao-dong-2019.doc, Điều 90). Mức lương tối thiểu vùng do Chính phủ công bố theo từng thời kỳ (nguồn: như trên, Điều 91).
+
+## 0. Lương tối thiểu vùng từ 01/01/2027 (Bắc Ninh)
+| Vùng | Tháng (đ) | Giờ (đ) | Bắc Ninh |
+|---|---|---|---|
+| I | 5.700.000 | 27.400 | Không có |
+| **II** | **5.080.000** | **24.400** | Phần lớn phường, xã có khu công nghiệp: Từ Sơn, Quế Võ, Yên Phong, Tiên Du, Thuận Thành, Việt Yên, Nếnh, Kinh Bắc… |
+| III | 4.450.000 | 21.400 | Lạng Giang, Tân Yên, Hiệp Hòa và một số xã khác |
+| IV | 4.040.000 | 19.400 | Các xã, phường còn lại |
+(nguồn: nghi-dinh-399-2026-nd-cp.pdf, Điều 3 khoản 1, Phụ lục mục 11). Chi tiết, cách xác định vùng: [[nghi-dinh-399-2026-nd-cp]].
+
+> Đến hết 31/12/2026 vẫn dùng NĐ 293/2025 (vùng II: 4.730.000 đ). Trả thấp hơn lương tối thiểu: công ty bị phạt 40–150 tr tùy số người; trả chậm, thiếu lương hoặc lương làm thêm: 10–100 tr ([[nghi-dinh-283-2026-nd-cp]], Điều 23 khoản 2–3, đã nhân 2 cho tổ chức).
 
 ## 1. Nghĩa vụ của công ty về tiền lương
 | Nghĩa vụ | Chi tiết | Căn cứ |
@@ -75,8 +88,9 @@ tags: [tien-luong, lam-them-gio, thang-bang-luong]
 - Nghỉ phép năm: được tạm ứng ít nhất bằng tiền lương những ngày nghỉ (nguồn: như trên, Điều 101 khoản 3).
 
 ## Câu hỏi mở
-- Mức lương tối thiểu vùng hiện hành ở Bắc Ninh là bao nhiêu? → Cần nạp nghị định lương tối thiểu vùng mới nhất.
+- ~~Mức lương tối thiểu vùng ở Bắc Ninh?~~ → Đã có: [[nghi-dinh-399-2026-nd-cp]] (từ 01/01/2027).
 - Phụ cấp, khoản bổ sung nào phải đóng BHXH? → Cần nạp Luật BHXH 2024.
 
 ## Liên quan
+- [[nghi-dinh-399-2026-nd-cp]] · [[nghi-dinh-283-2026-nd-cp]]
 - [[thoi-gio-lam-viec-nghi-ngoi]] · [[hop-dong-lao-dong]] · [[tro-cap-thoi-viec-mat-viec-lam]] · [[lich-nghia-vu-hcns]]
