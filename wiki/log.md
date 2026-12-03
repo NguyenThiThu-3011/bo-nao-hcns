@@ -41,3 +41,7 @@ tags: [nhat-ky]
 - Sửa: [[index]], [[tong-quan]], [[nguyen-thi-thu]].
 - ⚠️ Mâu thuẫn ghi nhận: NĐ 05/2015 đã hết hiệu lực (theo NĐ 145 Điều 114); có 9 điểm khác biệt, đã đánh dấu ở các trang liên quan.
 - ⚠️ Cần kiểm chứng: tên cơ quan nhận báo cáo sau khi sắp xếp bộ máy năm 2025; các sửa đổi sau năm 2020 của BLLĐ và NĐ 145.
+
+## [2026-12-03] schema | Thêm mục 11 "Lưu trữ bộ não (GitHub)" vào CLAUDE.md
+- Chị Thu đã tạo kho riêng tư `NguyenThiThu-3011/bo-nao-hcns` và cấp quyền cho Claude.
+- Từ nay bộ não được lưu lên GitHub sau mỗi lần làm việc; dùng được ở mọi máy.

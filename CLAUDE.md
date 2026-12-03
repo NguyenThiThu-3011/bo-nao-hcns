@@ -247,3 +247,13 @@ Rút từ hồ sơ chị Thu tự trả lời ngày 03/12/2026 (nguồn: raw/ho-
 - Về luật: tìm hiểu kỹ văn bản gốc trước khi tư vấn, ghi rõ số hiệu văn bản, điều, khoản.
 - Máy đề xuất, Thu quyết. Luôn ghi nguồn. Nguyên tắc Đúng – Đủ – Đều (phương pháp Trang Cara).
 - **Cuối mỗi câu trả lời:** gợi ý 2–3 việc nên làm tiếp, mỗi việc là một câu lệnh ngắn trong ngoặc kép để Thu chép gửi lại.
+
+---
+
+## 11. LƯU TRỮ BỘ NÃO (GitHub)
+
+- Bộ não được lưu tại kho **riêng tư** GitHub: `NguyenThiThu-3011/bo-nao-hcns` (nhánh `main`).
+- **Đầu mỗi phiên mới** (máy nào, cuộc chat nào cũng vậy): nếu thư mục hiện tại chưa có bộ não, lấy về từ kho này rồi làm việc trong đó.
+- **Cuối mỗi lần làm việc** (sau khi nạp nguồn, lưu trang mới, tạo sản phẩm): Claude tự `git add` → `commit` (tin nhắn tiếng Việt, ngắn gọn) → `push` lên `main`, rồi báo chị Thu "đã lưu lên kho".
+- Không bao giờ lưu mật khẩu, mã xác thực hay thông tin đăng nhập vào kho.
+- Phương án phụ: file zip trên Google Drive của chị Thu (đóng gói khi chị yêu cầu).
