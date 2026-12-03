@@ -93,6 +93,18 @@ Chia việc:
 | Dựng video (cắt ghép, chữ phụ đề, tỉ lệ 9:16) từ file Thu gửi | Claude (máy làm việc có ffmpeg) |
 | Đăng video, gắn link sản phẩm, bật kiếm tiền | **Thu** — Claude không đăng nhập được tài khoản mạng xã hội (không có kết nối, mạng chặn, và không nhận mật khẩu) |
 
+## 9. Gu thẩm mỹ và các góc nhà (từ 6 ảnh Thu gửi 03/12/2026; ảnh không lưu vào kho)
+| Góc | Nhận xét (nhận định của Claude) | Dùng làm video gì |
+|---|---|---|
+| Phòng khách | Hiện đại sang, tông **be – kem – nâu gỗ óc chó**; đá vân trắng, tấm ốp sọc, nẹp đen, đèn LED thanh, rèm 2 lớp, quạt trần | "Phòng khách ban ngày vs ban đêm", "1 cây cao đổi cả góc nhà" |
+| Góc cửa kính + cây Nam Thiên trúc chậu đen | Bóng lá đổ lên sàn rất "ăn hình" buổi tối | Video thư giãn 10 giây, chữ ít, nhạc nhẹ → bán cây giả, chậu, đèn rọi |
+| Sân sau | Hoa giấy, chuối mỏ két (heliconia), **đèn dây bóng tròn**, gạch lục giác, bàn kính, ghế gỗ xếp | "Biến sân sau thành quán cà phê tại nhà" → bán đèn dây, ghế xếp, bàn, đèn cắm đất |
+| Mặt tiền | Tân cổ điển trắng, cửa vòm, ban công sắt | **Không nên quay** (dễ lộ nhà) |
+| Phòng trống tường hồng lượn sóng | Đang trống → **câu chuyện hay nhất kênh** | Series "Biến hình phòng cho con": từ trống đến hoàn thiện, mỗi tập 1 món |
+
+Phong cách chung: **hiện đại ấm, sang nhẹ, nhiều cây xanh và ánh sáng vàng buổi tối**. Sản phẩm hợp: rèm, đèn (dây, rọi, ngủ), cây và chậu, gối tựa, thảm, kệ, đồ phòng bé tông hồng – kem.
+Lưu ý khi quay: tránh lộ mặt tiền, biển số xe, camera an ninh, công tắc điều khiển.
+
 ## Câu hỏi mở
 - Mục tiêu cụ thể của Thu cho kênh (30 ngày, 3 tháng, 1 năm)?
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?
