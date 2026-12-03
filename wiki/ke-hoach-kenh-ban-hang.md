@@ -66,6 +66,18 @@ tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 - Đồ mẹ và bé: chỉ review đồ **đã dùng thật**; không nói công dụng sức khỏe.
 - Thuế với thu nhập từ tiếp thị liên kết: mình **không chắc** quy định hiện hành, cần tra khi có thu nhập đều.
 
+## 7. Trang Facebook mới (Thu bổ sung 03/12/2026)
+Ý của Thu: lập **trang Facebook hoàn toàn mới**, **đăng video về nhà mỗi ngày**, sau đó **bật kiếm tiền** và **gắn link Shopee** (tiếp thị liên kết Shopee).
+
+| Mục | Đề xuất (nhận định của Claude) |
+|---|---|
+| Nguồn video | **Một lần quay, đăng 2 nơi**: cùng video cho TikTok và Facebook. Xuất bản gốc **không có logo TikTok** |
+| Mỗi ngày 1 video | Khả thi nếu quay dồn 1 buổi/tuần ra 7 video, hẹn giờ đăng sẵn |
+| Tên trang | Nên trùng tên kênh TikTok để người xem nhận ra |
+| Gắn link Shopee | Đặt link trong **bình luận ghim** hoặc phần mô tả; ghi rõ là link tiếp thị liên kết |
+| Bật kiếm tiền | Điều kiện của Facebook **thay đổi thường xuyên**; mình **không chắc** ngưỡng hiện tại → xem trong mục Kiếm tiền của trang khi đủ video |
+| Rủi ro | Facebook thường **không trả tiền cho nội dung không nguyên bản** (đăng lại video của người khác) → chỉ đăng video **tự quay** |
+
 ## Câu hỏi mở
 - Mục tiêu cụ thể của Thu cho kênh (30 ngày, 3 tháng, 1 năm)?
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?

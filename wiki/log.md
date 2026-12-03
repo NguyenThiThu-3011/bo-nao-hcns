@@ -112,3 +112,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Ý tưởng kênh bán hàng có ổn không, cần thêm gì?
 - Thêm mục 6 "Đánh giá ý tưởng" vào [[ke-hoach-kenh-ban-hang]]. Thu sẽ học kênh bán hàng dần mỗi ngày.
+
+## [2026-12-03] query | Lập trang Facebook mới, đăng video nhà mỗi ngày, bật kiếm tiền, gắn link Shopee
+- Thêm mục 7 vào [[ke-hoach-kenh-ban-hang]].
