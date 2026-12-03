@@ -13,7 +13,14 @@ nguon:
   - raw/thong-tu-02-2026-tt-bct.pdf
   - raw/nghi-dinh-283-2026-nd-cp.pdf
   - raw/nghi-dinh-399-2026-nd-cp.pdf
-tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat]
+  - raw/nghi-dinh-219-2025-nd-cp.pdf
+  - raw/luat-atvsld-2015-vbhn-14-2024-phan-1.pdf
+  - raw/luat-atvsld-2015-vbhn-14-2024-phan-2.pdf
+  - raw/luat-pccc-cnch-2024.pdf
+  - raw/nghi-dinh-105-2025-nd-cp.pdf
+  - raw/nghi-dinh-106-2025-nd-cp.pdf
+  - raw/nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf
+tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat, pccc, atvsld, moi-truong]
 ---
 # Lịch nghĩa vụ HCNS: phải làm gì – hạn khi nào – căn cứ
 
@@ -36,11 +43,21 @@ tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat]
 | 🧪 **Diễn tập ứng phó sự cố hóa chất** (bắt buộc nếu thuộc diện Kế hoạch); báo cáo Mẫu 04; cập nhật lên Cơ sở dữ liệu | Hằng năm | Luật Hóa chất Điều 39 khoản 3; NĐ 25/2026 Điều 36 khoản 2; TT 02/2026 Điều 5 | Như trên (chưa nạp) |
 | 🧪 **Huấn luyện an toàn hóa chất** 3 nhóm (lần đầu ≥ 8 giờ, lần sau ≥ 4 giờ) | **2 năm/lần** | NĐ 25/2026 Điều 29, 32 | Như trên (chưa nạp) |
 | 💰 **Rà soát lương theo lương tối thiểu vùng mới** (vùng II Bắc Ninh: 5.080.000 đ/tháng); sửa hợp đồng, thang bảng lương, lương đóng BHXH | **Trước 01/01/2027** ⏰ | NĐ 399/2026 Điều 3, 5 | Trả thấp hơn tối thiểu: công ty 40–150 tr (NĐ 283 Điều 23 khoản 3) |
-| 🦺 **Khám sức khỏe định kỳ** cho người lao động | Hằng năm (chu kỳ cụ thể theo Luật ATVSLĐ; chưa nạp) | Luật ATVSLĐ (chưa nạp) | Công ty 2–6 tr/người, tối đa 150 tr (NĐ 283 Điều 33 khoản 2) |
-| 🦺 **Huấn luyện ATVSLĐ** (an toàn vệ sinh lao động) | Định kỳ (chưa nạp văn bản hướng dẫn) | Luật ATVSLĐ (chưa nạp) | Công ty 10–20 tr (1–10 người) → 80–100 tr (≥ 301 người) (NĐ 283 Điều 36 khoản 1) |
-| 🦺 **Quan trắc môi trường lao động** | Hằng năm (chưa nạp văn bản hướng dẫn) | Luật ATVSLĐ (chưa nạp) | Công ty 40–80 tr (NĐ 283 Điều 38 khoản 3) |
-| 🦺 **Kiểm định máy, thiết bị có yêu cầu nghiêm ngặt** (nồi hơi, bình áp lực, cầu trục, xe nâng, thang máy…) | Theo chu kỳ kiểm định | Luật ATVSLĐ (chưa nạp) | Công ty 40–60 tr (1–3 máy) trở lên (NĐ 283 Điều 35 khoản 4) |
-| 🦺 **Báo cáo công tác ATVSLĐ**, thống kê tai nạn lao động | Định kỳ (chưa nạp hạn cụ thể) | Luật ATVSLĐ (chưa nạp) | Công ty 2–6 tr; báo cáo tai nạn 10–20 tr (NĐ 283 Điều 31 khoản 2, 3) |
+| 🦺 **Khám sức khỏe định kỳ** cho người lao động | **≥ 1 lần/năm**; nghề nặng nhọc, độc hại, người khuyết tật, chưa thành niên, cao tuổi: **≥ 6 tháng/lần** | Luật ATVSLĐ Điều 21 khoản 1 | Công ty 2–6 tr/người, tối đa 150 tr (NĐ 283 Điều 33 khoản 2) |
+| 🦺 **Huấn luyện ATVSLĐ** (an toàn vệ sinh lao động) | Định kỳ (chưa nạp văn bản hướng dẫn) | Luật ATVSLĐ Điều 14 | Công ty 10–20 tr (1–10 người) → 80–100 tr (≥ 301 người) (NĐ 283 Điều 36 khoản 1) |
+| 🦺 **Quan trắc môi trường lao động** | **≥ 1 lần/năm**; công khai kết quả | Luật ATVSLĐ Điều 18 | Công ty 40–80 tr (NĐ 283 Điều 38 khoản 3) |
+| 🦺 **Kiểm định máy, thiết bị có yêu cầu nghiêm ngặt** (nồi hơi, bình áp lực, cầu trục, xe nâng, thang máy…) | Theo chu kỳ kiểm định | Luật ATVSLĐ Điều 30, 31 | Công ty 40–60 tr (1–3 máy) trở lên (NĐ 283 Điều 35 khoản 4) |
+| 🦺 **Báo cáo công tác ATVSLĐ**, thống kê tai nạn lao động | Báo cáo tai nạn: **6 tháng và hằng năm**; báo cáo công tác ATVSLĐ: **hằng năm** (ngày hạn cụ thể ở văn bản hướng dẫn, chưa nạp) | Luật ATVSLĐ Điều 36, 81 | Công ty 2–6 tr; báo cáo tai nạn 10–20 tr (NĐ 283 Điều 31 khoản 2, 3) |
+| 🦺 **Kế hoạch ATVSLĐ** năm (lấy ý kiến công đoàn) | Đầu năm | Luật ATVSLĐ Điều 76 | Công ty 10–20 tr (NĐ 283 Điều 32 khoản 2) |
+| 🔥 **Tự kiểm tra PCCC thường xuyên** | ≤ 1 tháng/lần | NĐ 105/2025 Điều 14 khoản 1 | — |
+| 🔥 **Tự kiểm tra PCCC định kỳ** (biên bản PC02) | 6 tháng/lần (cơ sở Phụ lục II) hoặc 1 năm/lần | NĐ 105/2025 Điều 14 khoản 2 | Công ty 20–40 tr (NĐ 106 Điều 10 khoản 3) |
+| 🔥 **Báo cáo công tác PCCC** (PC04) | **Trước 15/6 và 15/12** ⏰ | NĐ 105/2025 Điều 14 khoản 2 | Trễ 6–10 tr; không gửi 10–20 tr (NĐ 106 Điều 10) |
+| 🔥 **Thực tập phương án chữa cháy, CNCH** | ≥ 1 lần/năm | NĐ 105/2025 Điều 16 | Công ty 30–40 tr (NĐ 106 Điều 26 khoản 4) |
+| 🔥 **Huấn luyện nghiệp vụ PCCC** | 5 năm/lần; bồi dưỡng hằng năm | NĐ 105/2025 Điều 29 | — |
+| 🔥 **Thiết bị truyền tin báo cháy** kết nối Cơ sở dữ liệu PCCC | **Chậm nhất 01/7/2027** ⏰ | Luật PCCC và CNCH Điều 54 khoản 4 | Công ty 40–60 tr (NĐ 106 Điều 28 khoản 6) |
+| 🌿 **Quan trắc nước thải định kỳ** (nếu không đấu nối khu công nghiệp) | 3 tháng/lần (cơ sở có đánh giá tác động môi trường) hoặc 6 tháng/lần, theo giấy phép môi trường | NĐ 08/2022 Điều 97 khoản 3 | (nghị định xử phạt môi trường chưa nạp) |
+| 🌿 **Báo cáo lưu giữ chất thải nguy hại quá 1 năm** (nếu có) | Hằng năm | NĐ 08/2022 Điều 71 khoản 1 điểm c | — |
+| 🌿 **Báo cáo công tác bảo vệ môi trường** | Hằng năm (hạn cụ thể chưa kiểm chứng) | Luật BVMT, thông tư (chưa nạp) | — |
 (nguồn: các văn bản và điều ghi trong bảng)
 
 ## B. Việc theo sự kiện
@@ -61,9 +78,15 @@ tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat]
 | Người lao động hết hạn tạm hoãn hợp đồng | Nhận người lao động trở lại | 15 ngày | BLLĐ Điều 31 |
 | Cho thôi việc vì tái cơ cấu, lý do kinh tế | Thông báo UBND tỉnh và người lao động | **Trước 30 ngày** | BLLĐ Điều 42 khoản 6 |
 | Phương án sử dụng lao động được thông qua | Công khai cho người lao động | 15 ngày | BLLĐ Điều 44 khoản 2 |
-| Giấy phép lao động người nước ngoài sắp hết hạn | Gia hạn (chỉ 1 lần, tối đa 2 năm) | Trước khi hết hạn | BLLĐ Điều 155 |
-| Người nước ngoài hết hạn, chấm dứt giấy phép lao động | Thu hồi giấy phép, nộp lại cơ quan cấp kèm văn bản báo cáo (phạt công ty 10–20 tr/người theo NĐ 283 Điều 13 khoản 2) | Theo NĐ 219/2025 (chưa nạp) | NĐ 219/2025 Điều 31 |
+| Giấy phép lao động người nước ngoài sắp hết hạn | Nộp hồ sơ gia hạn (chỉ 1 lần, tối đa 2 năm) | **45 đến 10 ngày** trước khi hết hạn | BLLĐ Điều 155; NĐ 219/2025 Điều 28 |
+| Tuyển người nước ngoài mới | Nộp hồ sơ cấp GPLĐ (gộp giải trình nhu cầu); ký hợp đồng sau khi có giấy phép | **60 đến 10 ngày** trước ngày làm việc | NĐ 219/2025 Điều 18, 22 |
+| Người nước ngoài hết hạn, chấm dứt giấy phép lao động | Thu hồi giấy phép, nộp lại cơ quan cấp kèm văn bản báo cáo (phạt công ty 10–20 tr/người theo NĐ 283 Điều 13 khoản 2) | **15 ngày** từ khi hết hiệu lực | NĐ 219/2025 Điều 31 khoản 1 |
 | 🦺 Đưa máy, thiết bị có yêu cầu nghiêm ngặt vào sử dụng | Khai báo với Sở Nội vụ (phạt công ty 2–4 tr theo NĐ 283 Điều 35 khoản 1) | **30 ngày** | NĐ 283 Điều 35 khoản 1 |
+| 🦺 Tai nạn lao động chết người hoặc bị thương nặng từ 2 người | Báo **ngay** cơ quan lao động tỉnh; có người chết báo cả Công an | Ngay | Luật ATVSLĐ Điều 34 khoản 1 |
+| 🦺 Tai nạn bị thương nhẹ, bị thương nặng 1 người | Lập Đoàn điều tra tai nạn cấp cơ sở | Khi xảy ra | Luật ATVSLĐ Điều 35 khoản 1 |
+| 🦺 Có kết luận giám định y khoa sau tai nạn lao động | Trả bồi thường hoặc trợ cấp | **5 ngày** | Luật ATVSLĐ Điều 38 khoản 7 |
+| 🔥 Đưa thiết bị truyền tin báo cháy vào dùng, thay đổi dữ liệu PCCC | Khai báo dữ liệu | **3 ngày** | NĐ 105/2025 Điều 26 |
+| 🌿 Giao chất thải nguy hại cho đơn vị xử lý | Lập chứng từ CTNH; sau **6 tháng** chưa nhận liên cuối thì báo cơ quan môi trường tỉnh | Mỗi lần giao | NĐ 08/2022 Điều 71 khoản 4 |
 | 🧪 Dùng **lần đầu** hóa chất cần kiểm soát đặc biệt (ví dụ Acetone, Toluene, MEK, HCl, H₂SO₄) hoặc đổi mục đích | Công bố loại hóa chất, mục đích sử dụng trên Cơ sở dữ liệu | **Trước 30 ngày** | NĐ 26/2026 Điều 15 |
 | 🧪 Bắt đầu tồn trữ hóa chất nguy hiểm | Ban hành **Biện pháp** (hoặc được duyệt **Kế hoạch** nếu vượt ngưỡng) | Trước khi tồn trữ | Luật Hóa chất Điều 37–38 |
 | 🧪 Ban hành Biện pháp / được duyệt Kế hoạch | Cập nhật lên Cơ sở dữ liệu chuyên ngành hóa chất | **30 ngày** | NĐ 25/2026 Điều 34 khoản 5, Điều 35 khoản 1 |
@@ -91,10 +114,12 @@ tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat]
 | 11a | Hồ sơ ATVSLĐ: kế hoạch ATVSLĐ, hồ sơ huấn luyện, khám sức khỏe, quan trắc môi trường lao động, kiểm định thiết bị, cấp phát bảo hộ (các hành vi bị phạt ở NĐ 283 Điều 31–38) | NĐ 283/2026 Điều 31–38 |
 | 12 | Danh sách công việc thuộc danh mục ảnh hưởng tới sinh sản (nếu có) và hồ sơ khám sức khỏe | TT 10/2020 Điều 11 |
 | 13 | 🧪 **Hồ sơ hóa chất** (12 loại): danh sách hóa chất, SDS, Biện pháp/Kế hoạch, người chịu trách nhiệm, hồ sơ huấn luyện, diễn tập, báo cáo năm, công bố, khai báo nhập khẩu… — chi tiết ở [[an-toan-hoa-chat]] | Luật Hóa chất 69/2025; NĐ 25, 26/2026 |
+| 14 | 🔥 **Hồ sơ PCCC** (15 loại): nội quy, quyết định Đội PCCC cơ sở, phương án PC06, biên bản tự kiểm tra PC02, báo cáo PC04, chứng nhận huấn luyện, bảo hiểm cháy nổ… | NĐ 105/2025 Điều 4 |
+| 15 | 🌿 **Hồ sơ môi trường**: giấy phép môi trường, hợp đồng và chứng từ chất thải nguy hại, biên bản bàn giao chất thải rắn, kết quả quan trắc, kế hoạch ứng phó sự cố môi trường | NĐ 08/2022 Điều 66, 71, 97, 108 |
 (nguồn: các văn bản và điều ghi trong bảng; cách gom nhóm là nhận định của Claude)
 
-> Danh sách C **chưa đầy đủ**: còn thiếu hồ sơ BHXH, phòng cháy chữa cháy, môi trường… vì wiki chưa có các luật đó.
-> 🧪 = nghĩa vụ về hóa chất; 🦺 = an toàn vệ sinh lao động; 💰 = tiền lương (thêm ngày 03/12/2026).
+> Danh sách C **chưa đầy đủ**: còn thiếu hồ sơ BHXH và phần môi trường theo Luật BVMT (chưa nạp).
+> 🧪 = hóa chất; 🦺 = an toàn vệ sinh lao động; 🔥 = phòng cháy chữa cháy; 🌿 = môi trường; 💰 = tiền lương.
 
 ## Liên quan
-- [[nghi-dinh-283-2026-nd-cp]] · [[nghi-dinh-399-2026-nd-cp]] · [[an-toan-hoa-chat]] · [[bao-cao-va-so-quan-ly-lao-dong]] · [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[tien-luong-va-lam-them-gio]] · [[lao-dong-nuoc-ngoai]]
+- [[nghi-dinh-283-2026-nd-cp]] · [[nghi-dinh-399-2026-nd-cp]] · [[an-toan-hoa-chat]] · [[an-toan-ve-sinh-lao-dong]] · [[phong-chay-chua-chay]] · [[bao-ve-moi-truong]] · [[bao-cao-va-so-quan-ly-lao-dong]] · [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[tien-luong-va-lam-them-gio]] · [[lao-dong-nuoc-ngoai]]

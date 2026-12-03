@@ -66,3 +66,14 @@ tags: [nhat-ky]
 - Sửa: [[lich-nghia-vu-hcns]] (điền cột mức phạt, thêm 🦺 ATVSLĐ và 💰 rà soát lương trước 01/01/2027), [[tien-luong-va-lam-them-gio]], [[index]].
 - ⚠️ Thay đổi ghi nhận: NĐ 12/2022 hết hiệu lực từ 10/9/2026; NĐ 293/2025 hết áp dụng từ 01/01/2027. Mức phạt trong NĐ 283 là mức cá nhân, công ty × 2 (Điều 7).
 - Phát hiện: nghị định hiện hành về lao động nước ngoài là NĐ 219/2025/NĐ-CP (07/8/2025), được NĐ 283 Điều 13 dẫn chiếu.
+
+## [2026-12-03] ingest | NĐ 219/2025 (lao động nước ngoài), bộ PCCC 2024–2026, Luật ATVSLĐ (hợp nhất 2024), NĐ 08/2022 môi trường (hợp nhất 2026)
+- Chị Thu cho biết còn phụ trách PCCC, môi trường, ATVSLĐ, hồ sơ người lao động nước ngoài; giao tìm văn bản hiện hành. Thư viện Pháp luật chặn máy tự động → lấy bản chính thức từ Công báo, datafiles.chinhphu.vn. Nạp hàng loạt.
+- Nguồn mới trong `raw/` (chỉ đọc): `nghi-dinh-219-2025-nd-cp.pdf`, `luat-pccc-cnch-2024.pdf`, `nghi-dinh-105-2025-nd-cp.pdf`, `nghi-dinh-106-2025-nd-cp.pdf`, `nghi-dinh-69-2026-nd-cp.pdf`, `nghi-dinh-347-2026-nd-cp.pdf`, `luat-atvsld-2015-vbhn-14-2024-phan-1.pdf`, `luat-atvsld-2015-vbhn-14-2024-phan-2.pdf`, `nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf`.
+- Phạm vi đọc: đọc kỹ các điều áp dụng cho doanh nghiệp; NĐ 08/2022 (333 trang) mới đọc mục lục và Điều 66, 71, 97, 98, 108, 109. Chi tiết ở dòng "Phạm vi đọc" từng trang.
+- Tạo tóm tắt nguồn: [[nghi-dinh-219-2025-nd-cp]], [[luat-pccc-cnch-2024]], [[nghi-dinh-105-2025-nd-cp]] (kèm NĐ 347/2026), [[nghi-dinh-106-2025-nd-cp]] (kèm NĐ 69/2026, 347/2026), [[luat-atvsld-2015-vbhn-14-2024]], [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]].
+- Tạo khái niệm: [[phong-chay-chua-chay]], [[an-toan-ve-sinh-lao-dong]], [[bao-ve-moi-truong]].
+- Sửa: [[lao-dong-nuoc-ngoai]], [[lich-nghia-vu-hcns]] (thêm 🔥 PCCC, 🌿 môi trường, bổ sung căn cứ 🦺 ATVSLĐ, hồ sơ C14–C15), [[index]], [[tong-quan]], [[nguyen-thi-thu]].
+- ⚠️ Thay đổi ghi nhận: Luật PCCC 2001, NĐ 136/2020, NĐ 50/2024, NĐ 83/2017 hết hiệu lực từ 01/7/2025; thủ tục giấy phép lao động gộp bước chấp thuận nhu cầu (NĐ 219); cơ quan môi trường nay là Bộ Nông nghiệp và Môi trường.
+- ⏰ Mốc: 15/6 và 15/12 báo cáo PCCC (PC04); 01/7/2027 lắp thiết bị truyền tin báo cháy.
+- Khoảng trống: Luật BVMT 72/2020, nghị định xử phạt môi trường và hóa chất, văn bản hướng dẫn Luật ATVSLĐ, TT 36/2025/TT-BCA.

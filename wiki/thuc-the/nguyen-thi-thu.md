@@ -23,6 +23,7 @@ tags: [nguoi-dung, ho-so, hcns]
 ## Công việc hằng ngày
 - Phục vụ sếp và đồng nghiệp: làm báo cáo, đối nhân xử thế, tiếp đón các đoàn kiểm tra (nguồn: ho-so-nguyen-thi-thu-2026-12-03.md, mục 3).
 - Việc tốn sức nhất: nghiên cứu văn bản luật để thực hiện (nguồn: như trên, mục 4).
+- Phạm vi phụ trách (Thu nói trong cuộc trò chuyện ngày 03/12/2026): ngoài nhân sự, còn phụ trách **PCCC, môi trường, an toàn vệ sinh lao động, hồ sơ người lao động nước ngoài**, và hóa chất (EHS).
 
 ## Mục tiêu
 - Dài hạn: có thêm thu nhập nhờ AI.
@@ -49,11 +50,13 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 ## Kiến thức đã có trong bộ não
 - Pháp luật lao động: [[bo-luat-lao-dong-2019]], [[nghi-dinh-145-2020-nd-cp]], [[thong-tu-10-2020-tt-bldtbxh]] (nạp 03/12/2026).
 - An toàn hóa chất / EHS: [[luat-hoa-chat-2025]] và 7 văn bản hướng dẫn (nạp 03/12/2026, từ thư mục EHS của Thu). Trang tổng hợp: [[an-toan-hoa-chat]].
+- Mức phạt, lương tối thiểu 2027, lao động nước ngoài: [[nghi-dinh-283-2026-nd-cp]], [[nghi-dinh-399-2026-nd-cp]], [[nghi-dinh-219-2025-nd-cp]].
+- EHS khác: [[phong-chay-chua-chay]], [[an-toan-ve-sinh-lao-dong]], [[bao-ve-moi-truong]].
 - Trang dùng hằng ngày: [[lich-nghia-vu-hcns]].
 
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
-- Thu có phụ trách cả EHS (an toàn hóa chất) không? Công ty dùng những hóa chất nào, tồn kho bao nhiêu?
+- ~~Thu có phụ trách cả EHS không?~~ Đã rõ: có (PCCC, môi trường, ATVSLĐ, hóa chất). Còn hỏi: công ty dùng hóa chất nào, có giấy phép môi trường chưa, nhà máy ở phường/xã nào (để xác định vùng lương)?
 - Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 

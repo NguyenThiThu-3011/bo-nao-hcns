@@ -27,6 +27,9 @@ tags: [muc-luc]
 - [[doi-thoai-tai-noi-lam-viec]] — Đối thoại định kỳ, theo yêu cầu, khi có vụ việc; số đại diện theo quy mô; checklist.
 - [[bao-cao-va-so-quan-ly-lao-dong]] — ⏰ Báo cáo thay đổi lao động trước 05/6 và 05/12; các trường của sổ quản lý lao động.
 - [[lao-dong-nuoc-ngoai]] — Điều kiện, giấy phép lao động (tối đa 2 năm), trường hợp miễn, nghĩa vụ của doanh nghiệp FDI.
+- [[phong-chay-chua-chay]] — 🔥 PCCC: bộ văn bản hiện hành, checklist 12 việc (báo cáo PC04 trước 15/6 và 15/12, thiết bị truyền tin báo cháy trước 01/7/2027).
+- [[an-toan-ve-sinh-lao-dong]] — 🦺 ATVSLĐ: checklist 13 việc hằng năm, 5 bước khi có tai nạn lao động, mức phạt công ty.
+- [[bao-ve-moi-truong]] — 🌿 Môi trường: chất thải nguy hại, quan trắc, kế hoạch ứng phó sự cố; phân biệt 2 loại quan trắc. Còn thiếu Luật BVMT.
 - [[an-toan-hoa-chat]] — 🧪 Checklist 15 nghĩa vụ + 12 hồ sơ cho công ty sử dụng hóa chất; Kế hoạch hay Biện pháp; mốc 31/12/2026.
 
 ## Tóm tắt nguồn
@@ -45,6 +48,12 @@ tags: [muc-luc]
 - [[danh-muc-tthc-hoa-chat-moi]] — Danh mục 39 thủ tục mới, 2 sửa đổi, 42 bãi bỏ (bản dự thảo kèm QĐ 87).
 - [[nghi-dinh-283-2026-nd-cp]] — Mức phạt lao động, BHXH, ATVSLĐ, lao động nước ngoài (hiệu lực 10/9/2026, thay NĐ 12/2022). Công ty phạt × 2.
 - [[nghi-dinh-399-2026-nd-cp]] — Lương tối thiểu vùng từ 01/01/2027: vùng II 5.080.000 đ; danh sách phường, xã Bắc Ninh theo vùng.
+- [[nghi-dinh-219-2025-nd-cp]] — Giấy phép lao động người nước ngoài (hiệu lực 07/8/2025): 4 vị trí, miễn giấy phép, hồ sơ 7 loại, nộp 60–10 ngày trước.
+- [[luat-pccc-cnch-2024]] — Luật PCCC và CNCH 55/2024/QH15, hiệu lực 01/7/2025, thay Luật PCCC 2001.
+- [[nghi-dinh-105-2025-nd-cp]] — Hướng dẫn Luật PCCC: hồ sơ, tự kiểm tra, đội PCCC cơ sở, huấn luyện, diễn tập (sửa bởi NĐ 347/2026).
+- [[nghi-dinh-106-2025-nd-cp]] — Xử phạt PCCC (sửa bởi NĐ 69/2026, NĐ 347/2026). Công ty phạt × 2, tối đa 100 tr.
+- [[luat-atvsld-2015-vbhn-14-2024]] — Luật An toàn, vệ sinh lao động 84/2015 (bản hợp nhất 2024): khám sức khỏe, quan trắc, tai nạn lao động, bộ máy ATVSLĐ.
+- [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]] — Hướng dẫn Luật BVMT (bản hợp nhất 4/2026): chất thải, chất thải nguy hại, quan trắc nước thải, khí thải, sự cố môi trường.
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.
@@ -52,4 +61,4 @@ tags: [muc-luc]
 ## Khác
 - [[tong-quan]] — Trang tổng quan: wiki này nói về gì, hiện trạng nguồn.
 - [[log]] — Nhật ký hoạt động chỉ-thêm (append-only) theo thời gian.
-- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất + 🦺 ATVSLĐ, có cột mức phạt theo NĐ 283/2026, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.
+- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất + 🦺 ATVSLĐ + 🔥 PCCC + 🌿 môi trường + lao động nước ngoài, có cột mức phạt theo NĐ 283/2026, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.
