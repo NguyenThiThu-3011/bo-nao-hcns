@@ -115,3 +115,6 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Lập trang Facebook mới, đăng video nhà mỗi ngày, bật kiếm tiền, gắn link Shopee
 - Thêm mục 7 vào [[ke-hoach-kenh-ban-hang]].
+
+## [2026-12-03] query | Mục tiêu kênh 5–7 tr/tháng; Thu muốn Claude tự liên kết tài khoản, dựng và đăng video
+- Thêm mục 8 vào [[ke-hoach-kenh-ban-hang]]; cập nhật [[nguyen-thi-thu]]. Claude dựng video được, không đăng thay được.

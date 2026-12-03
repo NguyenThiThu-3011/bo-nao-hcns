@@ -78,6 +78,21 @@ tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 | Bật kiếm tiền | Điều kiện của Facebook **thay đổi thường xuyên**; mình **không chắc** ngưỡng hiện tại → xem trong mục Kiếm tiền của trang khi đủ video |
 | Rủi ro | Facebook thường **không trả tiền cho nội dung không nguyên bản** (đăng lại video của người khác) → chỉ đăng video **tự quay** |
 
+## 8. Mục tiêu và cách phối hợp (Thu chốt 03/12/2026)
+| Mục | Nội dung |
+|---|---|
+| Mục tiêu TikTok | **5–7 triệu đồng hoa hồng mỗi tháng** |
+| Mục tiêu Facebook | Xây kênh trước, chưa đặt mục tiêu tiền |
+| Công thức | Hoa hồng = số đơn × giá sản phẩm × tỉ lệ hoa hồng. Tỉ lệ thực tế xem trong TikTok Shop / Shopee Affiliate từng sản phẩm (wiki chưa có số liệu) |
+
+Chia việc:
+| Việc | Ai làm |
+|---|---|
+| Kịch bản, danh sách cảnh cần quay, chữ trên video, mô tả, hashtag | Claude |
+| Quay video, chụp ảnh theo kịch bản | Thu |
+| Dựng video (cắt ghép, chữ phụ đề, tỉ lệ 9:16) từ file Thu gửi | Claude (máy làm việc có ffmpeg) |
+| Đăng video, gắn link sản phẩm, bật kiếm tiền | **Thu** — Claude không đăng nhập được tài khoản mạng xã hội (không có kết nối, mạng chặn, và không nhận mật khẩu) |
+
 ## Câu hỏi mở
 - Mục tiêu cụ thể của Thu cho kênh (30 ngày, 3 tháng, 1 năm)?
 - Thu thích phong cách nhà nào (hiện đại, tối giản, Hàn, gỗ ấm…)?
