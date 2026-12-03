@@ -7,11 +7,15 @@ nguon:
   - raw/bo-luat-lao-dong-2019.doc
   - raw/nghi-dinh-145-2020-nd-cp.doc
   - raw/thong-tu-10-2020-tt-bldtbxh.pdf
-tags: [tong-hop, han-nop, checklist, thanh-tra]
+  - raw/luat-hoa-chat-2025.pdf
+  - raw/nghi-dinh-25-2026-nd-cp.pdf
+  - raw/nghi-dinh-26-2026-nd-cp.pdf
+  - raw/thong-tu-02-2026-tt-bct.pdf
+tags: [tong-hop, han-nop, checklist, thanh-tra, hoa-chat]
 ---
 # Lịch nghĩa vụ HCNS: phải làm gì – hạn khi nào – căn cứ
 
-> Trang tổng hợp **các nghĩa vụ có thời hạn** rút từ 3 văn bản hiện hành: [[bo-luat-lao-dong-2019]], [[nghi-dinh-145-2020-nd-cp]], [[thong-tu-10-2020-tt-bldtbxh]]. Dùng làm lịch nhắc việc và checklist khi tiếp đoàn kiểm tra.
+> Trang tổng hợp **các nghĩa vụ có thời hạn** rút từ các văn bản hiện hành: lao động ([[bo-luat-lao-dong-2019]], [[nghi-dinh-145-2020-nd-cp]], [[thong-tu-10-2020-tt-bldtbxh]]) và hóa chất ([[luat-hoa-chat-2025]], [[nghi-dinh-25-2026-nd-cp]], [[nghi-dinh-26-2026-nd-cp]], [[thong-tu-02-2026-tt-bct]]; tổng hợp ở [[an-toan-hoa-chat]]). Dùng làm lịch nhắc việc và checklist khi tiếp đoàn kiểm tra.
 > ⚠️ Cột **"Mức phạt"** chưa điền: cần nạp **Nghị định 12/2022/NĐ-CP** (xử phạt vi phạm hành chính về lao động, BHXH). Mình nhớ số hiệu như vậy nhưng không chắc văn bản đó còn nguyên hay đã được sửa đổi.
 
 ## A. Việc định kỳ trong năm
@@ -26,6 +30,9 @@ tags: [tong-hop, han-nop, checklist, thanh-tra]
 | Lập kế hoạch và kinh phí đào tạo | Hằng năm | BLLĐ Điều 60 khoản 1 | — |
 | Xác định lại danh sách đại diện đối thoại | Ít nhất 2 năm/lần | NĐ 145 Điều 38 khoản 3 | — |
 | Lập lịch nghỉ phép năm (tham khảo ý kiến người lao động, thông báo trước) | Đầu năm (nhận định của Claude) | BLLĐ Điều 113 khoản 4 | — |
+| 🧪 **Báo cáo tình hình hoạt động hóa chất năm trước** lên Cơ sở dữ liệu chuyên ngành hóa chất (mẫu TT 01 Phụ lục XVII) | **Trước 15/02** ⏰ | NĐ 26/2026 Điều 27 khoản 3 điểm b | (chưa có nguồn) |
+| 🧪 **Diễn tập ứng phó sự cố hóa chất** (bắt buộc nếu thuộc diện Kế hoạch); báo cáo Mẫu 04; cập nhật lên Cơ sở dữ liệu | Hằng năm | Luật Hóa chất Điều 39 khoản 3; NĐ 25/2026 Điều 36 khoản 2; TT 02/2026 Điều 5 | (chưa có nguồn) |
+| 🧪 **Huấn luyện an toàn hóa chất** 3 nhóm (lần đầu ≥ 8 giờ, lần sau ≥ 4 giờ) | **2 năm/lần** | NĐ 25/2026 Điều 29, 32 | (chưa có nguồn) |
 (nguồn: các văn bản và điều ghi trong bảng)
 
 ## B. Việc theo sự kiện
@@ -47,6 +54,14 @@ tags: [tong-hop, han-nop, checklist, thanh-tra]
 | Cho thôi việc vì tái cơ cấu, lý do kinh tế | Thông báo UBND tỉnh và người lao động | **Trước 30 ngày** | BLLĐ Điều 42 khoản 6 |
 | Phương án sử dụng lao động được thông qua | Công khai cho người lao động | 15 ngày | BLLĐ Điều 44 khoản 2 |
 | Giấy phép lao động người nước ngoài sắp hết hạn | Gia hạn (chỉ 1 lần, tối đa 2 năm) | Trước khi hết hạn | BLLĐ Điều 155 |
+| 🧪 Dùng **lần đầu** hóa chất cần kiểm soát đặc biệt (ví dụ Acetone, Toluene, MEK, HCl, H₂SO₄) hoặc đổi mục đích | Công bố loại hóa chất, mục đích sử dụng trên Cơ sở dữ liệu | **Trước 30 ngày** | NĐ 26/2026 Điều 15 |
+| 🧪 Bắt đầu tồn trữ hóa chất nguy hiểm | Ban hành **Biện pháp** (hoặc được duyệt **Kế hoạch** nếu vượt ngưỡng) | Trước khi tồn trữ | Luật Hóa chất Điều 37–38 |
+| 🧪 Ban hành Biện pháp / được duyệt Kế hoạch | Cập nhật lên Cơ sở dữ liệu chuyên ngành hóa chất | **30 ngày** | NĐ 25/2026 Điều 34 khoản 5, Điều 35 khoản 1 |
+| 🧪 Thêm hóa chất, tăng khối lượng, đổi dây chuyền | Sửa Biện pháp / lập lại Kế hoạch; phần thay đổi chỉ chạy sau khi xong | Trước khi vận hành phần thay đổi | NĐ 25/2026 Điều 36 |
+| 🧪 Người lao động đổi vị trí, đổi hóa chất, kiểm tra 2 lần không đạt | Huấn luyện lại an toàn hóa chất | Khi phát sinh | NĐ 25/2026 Điều 29 khoản 2 |
+| 🧪 Nhập khẩu hóa chất Chương 28, 29 (≥ 10 kg) | Khai báo qua Cổng một cửa quốc gia | Trước thông quan | NĐ 26/2026 Điều 6 |
+| 🧪 Xảy ra sự cố hóa chất | Ứng phó theo Biện pháp/Kế hoạch; báo cơ quan khi vượt khả năng; báo cáo sự cố | Ngay | Luật Hóa chất Điều 41 khoản 3 |
+| 🧪 Có Biện pháp cũ nhưng tổng tỉ lệ ≥ 1 theo cách tính mới | Lập **Kế hoạch**, trình phê duyệt | **Trước 31/12/2026** ⏰ | NĐ 25/2026 Điều 40 khoản 2 |
 (nguồn: các văn bản và điều ghi trong bảng)
 
 ## C. Hồ sơ cần sẵn sàng khi có đoàn kiểm tra (gợi ý từ nguồn đã nạp)
@@ -64,9 +79,11 @@ tags: [tong-hop, han-nop, checklist, thanh-tra]
 | 10 | Hồ sơ kỷ luật (biên bản, thông báo họp, quyết định) | NĐ 145 Điều 70 |
 | 11 | Giấy phép lao động của người nước ngoài | BLLĐ Điều 151–153 |
 | 12 | Danh sách công việc thuộc danh mục ảnh hưởng tới sinh sản (nếu có) và hồ sơ khám sức khỏe | TT 10/2020 Điều 11 |
+| 13 | 🧪 **Hồ sơ hóa chất** (12 loại): danh sách hóa chất, SDS, Biện pháp/Kế hoạch, người chịu trách nhiệm, hồ sơ huấn luyện, diễn tập, báo cáo năm, công bố, khai báo nhập khẩu… — chi tiết ở [[an-toan-hoa-chat]] | Luật Hóa chất 69/2025; NĐ 25, 26/2026 |
 (nguồn: các văn bản và điều ghi trong bảng; cách gom nhóm là nhận định của Claude)
 
-> Danh sách C **chưa đầy đủ**: còn thiếu hồ sơ BHXH, an toàn vệ sinh lao động, phòng cháy chữa cháy… vì wiki chưa có các luật đó.
+> Danh sách C **chưa đầy đủ**: còn thiếu hồ sơ BHXH, an toàn vệ sinh lao động, phòng cháy chữa cháy, môi trường… vì wiki chưa có các luật đó.
+> 🧪 = nghĩa vụ về hóa chất (thêm ngày 03/12/2026).
 
 ## Liên quan
-- [[bao-cao-va-so-quan-ly-lao-dong]] · [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[tien-luong-va-lam-them-gio]] · [[lao-dong-nuoc-ngoai]]
+- [[an-toan-hoa-chat]] · [[bao-cao-va-so-quan-ly-lao-dong]] · [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[tien-luong-va-lam-them-gio]] · [[lao-dong-nuoc-ngoai]]

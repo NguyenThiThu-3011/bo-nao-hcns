@@ -62,4 +62,4 @@ Công ty còn phải **tuyên truyền, phổ biến** quy định và kịp th�
 **Hậu quả:** người bị quấy rối được nghỉ việc ngay, không cần báo trước (nguồn: bo-luat-lao-dong-2019.doc, Điều 35 khoản 2 điểm d). Người quấy rối có thể bị **sa thải** nếu hành vi đã được quy định trong nội quy (nguồn: như trên, Điều 125 khoản 2).
 
 ## Liên quan
-- [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[cham-dut-hop-dong-lao-dong]] · [[thoi-gio-lam-viec-nghi-ngoi]]
+- [[noi-quy-lao-dong]] · [[ky-luat-lao-dong]] · [[cham-dut-hop-dong-lao-dong]] · [[thoi-gio-lam-viec-nghi-ngoi]] · [[an-toan-hoa-chat]] (công việc tiếp xúc hóa chất)

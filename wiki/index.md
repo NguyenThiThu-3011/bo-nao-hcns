@@ -27,6 +27,7 @@ tags: [muc-luc]
 - [[doi-thoai-tai-noi-lam-viec]] — Đối thoại định kỳ, theo yêu cầu, khi có vụ việc; số đại diện theo quy mô; checklist.
 - [[bao-cao-va-so-quan-ly-lao-dong]] — ⏰ Báo cáo thay đổi lao động trước 05/6 và 05/12; các trường của sổ quản lý lao động.
 - [[lao-dong-nuoc-ngoai]] — Điều kiện, giấy phép lao động (tối đa 2 năm), trường hợp miễn, nghĩa vụ của doanh nghiệp FDI.
+- [[an-toan-hoa-chat]] — 🧪 Checklist 15 nghĩa vụ + 12 hồ sơ cho công ty sử dụng hóa chất; Kế hoạch hay Biện pháp; mốc 31/12/2026.
 
 ## Tóm tắt nguồn
 - [[ho-so-nguyen-thi-thu-2026-12-03]] — Tóm tắt hồ sơ tự phỏng vấn của chị Thu ngày 03/12/2026.
@@ -34,6 +35,14 @@ tags: [muc-luc]
 - [[nghi-dinh-145-2020-nd-cp]] — Nghị định hướng dẫn chính của BLLĐ, hiệu lực 01/02/2021; bãi bỏ NĐ 05/2015.
 - [[thong-tu-10-2020-tt-bldtbxh]] — Nội dung hợp đồng lao động, cách chia khoản lương, danh mục nghề ảnh hưởng sinh sản.
 - [[nghi-dinh-05-2015-nd-cp]] — ⚠️ ĐÃ HẾT HIỆU LỰC (01/02/2021). Chỉ để đối chiếu với văn bản cũ.
+- [[luat-hoa-chat-2025]] — Luật Hóa chất 69/2025/QH15, hiệu lực 01/01/2026: 7 chương, 12 nghĩa vụ chính, chuyển tiếp.
+- [[nghi-dinh-24-2026-nd-cp]] — 4 danh mục hóa chất; Acetone, Toluene, HCl… là "cần kiểm soát đặc biệt"; ngưỡng phải lập Kế hoạch.
+- [[nghi-dinh-25-2026-nd-cp]] — An toàn hóa chất: người phụ trách, huấn luyện 2 năm/lần, Kế hoạch/Biện pháp, hạn 31/12/2026.
+- [[nghi-dinh-26-2026-nd-cp]] — Quản lý hoạt động hóa chất: báo cáo năm trước 15/02, khai báo nhập khẩu, công bố trước 30 ngày.
+- [[thong-tu-01-2026-tt-bct]] — Phiếu an toàn hóa chất 16 mục, mẫu báo cáo/công bố trên Cơ sở dữ liệu, 10 hóa chất trong sản phẩm.
+- [[thong-tu-02-2026-tt-bct]] — Bố cục mẫu Biện pháp/Kế hoạch ứng phó sự cố; quy trình và báo cáo diễn tập (Mẫu 04).
+- [[qd-cong-bo-tthc-luat-hoa-chat]] — QĐ 87/QĐ-BCT 18/01/2026: công bố thủ tục hành chính hóa chất; xác nhận số hiệu bộ văn bản mới.
+- [[danh-muc-tthc-hoa-chat-moi]] — Danh mục 39 thủ tục mới, 2 sửa đổi, 42 bãi bỏ (bản dự thảo kèm QĐ 87).
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.
@@ -41,4 +50,4 @@ tags: [muc-luc]
 ## Khác
 - [[tong-quan]] — Trang tổng quan: wiki này nói về gì, hiện trạng nguồn.
 - [[log]] — Nhật ký hoạt động chỉ-thêm (append-only) theo thời gian.
-- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.
+- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ lao động + 🧪 hóa chất, định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.

@@ -45,3 +45,15 @@ tags: [nhat-ky]
 ## [2026-12-03] schema | Thêm mục 11 "Lưu trữ bộ não (GitHub)" vào CLAUDE.md
 - Chị Thu đã tạo kho riêng tư `NguyenThiThu-3011/bo-nao-hcns` và cấp quyền cho Claude.
 - Từ nay bộ não được lưu lên GitHub sau mỗi lần làm việc; dùng được ở mọi máy.
+
+## [2026-12-03] ingest | Bộ văn bản Luật Hóa chất 2025 và hướng dẫn 2026 (8 nguồn, nạp hàng loạt)
+- Chị Thu gửi 8 file từ thư mục `D:\thu\EHS\luật hóa chất 2026` và yêu cầu đọc, tóm tắt, nạp → nạp hàng loạt.
+- Nguồn mới trong `raw/` (chỉ đọc): `luat-hoa-chat-2025.pdf`, `nghi-dinh-24-2026-nd-cp.pdf`, `nghi-dinh-25-2026-nd-cp.pdf`, `nghi-dinh-26-2026-nd-cp.pdf`, `thong-tu-01-2026-tt-bct.pdf`, `thong-tu-02-2026-tt-bct.pdf`, `qd-cong-bo-tthc-luat-hoa-chat.pdf`, `danh-muc-tthc-hoa-chat-moi.docx`.
+- 6 file PDF là bản scan (~400 trang) → chuyển thành chữ bằng OCR tiếng Việt (tesseract). Có thể sai dấu, tên hóa chất, mã CAS; đã soát số điều, khoản, mốc thời gian.
+- Phạm vi đọc: Luật đọc đủ 48 điều; NĐ 25 đọc kỹ Chương V–VIII; NĐ 26 đọc kỹ các điều áp dụng cho bên sử dụng; NĐ 24, TT 01, TT 02 đọc thân văn bản + phụ lục chính (không chép từng dòng danh mục). Chi tiết ở từng trang tóm tắt.
+- Tạo tóm tắt nguồn: [[luat-hoa-chat-2025]], [[nghi-dinh-24-2026-nd-cp]], [[nghi-dinh-25-2026-nd-cp]], [[nghi-dinh-26-2026-nd-cp]], [[thong-tu-01-2026-tt-bct]], [[thong-tu-02-2026-tt-bct]], [[qd-cong-bo-tthc-luat-hoa-chat]], [[danh-muc-tthc-hoa-chat-moi]].
+- Tạo khái niệm: [[an-toan-hoa-chat]].
+- Sửa: [[lich-nghia-vu-hcns]] (thêm 13 mục 🧪 hóa chất), [[index]], [[tong-quan]], [[nguyen-thi-thu]], [[noi-quy-lao-dong]], [[lao-dong-nu-va-thai-san]], [[thong-tu-10-2020-tt-bldtbxh]].
+- ⚠️ Thay đổi ghi nhận: Luật Hóa chất 2007, NĐ 113/2017, NĐ 82/2022, TT 32/2017, TT 17/2022 đã hết hiệu lực (wiki chưa có các văn bản cũ này nên không có trang để đánh dấu hai phía).
+- ⚠️ Mâu thuẫn trong văn bản (có thể do OCR): NĐ 25 Điều 27 và Điều 31 dẫn khác phụ lục; TT 01 Điều 2 dẫn nhóm 1 ở Phụ lục II NĐ 24 (thực tế Phụ lục III). Ghi ở trang tóm tắt tương ứng.
+- ⏰ Mốc gấp: 31/12/2026 (chuyển Biện pháp sang Kế hoạch nếu tổng tỉ lệ ≥ 1; hóa chất mới vào danh mục). Hằng năm: báo cáo hoạt động hóa chất trước 15/02.

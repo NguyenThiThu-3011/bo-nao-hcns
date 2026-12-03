@@ -48,14 +48,17 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 
 ## Kiến thức đã có trong bộ não
 - Pháp luật lao động: [[bo-luat-lao-dong-2019]], [[nghi-dinh-145-2020-nd-cp]], [[thong-tu-10-2020-tt-bldtbxh]] (nạp 03/12/2026).
+- An toàn hóa chất / EHS: [[luat-hoa-chat-2025]] và 7 văn bản hướng dẫn (nạp 03/12/2026, từ thư mục EHS của Thu). Trang tổng hợp: [[an-toan-hoa-chat]].
 - Trang dùng hằng ngày: [[lich-nghia-vu-hcns]].
 
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
+- Thu có phụ trách cả EHS (an toàn hóa chất) không? Công ty dùng những hóa chất nào, tồn kho bao nhiêu?
 - Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
 - Hợp đồng/nội quy công ty có hạn chế làm thêm không?
 
 ## Liên quan
 - [[ho-so-nguyen-thi-thu-2026-12-03]]
 - [[lich-nghia-vu-hcns]]
+- [[an-toan-hoa-chat]]
 - [[tong-quan]]

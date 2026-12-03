@@ -45,4 +45,4 @@ tags: [luat, lao-dong, thong-tu, hop-dong-lao-dong]
 - Phụ lục danh mục nghề rất dài, mình mới lướt phần đầu. Nếu công ty Thu có công việc nặng nhọc như hàn, vận hành máy, mang vác trên 50 kg… thì cần tra kỹ từng dòng.
 
 ## Liên quan
-- [[bo-luat-lao-dong-2019]] · [[nghi-dinh-145-2020-nd-cp]] · [[hop-dong-lao-dong]]
+- [[bo-luat-lao-dong-2019]] · [[nghi-dinh-145-2020-nd-cp]] · [[hop-dong-lao-dong]] · [[an-toan-hoa-chat]]

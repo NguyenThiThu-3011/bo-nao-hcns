@@ -49,4 +49,4 @@ Mục d (quấy rối tình dục) và mục e (tạm chuyển việc) **là m�
 > ⚠️ THAY ĐỔI SO VỚI LUẬT CŨ: Theo NĐ 05/2015, công ty dưới 10 lao động chỉ đơn giản là "không phải đăng ký nội quy" (nguồn: nghi-dinh-05-2015-nd-cp.doc, Điều 28 khoản 9). Quy định hiện hành yêu cầu thêm: phải thỏa thuận nội dung kỷ luật trong hợp đồng (nguồn: nghi-dinh-145-2020-nd-cp.doc, Điều 69 khoản 1).
 
 ## Liên quan
-- [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[lao-dong-nu-va-thai-san]] · [[lich-nghia-vu-hcns]]
+- [[ky-luat-lao-dong]] · [[doi-thoai-tai-noi-lam-viec]] · [[lao-dong-nu-va-thai-san]] · [[lich-nghia-vu-hcns]] · [[an-toan-hoa-chat]] (quy định an toàn hóa chất nên đưa vào nội quy)
