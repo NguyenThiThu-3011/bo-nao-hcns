@@ -1,0 +1,61 @@
+---
+tieu_de: "Nguyễn Thị Thu"
+loai: thuc-the
+ngay_tao: 2026-12-03
+ngay_cap_nhat: 2026-12-03
+nguon:
+  - raw/ho-so-nguyen-thi-thu-2026-12-03.md
+tags: [nguoi-dung, ho-so, hcns]
+---
+# Nguyễn Thị Thu
+
+> Chủ của "Bộ não thứ hai" này. Trưởng phòng HCNS (hành chính – nhân sự) ở một doanh nghiệp nước ngoài tại Bắc Ninh, đang muốn xây thêm kênh bán hàng TikTok để có thêm thu nhập.
+
+## Thông tin cơ bản
+| Mục | Nội dung |
+|---|---|
+| Cách gọi | Thu (Claude xưng "mình", gọi "Thu" hoặc "chị Thu") |
+| Tuổi | 30–45 |
+| Nơi sống | Bắc Ninh |
+| Vị trí | Trưởng phòng HCNS, doanh nghiệp nước ngoài |
+(nguồn: ho-so-nguyen-thi-thu-2026-12-03.md, mục 1–2)
+
+## Công việc hằng ngày
+- Phục vụ sếp và đồng nghiệp: làm báo cáo, đối nhân xử thế, tiếp đón các đoàn kiểm tra (nguồn: ho-so-nguyen-thi-thu-2026-12-03.md, mục 3).
+- Việc tốn sức nhất: nghiên cứu văn bản luật để thực hiện (nguồn: như trên, mục 4).
+
+## Mục tiêu
+- Dài hạn: có thêm thu nhập nhờ AI.
+- 30 ngày tới (từ 03/12/2026): làm tốt công việc HCNS và xây một kênh bán hàng TikTok.
+(nguồn: như trên, mục 5)
+
+## Công cụ đang dùng
+Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùng AI thường xuyên (nguồn: như trên, mục 6).
+
+## Cách làm việc với chị Thu
+| Quy tắc | Chi tiết |
+|---|---|
+| Giọng | Tiếng Việt đời thường, câu ngắn, ngắn gọn, đi thẳng |
+| Hình thức | Có bảng cho dễ nhìn |
+| Từ khó / tiếng Anh | Giải nghĩa ngay |
+| Không hỏi lại trước khi làm | Thiếu thông tin thì tự chọn ví dụ hợp hồ sơ, làm ra kết quả hoàn chỉnh, rồi hỏi 1 câu để chỉnh |
+| Trung thực | Không bịa số liệu, tên người, văn bản. Không chắc thì nói "mình không chắc" |
+| Luật | Tìm hiểu kỹ luật trước khi tư vấn; luôn ghi nguồn |
+| Quyền quyết định | Máy đề xuất, Thu quyết |
+| Phương pháp | Đúng, Đủ, Đều (phương pháp Trang Cara) |
+| Kết thúc câu trả lời | Gợi ý 2–3 việc tiếp theo, mỗi việc là một câu lệnh ngắn trong ngoặc kép để chép gửi lại |
+(nguồn: như trên, mục 7 và phần "Quy tắc khi làm việc với tôi")
+
+## Kiến thức đã có trong bộ não
+- Pháp luật lao động: [[bo-luat-lao-dong-2019]], [[nghi-dinh-145-2020-nd-cp]], [[thong-tu-10-2020-tt-bldtbxh]] (nạp 03/12/2026).
+- Trang dùng hằng ngày: [[lich-nghia-vu-hcns]].
+
+## Câu hỏi mở
+- Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
+- Kênh TikTok định bán sản phẩm gì? Đã có kênh chưa?
+- Hợp đồng/nội quy công ty có hạn chế làm thêm không?
+
+## Liên quan
+- [[ho-so-nguyen-thi-thu-2026-12-03]]
+- [[lich-nghia-vu-hcns]]
+- [[tong-quan]]

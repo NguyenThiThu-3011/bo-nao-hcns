@@ -1,0 +1,44 @@
+---
+tieu_de: "Mục lục wiki"
+loai: tong-quan
+ngay_tao: 2026-12-03
+ngay_cap_nhat: 2026-12-03
+nguon: []
+tags: [muc-luc]
+---
+# Mục lục wiki — Dự án Chuyên gia HCNS
+
+> Danh mục MỌI trang trong wiki, theo hạng mục. Mỗi trang một dòng: `- [[ten-file]] — tóm tắt một dòng`.
+> Cập nhật MỖI lần nạp nguồn hoặc tạo trang mới. Xem tổng quan tại [[tong-quan]], nhật ký tại [[log]].
+
+## Thực thể
+- [[nguyen-thi-thu]] — Hồ sơ chị Thu: trưởng phòng HCNS doanh nghiệp FDI ở Bắc Ninh, mục tiêu và cách muốn được giúp.
+- [[to-chuc-dai-dien-nguoi-lao-dong]] — Công đoàn cơ sở / tổ chức của người lao động: khi nào phải hỏi ý kiến, nghĩa vụ của công ty.
+
+## Khái niệm
+- [[hop-dong-lao-dong]] — Loại hợp đồng, 10 nội dung bắt buộc, thử việc, phụ lục, chuyển việc, hợp đồng đào tạo, bảo mật.
+- [[cham-dut-hop-dong-lao-dong]] — Báo trước, đơn phương chấm dứt, trường hợp cấm, hậu quả trái luật, checklist thủ tục nghỉ việc.
+- [[tro-cap-thoi-viec-mat-viec-lam]] — Công thức, cách làm tròn, lương tính trợ cấp, ví dụ minh họa.
+- [[tien-luong-va-lam-them-gio]] — Nghĩa vụ trả lương, quy đổi lương, giới hạn và đơn giá làm thêm giờ, lương ngừng việc.
+- [[thoi-gio-lam-viec-nghi-ngoi]] — Giờ làm, nghỉ lễ 11 ngày, phép năm, nghỉ việc riêng.
+- [[noi-quy-lao-dong]] — 9 nội dung bắt buộc, quy trình ban hành và đăng ký (10 ngày, hiệu lực sau 15 ngày).
+- [[ky-luat-lao-dong]] — 4 hình thức, 4 trường hợp sa thải, thời hiệu, quy trình 7 bước, bồi thường thiệt hại.
+- [[lao-dong-nu-va-thai-san]] — Bảo vệ thai sản, nghỉ thai sản 6 tháng, công ty nhiều lao động nữ, phòng chống quấy rối tình dục.
+- [[doi-thoai-tai-noi-lam-viec]] — Đối thoại định kỳ, theo yêu cầu, khi có vụ việc; số đại diện theo quy mô; checklist.
+- [[bao-cao-va-so-quan-ly-lao-dong]] — ⏰ Báo cáo thay đổi lao động trước 05/6 và 05/12; các trường của sổ quản lý lao động.
+- [[lao-dong-nuoc-ngoai]] — Điều kiện, giấy phép lao động (tối đa 2 năm), trường hợp miễn, nghĩa vụ của doanh nghiệp FDI.
+
+## Tóm tắt nguồn
+- [[ho-so-nguyen-thi-thu-2026-12-03]] — Tóm tắt hồ sơ tự phỏng vấn của chị Thu ngày 03/12/2026.
+- [[bo-luat-lao-dong-2019]] — Bộ luật Lao động 45/2019/QH14, hiệu lực 01/01/2021: cấu trúc 17 chương, 10 điểm then chốt.
+- [[nghi-dinh-145-2020-nd-cp]] — Nghị định hướng dẫn chính của BLLĐ, hiệu lực 01/02/2021; bãi bỏ NĐ 05/2015.
+- [[thong-tu-10-2020-tt-bldtbxh]] — Nội dung hợp đồng lao động, cách chia khoản lương, danh mục nghề ảnh hưởng sinh sản.
+- [[nghi-dinh-05-2015-nd-cp]] — ⚠️ ĐÃ HẾT HIỆU LỰC (01/02/2021). Chỉ để đối chiếu với văn bản cũ.
+
+## So sánh
+- [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.
+
+## Khác
+- [[tong-quan]] — Trang tổng quan: wiki này nói về gì, hiện trạng nguồn.
+- [[log]] — Nhật ký hoạt động chỉ-thêm (append-only) theo thời gian.
+- [[lich-nghia-vu-hcns]] — (tổng hợp) Lịch nghĩa vụ định kỳ và theo sự kiện, kèm checklist hồ sơ khi đoàn kiểm tra đến.
