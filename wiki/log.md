@@ -153,3 +153,6 @@ tags: [nhat-ky]
 
 ## [2026-12-04] query | Bổ sung: kinh nghiệm nghề và đội nhóm
 - Ghi vào [[nguyen-thi-thu]]: 11 năm làm HCNS; phòng chỉ có 1 mình Thu (nguồn: lời Thu kể 04/12/2026).
+
+## [2026-12-04] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 5)
+- 80% → 85%; Đội nhóm: Khá → Đầy đủ; thêm mảng "Kinh nghiệm nghề" (Khá). Không ghi số năm hay chi tiết riêng tư.
