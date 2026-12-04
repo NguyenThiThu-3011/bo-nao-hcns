@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --kem:#f6efe4; --ink:#2e2016; --la:#c9e37a; --do:#d8332a; --sans:"Be Vietnam Pro",sans-serif; --serif:"Playfair Display",serif; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#2e2016; }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; font-family:var(--sans); color:#fff; }
+      .clip { position:absolute; inset:0; overflow:hidden; }
+      .ph { position:absolute; left:-180px; top:0; width:1440px; height:1920px; }
+      .ph img { width:100%; height:100%; display:block; }
+      .shade-top { position:absolute; left:0; right:0; top:0; height:980px; background:linear-gradient(rgba(25,15,8,.88) 0%, rgba(25,15,8,.7) 55%, rgba(25,15,8,0)); }
+      .shade-bot { position:absolute; left:0; right:0; bottom:0; height:820px; background:linear-gradient(rgba(25,15,8,0), rgba(25,15,8,.82)); }
+      .shade-all { position:absolute; inset:0; background:rgba(25,15,8,.55); }
+      .tshadow { text-shadow:0 4px 24px rgba(0,0,0,.55); }
+      .t-top { position:absolute; top:150px; left:60px; right:60px; text-align:center; }
+      .t-bot { position:absolute; bottom:170px; left:60px; right:60px; text-align:center; }
+      .small { font-size:50px; font-weight:600; color:#f3e2c8; }
+      .big { font-family:var(--serif); font-size:112px; line-height:1.07; margin-top:14px; }
+      .big em { color:var(--la); }
+      .tag { display:inline-block; margin-top:34px; font-size:50px; font-weight:800; background:var(--do); padding:16px 40px; border-radius:999px; }
+      .pills { position:absolute; bottom:190px; left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:24px; }
+      .pill { font-size:48px; font-weight:600; background:rgba(246,239,228,.95); color:var(--ink); padding:18px 42px; border-radius:999px; box-shadow:0 10px 30px rgba(0,0,0,.3); }
+      .pill b { color:#4d7a2a; }
+      .label { position:absolute; left:60px; bottom:200px; font-size:62px; font-weight:800; background:rgba(246,239,228,.95); color:var(--ink); padding:20px 44px; border-radius:24px; }
+      .label small { display:block; font-size:40px; font-weight:600; color:#7a5236; margin-top:6px; }
+      .center { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+      .tip-tag { font-size:46px; font-weight:800; letter-spacing:.12em; color:#f3d9a8; }
+      .ratio { margin-top:70px; display:flex; align-items:flex-end; gap:80px; height:560px; }
+      .bar { width:160px; border-radius:24px 24px 12px 12px; position:relative; }
+      .bar span { position:absolute; top:-78px; left:50%; transform:translateX(-50%); white-space:nowrap; font-size:48px; font-weight:800; }
+      .bar.canh { height:540px; background:linear-gradient(#c9e37a,#6f9a3a); }
+      .bar.binh { height:290px; background:linear-gradient(#f4efe6,#cfc3b0); }
+      .note { margin-top:56px; font-size:46px; font-weight:600; color:#f3e2c8; }
+      .cart { margin-top:60px; display:flex; align-items:center; gap:24px; background:#ee4d2d; color:#fff; font-size:64px; font-weight:800; padding:32px 64px; border-radius:999px; box-shadow:0 20px 50px rgba(238,77,45,.45); }
+      .handle { margin-top:60px; font-size:52px; font-weight:600; color:#f3e2c8; }
+      .disclaim { position:absolute; bottom:110px; left:0; right:0; text-align:center; font-size:34px; color:#e3d3bd; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="19" data-width="1080" data-height="1920">
+
+      <!-- 1. Hook 0–3.5 -->
+      <section id="s1" class="clip" data-start="0" data-duration="3.6" data-track-index="1">
+        <div class="ph" id="p1"><img src="assets/chinh-dien.jpg" /></div>
+        <div class="shade-top"></div>
+        <div class="t-top tshadow">
+          <div class="small" id="s1a">Góc nhà đón Tết của mình 🧧</div>
+          <div class="big" id="s1b">1 bình hoa<br /><em>+ vài cành lá giả</em></div>
+          <div class="tag" id="s1c">Không tưới · Không héo</div>
+        </div>
+      </section>
+
+      <!-- 2. Toàn cảnh nghiêng + lợi ích 3.5–8 -->
+      <section id="s2" class="clip" data-start="3.5" data-duration="4.6" data-track-index="1">
+        <div class="ph" id="p2"><img src="assets/goc-nghieng.jpg" /></div>
+        <div class="shade-bot"></div>
+        <div class="pills">
+          <div class="pill"><b>✓</b> Lá xanh tươi quanh năm</div>
+          <div class="pill"><b>✓</b> Không tưới, không rụng lá</div>
+          <div class="pill"><b>✓</b> Lau bụi là như mới</div>
+        </div>
+      </section>
+
+      <!-- 3a. Cận bình 8–10 -->
+      <section id="s3a" class="clip" data-start="8" data-duration="2.1" data-track-index="1">
+        <div class="ph" id="p3a"><img src="assets/goc-nghieng.jpg" /></div>
+        <div class="label" id="l3a">Bình vân đá nhám<small>Dáng tròn, cắm cành lá rất hợp</small></div>
+      </section>
+
+      <!-- 3b. Cận thẻ Tết 10–12 -->
+      <section id="s3b" class="clip" data-start="10" data-duration="2.1" data-track-index="1">
+        <div class="ph" id="p3b"><img src="assets/chinh-dien.jpg" /></div>
+        <div class="label" id="l3b">Treo thêm thẻ chúc Tết<small>Dây tiền xu, tua đỏ → có ngay cây Tết</small></div>
+      </section>
+
+      <!-- 3c. Bóng lá 12–14 -->
+      <section id="s3c" class="clip" data-start="12" data-duration="2.1" data-track-index="1">
+        <div class="ph" id="p3c"><img src="assets/goc-nghieng.jpg" /></div>
+        <div class="label" id="l3c">Tối bật đèn vàng<small>Bóng lá đổ lên tủ gỗ, cực chill</small></div>
+      </section>
+
+      <!-- 4. Mẹo 14–16.5 -->
+      <section id="s4" class="clip" data-start="14" data-duration="2.6" data-track-index="1">
+        <div class="ph" id="p4"><img src="assets/chinh-dien.jpg" /></div>
+        <div class="shade-all"></div>
+        <div class="clip center tshadow">
+          <div class="tip-tag">MẸO CẮM CHO ĐẸP</div>
+          <div class="big">Cành cao gấp<br /><em>1,5–2 lần</em> bình</div>
+          <div class="ratio">
+            <div class="bar canh"><span>Cành</span></div>
+            <div class="bar binh"><span>Bình</span></div>
+          </div>
+          <div class="note">Cắm xòe, cao thấp so le → nhìn tự nhiên</div>
+        </div>
+      </section>
+
+      <!-- 5. CTA 16.5–19 -->
+      <section id="s5" class="clip" data-start="16.5" data-duration="2.5" data-track-index="1">
+        <div class="ph" id="p5"><img src="assets/chinh-dien.jpg" /></div>
+        <div class="shade-all"></div>
+        <div class="clip center tshadow">
+          <div class="big" id="ctaT">Cành lá + bình<br />mình dùng ở đây 👇</div>
+          <div class="cart" id="cart">🛒 Bấm giỏ hàng</div>
+          <div class="handle">@thuthattha.review</div>
+        </div>
+        <div class="disclaim">Link tiếp thị liên kết · Giá xem trong giỏ hàng</div>
+      </section>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // zoom so that point (px,py) of the 1440x1920 photo lands at frame center
+      function focus(sel, px, py, s0, s1, t0, d) {
+        const x = 540 - (px - 180), y = 960 - py;
+        gsap.set(sel, { transformOrigin: `${px}px ${py}px` });
+        tl.fromTo(sel, { scale: s0, x: x, y: y }, { scale: s1, x: x, y: y, duration: d, ease: "none" }, t0);
+      }
+      const fadeIn = (s, t) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+
+      // 1
+      tl.fromTo("#p1", { scale: 1.0, transformOrigin: "50% 60%" }, { scale: 1.12, duration: 3.6, ease: "none" }, 0);
+      tl.fromTo("#s1a", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+      tl.fromTo("#s1b", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, 0.5);
+      tl.fromTo("#s1c", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45 }, 1.3);
+      // 2
+      fadeIn("#s2", 3.5);
+      tl.fromTo("#p2", { scale: 1.15, x: 90, transformOrigin: "50% 50%" }, { scale: 1.0, x: -40, duration: 4.6, ease: "power1.inOut" }, 3.5);
+      tl.fromTo("#s2 .pill", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.4, stagger: 0.55, ease: "power3.out" }, 4.3);
+      // 3a vase (angled photo)
+      fadeIn("#s3a", 8);
+      focus("#p3a", 700, 1250, 1.55, 1.75, 8, 2.1);
+      tl.fromTo("#l3a", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4 }, 8.3);
+      // 3b tags + coins (frontal photo)
+      fadeIn("#s3b", 10);
+      focus("#p3b", 820, 1000, 1.5, 1.7, 10, 2.1);
+      tl.fromTo("#l3b", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4 }, 10.3);
+      // 3c shadows on cabinet
+      fadeIn("#s3c", 12);
+      focus("#p3c", 900, 1150, 1.3, 1.42, 12, 2.1);
+      tl.fromTo("#l3c", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4 }, 12.3);
+      // 4
+      fadeIn("#s4", 14);
+      tl.fromTo("#p4", { scale: 1.1, transformOrigin: "50% 50%" }, { scale: 1.18, duration: 2.6, ease: "none" }, 14);
+      tl.fromTo("#s4 .bar.canh", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.6, ease: "power3.out" }, 14.4);
+      tl.fromTo("#s4 .bar.binh", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: "power3.out" }, 14.5);
+      tl.fromTo("#s4 .note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 15.2);
+      // 5
+      fadeIn("#s5", 16.5);
+      tl.fromTo("#p5", { scale: 1.0, transformOrigin: "50% 50%" }, { scale: 1.08, duration: 2.5, ease: "none" }, 16.5);
+      tl.fromTo("#ctaT", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5 }, 16.6);
+      tl.fromTo("#cart", { scale: 0 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 17.0);
+      tl.to("#cart", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.5);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

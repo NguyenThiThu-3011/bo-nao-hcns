@@ -202,3 +202,8 @@ tags: [nhat-ky]
 - Dùng quy trình [[ky-nang-dung-video-voi-claude]] (skill `dung-video-claude` không có trên máy này, làm theo trang wiki): cài HyperFrames 0.10.15, dựng 5 cảnh, hiệu ứng mixed-type sentence, built-from pills, card wall.
 - Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa.mp4 (9:16, 18 giây, chưa nhạc), production/2026-12-04-kich-ban-video-canh-la-gia-binh-hoa.md (phân cảnh, mô tả đăng, việc cần làm), production/2026-12-04-video-canh-la-gia-binh-hoa-ma-nguon/ (mã nguồn).
 - Chưa có clip thật nên dùng hình vẽ minh họa; không ghi giá (chưa có số liệu).
+
+## [2026-12-04] produce | Video cành lá giả + bình hoa — bản 2 dùng ảnh thật
+- Thu gửi 2 ảnh góc tủ gỗ (bình vân đá, cành lá giả, đồ treo Tết). Dựng lại bằng HyperFrames: zoom, lướt ảnh thật thay hình vẽ, thêm góc "decor Tết".
+- Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v2-anh-that.mp4 (19 giây, chưa nhạc), production/2026-12-04-video-canh-la-gia-binh-hoa-v2-ma-nguon/. Sửa: production/2026-12-04-kich-ban-video-canh-la-gia-binh-hoa.md (phân cảnh + mô tả bản 2).
+- Ảnh gốc không lưu vào kho.
