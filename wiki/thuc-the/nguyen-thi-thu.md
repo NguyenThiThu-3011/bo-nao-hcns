@@ -57,7 +57,7 @@ Quy tắc rút ra (đề xuất, áp dụng từ nay):
 - Trước khi làm việc lớn, nhắc lại ý Thu trong 1 câu cho sát ý.
 
 ## Mục tiêu
-- Dài hạn: có thêm thu nhập nhờ AI.
+- Dài hạn: có thêm thu nhập nhờ AI. Lý do: thu nhập từ nghề HCNS còn hạn chế → muốn thêm nguồn thu từ **tiếp thị liên kết** (lời Thu kể 04/12/2026).
 - 30 ngày tới (từ 03/12/2026): làm tốt công việc HCNS và xây một kênh bán hàng TikTok.
 (nguồn: như trên, mục 5)
 - Kênh bán hàng (Thu chia sẻ 03/12/2026): video **không lộ mặt hoặc nhân vật AI**; bán **decor nhà cửa** và **mẹ và bé**. Thu sắp sinh em bé. Mục tiêu TikTok: **5–7 triệu đồng hoa hồng/tháng**; Facebook: xây kênh trước. Gu nhà: hiện đại ấm, be – nâu gỗ, nhiều cây xanh, ánh sáng vàng. Kế hoạch: [[ke-hoach-kenh-ban-hang]]; trang dự án: [[du-an-kinh-doanh]].

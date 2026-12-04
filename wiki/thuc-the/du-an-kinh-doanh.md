@@ -14,6 +14,7 @@ tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
 ## Thông tin chính
 | Mục | Nội dung | Nguồn |
 |---|---|---|
+| Động lực gốc | Thu nhập từ nghề HCNS còn hạn chế → muốn có **thêm một nguồn thu từ tiếp thị liên kết** (affiliate: giới thiệu sản phẩm, hưởng hoa hồng khi có người mua qua link) | Lời Thu kể 04/12/2026 |
 | Bán gì | Đồ decor nhà cửa; đồ mẹ và bé | Lời Thu kể 03/12/2026 |
 | Vì sao chọn | Nhà mới làm xong, nhiều góc đẹp; Thu sắp sinh em bé | Lời Thu kể 03/12/2026 |
 | Hình thức video | Dấu mặt hoặc nhân vật AI | Lời Thu kể 03/12/2026 |
@@ -24,7 +25,7 @@ tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
 | Gu nhà | Hiện đại ấm, be – nâu gỗ, nhiều cây xanh, đèn vàng | Ảnh Thu gửi 03/12/2026 |
 | Cho ai (khách hàng) | **Mẹ bỉm sữa**; **người đang chuẩn bị làm nhà hoặc mới làm nhà** | Lời Thu kể 04/12/2026 |
 | Đang ở bước nào | TikTok **hơn 3.000 người theo dõi**, đã có đơn nhưng ít, ít video; **đã đăng ký gắn link** tiếp thị liên kết; trang Facebook **chưa lập** (để sau) | Lời Thu kể 04/12/2026 |
-| Thời gian làm kênh | **Thứ Bảy và Chủ nhật** | Lời Thu kể 04/12/2026 |
+| Thời gian làm kênh | **Thứ Bảy và Chủ nhật**, thêm **20h–22h** tối ngày thường | Lời Thu kể 04/12/2026 |
 | Việc cần nhất (đề xuất) | Đăng đều hơn: quay dồn cuối tuần, 7 video/tuần | Nhận định của Claude |
 
 ## Danh sách nên nạp (xếp theo ưu tiên)

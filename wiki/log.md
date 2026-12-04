@@ -156,3 +156,6 @@ tags: [nhat-ky]
 
 ## [2026-12-04] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 5)
 - 80% → 85%; Đội nhóm: Khá → Đầy đủ; thêm mảng "Kinh nghiệm nghề" (Khá). Không ghi số năm hay chi tiết riêng tư.
+
+## [2026-12-04] query | Bổ sung: động lực làm tiếp thị liên kết
+- Ghi vào [[du-an-kinh-doanh]] và [[nguyen-thi-thu]]: thu nhập HCNS hạn chế → muốn thêm nguồn thu từ tiếp thị liên kết (nguồn: lời Thu kể 04/12/2026). Trang đánh giá công khai giữ nguyên (không ghi chuyện tài chính).
