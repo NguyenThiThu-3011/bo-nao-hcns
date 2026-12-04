@@ -147,3 +147,6 @@ tags: [nhat-ky]
 - Ghi vào [[nguyen-thi-thu]] 2 mục mới "Một tuần làm việc" và "Sở thích và cách học" (nguồn: lời Thu kể 04/12/2026). Thu trả lời lượt 3 → coi như đã duyệt lượt 2.
 - Thêm quy tắc: dịch tiếng Hàn sát nghĩa, không thêm bớt.
 - Cập nhật [[nhan-xet-trang-cara-2026-12-04]] (xong 3 lượt), [[index]].
+
+## [2026-12-04] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 4) sau 3 lượt phỏng vấn
+- 68% → 80%; thêm mảng "Lịch làm việc"; Cách học: Khá → Đầy đủ; Đội nhóm, Sở thích: Sơ sài → Khá. Trang vẫn công khai, không chứa thông tin riêng tư cụ thể.
