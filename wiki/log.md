@@ -220,3 +220,7 @@ tags: [nhat-ky]
 ## [2026-12-04] query | Claude có tự thao tác trên TikTok của Thu được không
 - Trả lời: phiên trên mây hiện tại thì không (không có kết nối TikTok, không nhận mật khẩu). Cách khả thi: app Claude trên máy tính + tiện ích Claude in Chrome, chạy trong Chrome Thu đã đăng nhập sẵn; Claude chuẩn bị, Thu bấm "Đăng". Khớp [[ke-hoach-kenh-ban-hang]] mục 8 (Thu tự đăng).
 - Không lưu trang mới.
+
+## [2026-12-04] query | Video cành lá giả đăng từ tối mới có 1 lượt xem
+- Wiki chưa có trang về thuật toán, phân phối video TikTok; Claude trả lời bằng danh sách kiểm tra chung (nhận định của Claude, chưa có nguồn): quyền riêng tư, trạng thái xét duyệt sản phẩm gắn giỏ, trạng thái tài khoản, nguồn lượt xem.
+- Chờ Thu gửi ảnh chụp phân tích video. Không lưu trang mới. Khoảng trống: cần nguồn về cách TikTok phân phối video.
