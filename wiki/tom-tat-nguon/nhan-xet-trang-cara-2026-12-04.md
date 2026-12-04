@@ -15,7 +15,7 @@ tags: [trang-cara, nang-cap-bo-nao]
 | Bước | Trạng thái 04/12/2026 |
 |---|---|
 | 1. Tạo [[du-an-kinh-doanh]] | ✅ Xong |
-| 2. Phỏng vấn 3 lượt | ✅ Lượt 1 xong (04/12/2026); ⏳ lượt 2, 3 |
+| 2. Phỏng vấn 3 lượt | ✅ Xong cả 3 lượt (04/12/2026): dự án, tuần làm việc, sở thích → ghi ở [[du-an-kinh-doanh]], [[nguyen-thi-thu]] |
 | 3. Danh sách nạp | ✅ Có trong [[du-an-kinh-doanh]] |
 | 4. Khung bộ não, 3 quy trình | ✅ Đủ (CLAUDE.md mục 5, 6, 7) |
 | 4. Sổ tay chung `~/.claude/CLAUDE.md` | ✅ Thu đồng ý; đã ghi trên máy đám mây, bản dán lưu ở production/ |

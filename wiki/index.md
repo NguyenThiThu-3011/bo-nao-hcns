@@ -12,7 +12,7 @@ tags: [muc-luc]
 > Cập nhật MỖI lần nạp nguồn hoặc tạo trang mới. Xem tổng quan tại [[tong-quan]], nhật ký tại [[log]].
 
 ## Thực thể
-- [[nguyen-thi-thu]] — Hồ sơ chị Thu: trưởng phòng HCNS doanh nghiệp FDI ở Bắc Ninh, mục tiêu và cách muốn được giúp.
+- [[nguyen-thi-thu]] — Hồ sơ chị Thu: trưởng phòng HCNS doanh nghiệp FDI ở Bắc Ninh, tuần làm việc, sở thích, cách học, mục tiêu và cách muốn được giúp.
 - [[du-an-kinh-doanh]] — Dự án kinh doanh phụ: kênh tiếp thị liên kết decor nhà và mẹ bé, mục tiêu, việc còn thiếu, danh sách nạp.
 - [[to-chuc-dai-dien-nguoi-lao-dong]] — Công đoàn cơ sở / tổ chức của người lao động: khi nào phải hỏi ý kiến, nghĩa vụ của công ty.
 
@@ -47,7 +47,7 @@ tags: [muc-luc]
 - [[thong-tu-02-2026-tt-bct]] — Bố cục mẫu Biện pháp/Kế hoạch ứng phó sự cố; quy trình và báo cáo diễn tập (Mẫu 04).
 - [[qd-cong-bo-tthc-luat-hoa-chat]] — QĐ 87/QĐ-BCT 18/01/2026: công bố thủ tục hành chính hóa chất; xác nhận số hiệu bộ văn bản mới.
 - [[danh-muc-tthc-hoa-chat-moi]] — Danh mục 39 thủ tục mới, 2 sửa đổi, 42 bãi bỏ (bản dự thảo kèm QĐ 87).
-- [[nhan-xet-trang-cara-2026-12-04]] — Nhận xét của cô Trang Cara: bộ não còn thiếu dự án phụ, tuần làm việc, sở thích; 4 bước nâng cấp.
+- [[nhan-xet-trang-cara-2026-12-04]] — Nhận xét của cô Trang Cara: bộ não còn thiếu dự án phụ, tuần làm việc, sở thích; 4 bước nâng cấp (đã xong cả 3 lượt phỏng vấn).
 - [[nghi-dinh-283-2026-nd-cp]] — Mức phạt lao động, BHXH, ATVSLĐ, lao động nước ngoài (hiệu lực 10/9/2026, thay NĐ 12/2022). Công ty phạt × 2.
 - [[nghi-dinh-399-2026-nd-cp]] — Lương tối thiểu vùng từ 01/01/2027: vùng II 5.080.000 đ; danh sách phường, xã Bắc Ninh theo vùng.
 - [[nghi-dinh-219-2025-nd-cp]] — Giấy phép lao động người nước ngoài (hiệu lực 07/8/2025): 4 vị trí, miễn giấy phép, hồ sơ 7 loại, nộp 60–10 ngày trước.

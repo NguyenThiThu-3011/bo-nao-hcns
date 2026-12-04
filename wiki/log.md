@@ -142,3 +142,8 @@ tags: [nhat-ky]
 
 ## [2026-12-04] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 3) để gửi cô Trang Cara
 - 60% → 68%; Dự án riêng: Khá → Đầy đủ. Trang vẫn công khai, không chứa thông tin riêng tư cụ thể.
+
+## [2026-12-04] query | Phỏng vấn lượt 2 và 3: tuần làm việc, sở thích và cách học
+- Ghi vào [[nguyen-thi-thu]] 2 mục mới "Một tuần làm việc" và "Sở thích và cách học" (nguồn: lời Thu kể 04/12/2026). Thu trả lời lượt 3 → coi như đã duyệt lượt 2.
+- Thêm quy tắc: dịch tiếng Hàn sát nghĩa, không thêm bớt.
+- Cập nhật [[nhan-xet-trang-cara-2026-12-04]] (xong 3 lượt), [[index]].
