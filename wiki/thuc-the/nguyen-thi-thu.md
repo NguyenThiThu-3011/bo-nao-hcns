@@ -19,6 +19,7 @@ tags: [nguoi-dung, ho-so, hcns]
 | Tuổi | 30–45 |
 | Nơi sống | Bắc Ninh |
 | Vị trí | Trưởng phòng HCNS, doanh nghiệp nước ngoài |
+| Kinh nghiệm | **11 năm làm HCNS** (tính đến năm 2026) (lời Thu kể 04/12/2026) |
 | Địa điểm công ty | **Phường Đào Viên, Bắc Ninh**, trong khu công nghiệp → **vùng lương II** ([[nghi-dinh-399-2026-nd-cp]]) (Thu cho biết 03/12/2026) |
 | Công ty | **Công ty TNHH Piusys**, sản xuất Polyurethane 2.000 tấn/năm, Lô V-2.4 KCN Quế Võ II ([[giay-phep-moi-truong-piusys-2023]]) |
 | Nước thải | Sinh hoạt: xử lý tại chỗ 5 m³/ngày rồi **đấu nối KCN**; nước rửa bồn trộn: thuê đơn vị xử lý → không phải quan trắc nước thải ([[bao-ve-moi-truong]]) |
@@ -36,10 +37,10 @@ tags: [nguoi-dung, ho-so, hcns]
 | Giờ làm | Thứ Hai – thứ Sáu, **7h30 – 17h**. Trong giờ khá rảnh |
 | Việc lặp lại | Không có việc nào đặc biệt tốn thời gian |
 | Muốn giao cho máy | **Báo cáo HCNS**, **hỏi đáp luật**, **dịch tiếng Hàn** (văn bản và khi nói chuyện với sếp) |
-| Đội nhóm | Làm việc với **toàn bộ công nhân viên**; báo cáo trực tiếp **Giám đốc**; hay làm **phiên dịch và đại diện** cho Giám đốc |
+| Đội nhóm | **Phòng chỉ có 1 mình Thu**, không có người hỗ trợ (lời Thu kể 04/12/2026). Làm việc với **toàn bộ công nhân viên**; báo cáo trực tiếp **Giám đốc**; hay làm **phiên dịch và đại diện** cho Giám đốc |
 | Giờ rảnh tối | Ngày thường **20h – 22h**; làm kênh bán hàng thêm thứ Bảy, Chủ nhật |
 
-Gợi ý (đề xuất): giờ rảnh ở công ty dùng cho việc công ty (báo cáo, tra luật); việc kênh riêng để 20h–22h và cuối tuần.
+Gợi ý (đề xuất): vì làm một mình, máy nên đóng vai "trợ lý phòng HCNS": soạn nháp báo cáo, tra luật, nhắc hạn nghĩa vụ ([[lich-nghia-vu-hcns]]). Giờ rảnh ở công ty dùng cho việc công ty (báo cáo, tra luật); việc kênh riêng để 20h–22h và cuối tuần.
 
 ## Sở thích và cách học (lời Thu kể ngày 04/12/2026)
 | Mục | Nội dung |

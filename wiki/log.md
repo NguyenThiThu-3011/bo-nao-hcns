@@ -150,3 +150,6 @@ tags: [nhat-ky]
 
 ## [2026-12-04] produce | Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 4) sau 3 lượt phỏng vấn
 - 68% → 80%; thêm mảng "Lịch làm việc"; Cách học: Khá → Đầy đủ; Đội nhóm, Sở thích: Sơ sài → Khá. Trang vẫn công khai, không chứa thông tin riêng tư cụ thể.
+
+## [2026-12-04] query | Bổ sung: kinh nghiệm nghề và đội nhóm
+- Ghi vào [[nguyen-thi-thu]]: 11 năm làm HCNS; phòng chỉ có 1 mình Thu (nguồn: lời Thu kể 04/12/2026).
