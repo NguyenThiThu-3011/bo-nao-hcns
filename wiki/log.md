@@ -197,3 +197,8 @@ tags: [nhat-ky]
 ## [2026-12-04] query | Cách tạo trợ lý AI tự động làm thao tác khi Thu ra lệnh
 - Wiki chưa có trang về chủ đề này; Claude trả lời từ hiểu biết về Claude Code (skill, việc theo lịch, kết nối Gmail/Lịch/Drive, điều khiển trình duyệt/máy tính).
 - Chưa lưu trang mới; chờ Thu chọn việc đầu tiên để tự động hóa.
+
+## [2026-12-04] produce | Video TikTok cành lá giả + bình hoa (bản nháp 1)
+- Dùng quy trình [[ky-nang-dung-video-voi-claude]] (skill `dung-video-claude` không có trên máy này, làm theo trang wiki): cài HyperFrames 0.10.15, dựng 5 cảnh, hiệu ứng mixed-type sentence, built-from pills, card wall.
+- Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa.mp4 (9:16, 18 giây, chưa nhạc), production/2026-12-04-kich-ban-video-canh-la-gia-binh-hoa.md (phân cảnh, mô tả đăng, việc cần làm), production/2026-12-04-video-canh-la-gia-binh-hoa-ma-nguon/ (mã nguồn).
+- Chưa có clip thật nên dùng hình vẽ minh họa; không ghi giá (chưa có số liệu).

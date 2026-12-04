@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="vi" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --kem: #f6efe4;
+        --be: #e9dcc7;
+        --go: #8a5a3b;
+        --go-dam: #5b3a26;
+        --la: #6f8f6a;
+        --la-dam: #4d6b4a;
+        --hong: #e8c4b8;
+        --ink: #3b2a1f;
+        --sans: "Be Vietnam Pro", sans-serif;
+        --serif: "Playfair Display", serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--kem); }
+      #root { position: relative; width: 100%; height: 100%; font-family: var(--sans); color: var(--ink); overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+      .bg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #fbf6ee 0%, var(--kem) 55%, var(--be) 100%); }
+      .wall-light { position: absolute; width: 900px; height: 900px; left: 90px; top: 260px; border-radius: 50%;
+        background: radial-gradient(circle, rgba(255,214,150,.45) 0%, rgba(255,214,150,0) 70%); }
+      .center { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+
+      /* Scene 1 */
+      .hook-small { font-size: 54px; font-weight: 600; color: var(--go); letter-spacing: .02em; }
+      .hook-big { font-family: var(--serif); font-size: 128px; line-height: 1.05; margin-top: 24px; }
+      .hook-big em { color: var(--la-dam); }
+      .hook-sub { margin-top: 48px; font-size: 52px; font-weight: 600; background: var(--ink); color: var(--kem); padding: 18px 40px; border-radius: 999px; }
+
+      /* Scene 2: vase */
+      #vaseWrap { position: absolute; left: 140px; top: 380px; width: 800px; height: 1100px; }
+      #vaseWrap svg { width: 100%; height: 100%; overflow: visible; }
+      .table { position: absolute; left: 0; right: 0; top: 1390px; height: 530px; background: linear-gradient(#9a6847, #7a4e33); }
+      .table::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 22px; background: #b07c58; }
+      .s2-title { position: absolute; top: 150px; left: 0; right: 0; font-family: var(--serif); font-size: 92px; }
+      .pills { position: absolute; top: 1470px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+      .pill { font-size: 50px; font-weight: 600; background: var(--kem); color: var(--ink); padding: 18px 44px; border-radius: 999px; box-shadow: 0 10px 30px rgba(59,42,31,.25); }
+      .pill b { color: var(--la-dam); }
+
+      /* Scene 3: card wall */
+      .s3-title { position: absolute; top: 170px; left: 0; right: 0; text-align: center; font-family: var(--serif); font-size: 96px; line-height: 1.1; }
+      .cards { position: absolute; top: 480px; left: 80px; right: 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+      .card { height: 560px; border-radius: 40px; background: #fffaf3; box-shadow: 0 18px 50px rgba(59,42,31,.18); position: relative; overflow: hidden; }
+      .card.wide { grid-column: span 2; height: 520px; }
+      .card .lbl { position: absolute; left: 36px; bottom: 32px; font-size: 48px; font-weight: 800; }
+      .card .num { position: absolute; left: 36px; top: 28px; font-family: var(--serif); font-size: 64px; color: var(--go); }
+      .card svg { position: absolute; right: 30px; bottom: 20px; }
+
+      /* Scene 4: tip */
+      .tip-tag { font-size: 46px; font-weight: 800; letter-spacing: .12em; color: var(--go); }
+      .tip-big { font-family: var(--serif); font-size: 104px; line-height: 1.1; margin: 30px 60px 0; }
+      .ratio { margin-top: 90px; display: flex; align-items: flex-end; gap: 80px; height: 640px; }
+      .bar { width: 170px; border-radius: 24px 24px 12px 12px; position: relative; }
+      .bar span { position: absolute; top: -80px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 50px; font-weight: 800; }
+      .bar.canh { height: 600px; background: linear-gradient(var(--la), var(--la-dam)); }
+      .bar.binh { height: 320px; background: linear-gradient(#efe4d4, #d9c6ab); }
+      .tip-note { margin-top: 60px; font-size: 46px; font-weight: 600; color: var(--go-dam); }
+
+      /* Scene 5: CTA */
+      .cta-big { font-family: var(--serif); font-size: 118px; line-height: 1.08; }
+      .cart { margin-top: 70px; display: flex; align-items: center; gap: 28px; background: #ee4d2d; color: #fff; font-size: 64px; font-weight: 800; padding: 34px 64px; border-radius: 999px; box-shadow: 0 20px 50px rgba(238,77,45,.35); }
+      .handle { margin-top: 70px; font-size: 52px; font-weight: 600; color: var(--go-dam); }
+      .disclaim { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-size: 34px; color: #7d6a5a; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="18" data-width="1080" data-height="1920">
+      <div class="bg"></div>
+
+      <!-- Scene 1: Hook 0–3s -->
+      <section id="s1" class="clip center" data-start="0" data-duration="3.2" data-track-index="1">
+        <div class="wall-light"></div>
+        <div class="hook-small" id="s1a">Góc nhà trống trơn, thiếu sức sống?</div>
+        <div class="hook-big" id="s1b">Chỉ cần<br /><em>1 bình hoa</em><br />+ vài cành lá</div>
+        <div class="hook-sub" id="s1c">Không tưới · Không héo</div>
+      </section>
+
+      <!-- Scene 2: Vase grows 3–8s -->
+      <section id="s2" class="clip" data-start="3" data-duration="5.2" data-track-index="1">
+        <div class="wall-light"></div>
+        <div class="s2-title center" id="s2t">Cắm 3 phút là xong</div>
+        <div class="table"></div>
+        <div id="vaseWrap">
+          <svg viewBox="0 0 800 1100">
+            <defs>
+              <linearGradient id="gVase" x1="0" x2="1">
+                <stop offset="0" stop-color="#d8c8b2" />
+                <stop offset=".45" stop-color="#f7efe3" />
+                <stop offset="1" stop-color="#cbb79c" />
+              </linearGradient>
+              <g id="leaf"><ellipse cx="0" cy="0" rx="34" ry="20" /></g>
+            </defs>
+            <!-- branches -->
+            <g id="branches" fill="none" stroke="#6b5a45" stroke-width="7" stroke-linecap="round">
+              <path class="br" d="M400 760 C380 560 300 400 210 170" />
+              <path class="br" d="M405 760 C420 560 430 330 440 80" />
+              <path class="br" d="M410 760 C450 600 540 440 640 230" />
+              <path class="br" d="M395 760 C350 640 250 560 130 470" />
+              <path class="br" d="M415 760 C480 660 590 600 700 540" />
+            </g>
+            <g id="leaves"></g>
+            <!-- vase -->
+            <path id="vase" d="M330 720 C300 720 300 760 318 790 C250 850 230 940 260 1010 C285 1065 335 1090 400 1090 C465 1090 515 1065 540 1010 C570 940 550 850 482 790 C500 760 500 720 470 720 Z" fill="url(#gVase)" stroke="#bfa98b" stroke-width="4" />
+            <ellipse cx="400" cy="722" rx="70" ry="14" fill="#a8927a" />
+            <ellipse cx="400" cy="1094" rx="190" ry="18" fill="rgba(59,42,31,.18)" />
+          </svg>
+        </div>
+        <div class="pills">
+          <div class="pill"><b>✓</b> Không cần tưới nước</div>
+          <div class="pill"><b>✓</b> Không rụng lá, không côn trùng</div>
+          <div class="pill"><b>✓</b> Lau bụi là như mới</div>
+        </div>
+      </section>
+
+      <!-- Scene 3: Where to place 8–12s -->
+      <section id="s3" class="clip" data-start="8" data-duration="4.2" data-track-index="1">
+        <div class="s3-title">Đặt ở đâu<br />cũng đẹp</div>
+        <div class="cards">
+          <div class="card"><div class="num">01</div><div class="lbl">Kệ tivi</div>
+            <svg width="200" height="300" viewBox="0 0 200 300"><path d="M100 170 C90 110 60 70 30 20 M100 170 C105 100 110 60 120 10 M100 170 C120 120 150 90 180 50" stroke="#6b5a45" stroke-width="5" fill="none"/><g fill="#6f8f6a"><ellipse cx="45" cy="45" rx="16" ry="9"/><ellipse cx="70" cy="90" rx="16" ry="9"/><ellipse cx="118" cy="30" rx="16" ry="9"/><ellipse cx="112" cy="85" rx="16" ry="9"/><ellipse cx="165" cy="70" rx="16" ry="9"/><ellipse cx="140" cy="110" rx="16" ry="9"/></g><path d="M70 165 h60 c35 30 35 120 0 130 h-60 c-35 -10 -35 -100 0 -130z" fill="#efe4d4" stroke="#bfa98b" stroke-width="3"/></svg>
+          </div>
+          <div class="card"><div class="num">02</div><div class="lbl">Bàn ăn</div>
+            <svg width="200" height="300" viewBox="0 0 200 300"><path d="M100 190 C80 140 50 110 20 90 M100 190 C100 130 100 90 100 40 M100 190 C120 140 150 110 185 95" stroke="#6b5a45" stroke-width="5" fill="none"/><g fill="#8aa883"><ellipse cx="35" cy="98" rx="16" ry="9"/><ellipse cx="65" cy="125" rx="16" ry="9"/><ellipse cx="100" cy="55" rx="16" ry="9"/><ellipse cx="100" cy="105" rx="16" ry="9"/><ellipse cx="160" cy="105" rx="16" ry="9"/><ellipse cx="135" cy="130" rx="16" ry="9"/></g><ellipse cx="100" cy="245" rx="70" ry="55" fill="#e8c4b8" stroke="#c9a093" stroke-width="3"/></svg>
+          </div>
+          <div class="card wide"><div class="num">03</div><div class="lbl">Đầu giường,<br />góc đọc sách</div>
+            <svg width="300" height="420" viewBox="0 0 300 420"><path d="M150 250 C130 170 90 110 40 40 M150 250 C155 160 160 90 165 20 M150 250 C180 180 220 130 270 80 M150 250 C110 220 70 200 20 190" stroke="#6b5a45" stroke-width="6" fill="none"/><g fill="#4d6b4a"><ellipse cx="60" cy="70" rx="20" ry="11"/><ellipse cx="95" cy="130" rx="20" ry="11"/><ellipse cx="160" cy="40" rx="20" ry="11"/><ellipse cx="160" cy="120" rx="20" ry="11"/><ellipse cx="240" cy="105" rx="20" ry="11"/><ellipse cx="205" cy="160" rx="20" ry="11"/><ellipse cx="45" cy="192" rx="20" ry="11"/></g><path d="M110 245 h80 c10 40 40 70 40 120 c0 40 -40 50 -80 50 c-40 0 -80 -10 -80 -50 c0 -50 30 -80 40 -120z" fill="#f4ece0" stroke="#bfa98b" stroke-width="3"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 4: Tip 12–15s -->
+      <section id="s4" class="clip center" data-start="12" data-duration="3.2" data-track-index="1">
+        <div class="tip-tag">MẸO CẮM CHO ĐẸP</div>
+        <div class="tip-big">Cành cao gấp<br /><em style="color:var(--la-dam)">1,5–2 lần</em> bình</div>
+        <div class="ratio">
+          <div class="bar canh"><span>Cành</span></div>
+          <div class="bar binh"><span>Bình</span></div>
+        </div>
+        <div class="tip-note">Cắm lệch, cao thấp so le → nhìn tự nhiên</div>
+      </section>
+
+      <!-- Scene 5: CTA 15–18s -->
+      <section id="s5" class="clip center" data-start="15" data-duration="3" data-track-index="1">
+        <div class="wall-light"></div>
+        <div class="cta-big">Mẫu mình dùng<br />để sẵn ở đây 👇</div>
+        <div class="cart">🛒 Bấm giỏ hàng</div>
+        <div class="handle">@thuthattha.review</div>
+        <div class="disclaim">Link tiếp thị liên kết · Giá xem trong giỏ hàng</div>
+      </section>
+    </div>
+
+    <script>
+      // build leaves along branches
+      const leafSpots = [
+        [210,170,-60],[240,250,-40],[275,330,-50],[310,420,-30],[345,520,-45],
+        [440,80,-90],[437,170,-70],[432,260,-110],[428,360,-75],[420,470,-105],
+        [640,230,-120],[600,310,-140],[560,390,-115],[520,470,-135],
+        [130,470,-20],[200,520,-30],[270,570,-15],
+        [700,540,-160],[620,580,-150],[540,620,-165]
+      ];
+      const g = document.getElementById("leaves");
+      const colors = ["#6f8f6a","#4d6b4a","#86a57f","#5e7d59"];
+      leafSpots.forEach(([x,y,r],i)=>{
+        const e = document.createElementNS("http://www.w3.org/2000/svg","ellipse");
+        e.setAttribute("cx",0); e.setAttribute("cy",0); e.setAttribute("rx",36); e.setAttribute("ry",19);
+        e.setAttribute("fill",colors[i%4]);
+        e.setAttribute("transform",`translate(${x} ${y}) rotate(${r})`);
+        const wrap = document.createElementNS("http://www.w3.org/2000/svg","g");
+        wrap.setAttribute("class","lf");
+        wrap.appendChild(e);
+        g.appendChild(wrap);
+        wrap.dataset.x=x; wrap.dataset.y=y;
+      });
+      document.querySelectorAll(".br").forEach(p=>{
+        const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+      });
+
+      const tl = gsap.timeline({ paused: true });
+      // Scene 1
+      tl.fromTo("#s1a", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+      tl.fromTo("#s1b", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, 0.6);
+      tl.fromTo("#s1c", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.4);
+      tl.to("#s1", { opacity: 0, duration: 0.3 }, 2.9);
+      // Scene 2
+      tl.fromTo("#s2", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3);
+      tl.fromTo("#s2t", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.5 }, 3.1);
+      tl.fromTo("#vaseWrap", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 3.2);
+      tl.to(".br", { strokeDashoffset: 0, duration: 1.2, stagger: 0.12, ease: "power2.inOut" }, 3.7);
+      document.querySelectorAll(".lf").forEach((lf, i) => {
+        gsap.set(lf, { transformOrigin: `${lf.dataset.x}px ${lf.dataset.y}px` });
+        tl.fromTo(lf, { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 4.2 + i * 0.05);
+      });
+      tl.fromTo(".pill", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.4, stagger: 0.35, ease: "power3.out" }, 5.4);
+      tl.to("#s2", { opacity: 0, duration: 0.3 }, 7.9);
+      // Scene 3
+      tl.fromTo("#s3", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 8);
+      tl.fromTo(".s3-title", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45 }, 8.1);
+      tl.fromTo(".card", { opacity: 0, y: 120, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, stagger: 0.3, ease: "back.out(1.4)" }, 8.4);
+      tl.to("#s3", { opacity: 0, duration: 0.3 }, 11.9);
+      // Scene 4
+      tl.fromTo("#s4", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 12);
+      tl.fromTo(".bar.canh", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.7, ease: "power3.out" }, 12.5);
+      tl.fromTo(".bar.binh", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.5, ease: "power3.out" }, 12.6);
+      tl.fromTo(".tip-note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 13.4);
+      tl.to("#s4", { opacity: 0, duration: 0.3 }, 14.9);
+      // Scene 5
+      tl.fromTo("#s5", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 15);
+      tl.fromTo(".cta-big", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5 }, 15.1);
+      tl.fromTo(".cart", { scale: 0 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 15.5);
+      tl.to(".cart", { scale: 1.08, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 16.1);
+      tl.fromTo(".handle", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 16.0);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
