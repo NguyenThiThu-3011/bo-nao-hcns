@@ -133,3 +133,6 @@ tags: [nhat-ky]
 - Tạo [[du-an-kinh-doanh]] (thực thể, kèm danh sách nạp). Sửa [[index]], [[nguyen-thi-thu]], [[tong-quan]].
 - Kiểm tra khung: đủ raw/, wiki/ 4 ngăn, production/, index, log, tong-quan; CLAUDE.md có đủ 3 quy trình (Nạp nguồn mục 5, Truy vấn = Hỏi bộ não mục 6, Rà soát mục 7).
 - Đang chờ: phỏng vấn lượt 1; Thu đồng ý ghi sổ tay chung ~/.claude/CLAUDE.md.
+
+## [2026-12-04] produce | Sổ tay chung ~/.claude/CLAUDE.md (Thu đồng ý)
+- Ghi vào `~/.claude/CLAUDE.md` của máy đám mây hiện tại (sẽ mất khi phiên kết thúc) và lưu bản để dán: `production/2026-12-04-so-tay-chung-claude.md`.
