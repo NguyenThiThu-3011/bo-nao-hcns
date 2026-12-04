@@ -194,3 +194,6 @@ tags: [nhat-ky]
 - Sửa: [[ky-nang-dung-video-voi-claude]], [[2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes]], [[index]], [[tong-quan]].
 - Ngoài vault: tạo skill mới `dung-video-claude` (SKILL.md + references/prompt-mau.md + references/bo-hieu-ung.md); skill chuyen-gia-tiktok trỏ sang skill mới.
 - Không mâu thuẫn với nguồn cũ. Chỉ lưu tên, mã hiệu ứng; mô tả chi tiết và prompt từng hiệu ứng xem trên trang gốc.
+## [2026-12-04] query | Cách tạo trợ lý AI tự động làm thao tác khi Thu ra lệnh
+- Wiki chưa có trang về chủ đề này; Claude trả lời từ hiểu biết về Claude Code (skill, việc theo lịch, kết nối Gmail/Lịch/Drive, điều khiển trình duyệt/máy tính).
+- Chưa lưu trang mới; chờ Thu chọn việc đầu tiên để tự động hóa.
