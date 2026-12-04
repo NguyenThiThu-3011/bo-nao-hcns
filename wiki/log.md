@@ -207,3 +207,8 @@ tags: [nhat-ky]
 - Thu gửi 2 ảnh góc tủ gỗ (bình vân đá, cành lá giả, đồ treo Tết). Dựng lại bằng HyperFrames: zoom, lướt ảnh thật thay hình vẽ, thêm góc "decor Tết".
 - Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v2-anh-that.mp4 (19 giây, chưa nhạc), production/2026-12-04-video-canh-la-gia-binh-hoa-v2-ma-nguon/. Sửa: production/2026-12-04-kich-ban-video-canh-la-gia-binh-hoa.md (phân cảnh + mô tả bản 2).
 - Ảnh gốc không lưu vào kho.
+
+## [2026-12-04] produce | Video cành lá giả + bình hoa — bản 3 (clip + nhạc) và bài đăng
+- Thu gửi clip IMG_7692.mov (6,9 giây, quay vòng góc tủ). Dùng làm cảnh mở có câu hook, ghép với bản 2, thêm nhạc nền Claude tự soạn (không bản quyền bên thứ ba).
+- Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v3-clip-nhac.mp4 (20,8 giây), production/2026-12-04-bai-dang-video-canh-la-gia-binh-hoa.md (3 câu hook, mô tả, hashtag, việc trước khi đăng), production/2026-12-04-video-canh-la-gia-binh-hoa-v3-ma-nguon/.
+- Clip gốc không lưu vào kho.
