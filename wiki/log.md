@@ -230,3 +230,9 @@ tags: [nhat-ky]
 - Lưu raw/web/2026-12-04-tim-kiem-tiktok-tuong-tac-va-video-viral.md (bản ghi kết quả tìm kiếm, 3 nhóm: chính sách, hook, thời lượng xem).
 - Tạo: [[lam-video-viral-tiktok]]. Sửa: [[index]], [[tong-quan]], [[ke-hoach-kenh-ban-hang]], [[ky-nang-dung-video-voi-claude]] (liên kết hai chiều).
 - Lưu ý: số liệu chủ yếu từ blog bên thứ ba, chỉ tham khảo. Không mâu thuẫn với nguồn cũ.
+
+## [2026-12-04] ingest | Video TikTok "Cách làm affiliate review sản phẩm bằng AI" (@phuonghongai)
+- Thu gửi file video 1:49, yêu cầu học kỹ năng và lưu thành skill. Claude đọc chữ trên màn hình theo từng giây (không chép được lời nói), lưu raw/tiktok/2026-12-04-phuonghongai-review-san-pham-bang-ai.md. File video gốc không lưu vào kho.
+- Tạo: [[2026-12-04-phuonghongai-review-san-pham-bang-ai]] (tóm tắt nguồn); skill `.claude/skills/review-san-pham-ai/SKILL.md` (Claude viết kịch bản, câu lệnh ảnh, 3 prompt video 8s; Thu chạy Google Flow).
+- Sửa: [[lam-video-ai-ban-hang-khong-lo-mat]] (thêm cách 2), [[index]], [[tong-quan]].
+- Không mâu thuẫn với nguồn cũ. Lưu ý: đối chiếu khẳng định với trang sản phẩm; gắn nhãn AI; cân nhắc với định vị "thật thà review".

@@ -33,7 +33,7 @@ tags: [muc-luc]
 - [[bao-ve-moi-truong]] — 🌿 Môi trường: chất thải nguy hại, quan trắc, kế hoạch ứng phó sự cố; phân biệt 2 loại quan trắc. Còn thiếu Luật BVMT.
 - [[ky-nang-dung-video-voi-claude]] — 🎬 Quy trình 6 bước nhờ Claude Code + HyperFrames dựng video từ clip điện thoại; prompt mẫu cho kênh decor, mẹ bé. Đã đóng gói thành skill `dung-video-claude`.
 - [[an-toan-hoa-chat]] — 🧪 Checklist 15 nghĩa vụ + 12 hồ sơ cho công ty sử dụng hóa chất; Kế hoạch hay Biện pháp; mốc 31/12/2026.
-- [[lam-video-ai-ban-hang-khong-lo-mat]] — 🎬 Quy trình 5 bước làm video affiliate bằng AI (ảnh trước, video sau, ghép CapCut) + câu lệnh mẫu cho kênh decor của Thu.
+- [[lam-video-ai-ban-hang-khong-lo-mat]] — 🎬 2 cách làm video affiliate bằng AI: (1) ảnh trước, video sau, ghép CapCut; (2) người mẫu AI cầm sản phẩm nói lời review bằng Google Flow — skill `review-san-pham-ai`.
 - [[tieng-han-bao-cao-cong-viec]] — 🇰🇷 Khung 6 bước báo cáo sếp bằng tiếng Hàn, câu mẫu, bản đổi sang việc HCNS.
 - [[lam-video-viral-tiktok]] — 📈 Video dễ lan tỏa: 8 nguyên tắc (3 giây đầu, khoe kết quả trước, chữ khung đầu, ngắn dễ xem hết); vì sao không dùng tương tác tự động; lịch tương tác thật 20 phút/ngày.
 - [[dung-ai-lam-bao-cao-excel]] — 📊 4 kiểu câu lệnh nhờ AI dựng báo cáo Excel (dựng bảng, nếu… thì…, tìm rủi ro, dữ liệu thô → tổng hợp).
@@ -52,6 +52,7 @@ tags: [muc-luc]
 - [[thong-tu-02-2026-tt-bct]] — Bố cục mẫu Biện pháp/Kế hoạch ứng phó sự cố; quy trình và báo cáo diễn tập (Mẫu 04).
 - [[qd-cong-bo-tthc-luat-hoa-chat]] — QĐ 87/QĐ-BCT 18/01/2026: công bố thủ tục hành chính hóa chất; xác nhận số hiệu bộ văn bản mới.
 - [[danh-muc-tthc-hoa-chat-moi]] — Danh mục 39 thủ tục mới, 2 sửa đổi, 42 bãi bỏ (bản dự thảo kèm QĐ 87).
+- [[2026-12-04-phuonghongai-review-san-pham-bang-ai]] — Video TikTok @phuonghongai: kịch bản 20s hook 3s → Google Flow tạo ảnh người mẫu cầm sản phẩm → 3 prompt video 8s có lời thoại.
 - [[nhan-xet-trang-cara-2026-12-04]] — Nhận xét của cô Trang Cara: bộ não còn thiếu dự án phụ, tuần làm việc, sở thích; 4 bước nâng cấp (đã xong cả 3 lượt phỏng vấn).
 - [[nghi-dinh-283-2026-nd-cp]] — Mức phạt lao động, BHXH, ATVSLĐ, lao động nước ngoài (hiệu lực 10/9/2026, thay NĐ 12/2022). Công ty phạt × 2.
 - [[nghi-dinh-399-2026-nd-cp]] — Lương tối thiểu vùng từ 01/01/2027: vùng II 5.080.000 đ; danh sách phường, xã Bắc Ninh theo vùng.

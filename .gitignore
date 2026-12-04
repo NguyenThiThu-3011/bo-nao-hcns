@@ -1,3 +1,4 @@
 *.zip
-.claude/
+.claude/*
+!.claude/skills/
 bo-nao-hcns/

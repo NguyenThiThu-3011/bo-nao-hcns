@@ -5,6 +5,7 @@ ngay_tao: 2026-12-04
 ngay_cap_nhat: 2026-12-04
 nguon:
   - raw/youtube/2026-12-04-xuan-chien-ai-video-ai-do-gia-dung.md
+  - raw/tiktok/2026-12-04-phuonghongai-review-san-pham-bang-ai.md
 tags: [tiktok, affiliate, video-ai, ban-hang]
 ---
 # Làm video AI bán hàng không lộ mặt
@@ -22,6 +23,14 @@ tags: [tiktok, affiliate, video-ai, ban-hang]
 > "Đây là ảnh [tên sản phẩm decor]. Phân tích sản phẩm và viết kịch bản video TikTok 30 giây theo AIDA, 4 cảnh, mỗi cảnh 6–8 giây. Bối cảnh: phòng khách hiện đại ấm, tông be – nâu gỗ, cây xanh, ánh đèn vàng. Không có người lộ mặt, chỉ thấy tay. Mỗi cảnh ghi: câu lệnh tạo ảnh (9:16), câu lệnh tạo video, lời thoại. Sản phẩm phải giống hệt ảnh mẫu. Cảnh cuối mời xem ở giỏ hàng. Không nói sai công dụng."
 (nhận định của Claude: ghép quy trình video + gu nhà của Thu trong [[nguyen-thi-thu]])
 
+## Cách 2 — Người mẫu AI cầm sản phẩm nói lời review (Google Flow)
+Nguồn: [[2026-12-04-phuonghongai-review-san-pham-bang-ai]]. Khác cách trên: **Google Flow tạo video có lời thoại luôn**, không cần ghép giọng.
+1. Sao chép thông tin sản phẩm → ChatGPT/Claude viết kịch bản 20 giây, hook 3 giây (nguồn: 2026-12-04-phuonghongai-review-san-pham-bang-ai.md, 0:14–0:30).
+2. Google Flow, chế độ Hình ảnh (Nano Banana 2): ảnh sản phẩm thật + "cô gái Việt Nam… cầm sản phẩm này, giữ nguyên thiết kế và chữ trên bao bì" (nguồn: như trên, 0:34–0:53).
+3. Chia kịch bản thành 3 prompt video 8 giây: giữ sản phẩm trước ngực, không quay cận, kèm lời thoại giọng nữ miền Bắc (nguồn: như trên, 0:54–1:03).
+4. Google Flow, chế độ Video, ảnh làm "Thành phần", 9:16, 8s → 3 clip, ghép ~24 giây (nguồn: như trên, 1:04–1:44).
+**Đã đóng gói thành skill `review-san-pham-ai`** (`.claude/skills/review-san-pham-ai/SKILL.md` trong kho): gõ `/review-san-pham-ai` kèm thông tin, ảnh sản phẩm.
+
 ## Lưu ý
 - Chỉ nói đúng thông số có trên trang sản phẩm; không dựng cảnh "vào tận xưởng" nếu không có thật — giữ chữ "thật thà" của kênh (nhận định của Claude).
 - Thu nhập "5–10 triệu/tháng" trong video là lời quảng cáo khóa học, chưa kiểm chứng (nguồn: video, 11:18).
@@ -29,4 +38,5 @@ tags: [tiktok, affiliate, video-ai, ban-hang]
 
 ## Liên quan
 - [[2026-12-04-xuan-chien-ai-video-ai-do-gia-dung]] · [[ke-hoach-kenh-ban-hang]] · [[du-an-kinh-doanh]]
+- [[2026-12-04-phuonghongai-review-san-pham-bang-ai]] — cách 2: người mẫu AI nói lời review bằng Google Flow
 - [[ky-nang-dung-video-voi-claude]] — cách bổ sung: Claude Code + HyperFrames dựng video từ clip tự quay
