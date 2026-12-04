@@ -216,3 +216,7 @@ tags: [nhat-ky]
 ## [2026-12-04] produce | Video cành lá giả + bình hoa — bản 4 (nhạc vui tươi)
 - Thu yêu cầu đổi nhạc vui tươi. Claude tự soạn bản mới: nhịp 120, hợp âm Rê trưởng, trống đều, vỗ tay phách 2 và 4, giai điệu nảy, chuông nhẹ. Hình giữ nguyên bản 3.
 - Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v4-nhac-vui.mp4, production/2026-12-04-video-canh-la-gia-binh-hoa-v3-ma-nguon/tao-nhac-vui.py. Sửa: production/2026-12-04-bai-dang-video-canh-la-gia-binh-hoa.md.
+
+## [2026-12-04] query | Claude có tự thao tác trên TikTok của Thu được không
+- Trả lời: phiên trên mây hiện tại thì không (không có kết nối TikTok, không nhận mật khẩu). Cách khả thi: app Claude trên máy tính + tiện ích Claude in Chrome, chạy trong Chrome Thu đã đăng nhập sẵn; Claude chuẩn bị, Thu bấm "Đăng". Khớp [[ke-hoach-kenh-ban-hang]] mục 8 (Thu tự đăng).
+- Không lưu trang mới.
