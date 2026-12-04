@@ -34,7 +34,7 @@ tags: [nguoi-dung, ho-so, hcns]
 - Dài hạn: có thêm thu nhập nhờ AI.
 - 30 ngày tới (từ 03/12/2026): làm tốt công việc HCNS và xây một kênh bán hàng TikTok.
 (nguồn: như trên, mục 5)
-- Kênh bán hàng (Thu chia sẻ 03/12/2026): video **không lộ mặt hoặc nhân vật AI**; bán **decor nhà cửa** và **mẹ và bé**. Thu sắp sinh em bé. Mục tiêu TikTok: **5–7 triệu đồng hoa hồng/tháng**; Facebook: xây kênh trước. Gu nhà: hiện đại ấm, be – nâu gỗ, nhiều cây xanh, ánh sáng vàng. Kế hoạch: [[ke-hoach-kenh-ban-hang]].
+- Kênh bán hàng (Thu chia sẻ 03/12/2026): video **không lộ mặt hoặc nhân vật AI**; bán **decor nhà cửa** và **mẹ và bé**. Thu sắp sinh em bé. Mục tiêu TikTok: **5–7 triệu đồng hoa hồng/tháng**; Facebook: xây kênh trước. Gu nhà: hiện đại ấm, be – nâu gỗ, nhiều cây xanh, ánh sáng vàng. Kế hoạch: [[ke-hoach-kenh-ban-hang]]; trang dự án: [[du-an-kinh-doanh]].
 
 ## Công cụ đang dùng
 Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùng AI thường xuyên (nguồn: như trên, mục 6).

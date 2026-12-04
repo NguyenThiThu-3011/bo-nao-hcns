@@ -127,3 +127,9 @@ tags: [nhat-ky]
 
 ## [2026-12-03] query | Không có tiền mua đồ decor thì làm video gắn link thế nào?
 - Thêm mục 10 vào [[ke-hoach-kenh-ban-hang]] (5 cách 0 đồng/ít tiền, 2 cách không nên).
+
+## [2026-12-04] ingest | nâng cấp bộ não theo nhận xét của cô Trang Cara
+- Lưu nhận xét: `raw/nhan-xet-trang-cara-2026-12-04.md`; tóm tắt [[nhan-xet-trang-cara-2026-12-04]].
+- Tạo [[du-an-kinh-doanh]] (thực thể, kèm danh sách nạp). Sửa [[index]], [[nguyen-thi-thu]], [[tong-quan]].
+- Kiểm tra khung: đủ raw/, wiki/ 4 ngăn, production/, index, log, tong-quan; CLAUDE.md có đủ 3 quy trình (Nạp nguồn mục 5, Truy vấn = Hỏi bộ não mục 6, Rà soát mục 7).
+- Đang chờ: phỏng vấn lượt 1; Thu đồng ý ghi sổ tay chung ~/.claude/CLAUDE.md.
