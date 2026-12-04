@@ -20,6 +20,7 @@ tags: [nguoi-dung, ho-so, hcns]
 | Nơi sống | Bắc Ninh |
 | Vị trí | Trưởng phòng HCNS, doanh nghiệp nước ngoài |
 | Kinh nghiệm | **11 năm làm HCNS** (tính đến năm 2026) (lời Thu kể 04/12/2026) |
+| Tính cách, thế mạnh | **Cẩn thận**; được giao việc thì **cố hoàn thành sớm**, **hạn chế sai sót**, **tìm hiểu kỹ lưỡng** trước khi làm (lời Thu kể 04/12/2026) |
 | Địa điểm công ty | **Phường Đào Viên, Bắc Ninh**, trong khu công nghiệp → **vùng lương II** ([[nghi-dinh-399-2026-nd-cp]]) (Thu cho biết 03/12/2026) |
 | Công ty | **Công ty TNHH Piusys**, sản xuất Polyurethane 2.000 tấn/năm, Lô V-2.4 KCN Quế Võ II ([[giay-phep-moi-truong-piusys-2023]]) |
 | Nước thải | Sinh hoạt: xử lý tại chỗ 5 m³/ngày rồi **đấu nối KCN**; nước rửa bồn trộn: thuê đơn vị xử lý → không phải quan trắc nước thải ([[bao-ve-moi-truong]]) |
@@ -77,6 +78,7 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 | Quyền quyết định | Máy đề xuất, Thu quyết |
 | Phương pháp | Đúng, Đủ, Đều (phương pháp Trang Cara) |
 | Dịch tiếng Hàn | Sát nghĩa, không thêm bớt ý (lời Thu kể 04/12/2026) |
+| Độ chính xác | Thu cẩn thận, ghét sai sót → mọi số liệu, điều luật phải ghi nguồn rõ, tự soát lại trước khi gửi (đề xuất) |
 | Kết thúc câu trả lời | Gợi ý 2–3 việc tiếp theo, mỗi việc là một câu lệnh ngắn trong ngoặc kép để chép gửi lại |
 (nguồn: như trên, mục 7 và phần "Quy tắc khi làm việc với tôi")
 

@@ -159,3 +159,7 @@ tags: [nhat-ky]
 
 ## [2026-12-04] query | Bổ sung: động lực làm tiếp thị liên kết
 - Ghi vào [[du-an-kinh-doanh]] và [[nguyen-thi-thu]]: thu nhập HCNS hạn chế → muốn thêm nguồn thu từ tiếp thị liên kết (nguồn: lời Thu kể 04/12/2026). Trang đánh giá công khai giữ nguyên (không ghi chuyện tài chính).
+
+## [2026-12-04] query | Bổ sung: tính cách, thế mạnh
+- Ghi vào [[nguyen-thi-thu]]: cẩn thận, hoàn thành sớm, hạn chế sai sót, tìm hiểu kỹ lưỡng (nguồn: lời Thu kể 04/12/2026). Thêm quy tắc "độ chính xác" (đề xuất).
+- Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 6): 85% → 88%; thêm mảng "Tính cách"; Kinh nghiệm nghề lên Đầy đủ.
