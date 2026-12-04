@@ -15,10 +15,10 @@ tags: [trang-cara, nang-cap-bo-nao]
 | Bước | Trạng thái 04/12/2026 |
 |---|---|
 | 1. Tạo [[du-an-kinh-doanh]] | ✅ Xong |
-| 2. Phỏng vấn 3 lượt | ⏳ Đang làm lượt 1 |
+| 2. Phỏng vấn 3 lượt | ✅ Lượt 1 xong (04/12/2026); ⏳ lượt 2, 3 |
 | 3. Danh sách nạp | ✅ Có trong [[du-an-kinh-doanh]] |
 | 4. Khung bộ não, 3 quy trình | ✅ Đủ (CLAUDE.md mục 5, 6, 7) |
-| 4. Sổ tay chung `~/.claude/CLAUDE.md` | ⏳ Chờ Thu đồng ý |
+| 4. Sổ tay chung `~/.claude/CLAUDE.md` | ✅ Thu đồng ý; đã ghi trên máy đám mây, bản dán lưu ở production/ |
 
 ## Liên quan
 - [[nguyen-thi-thu]] · [[du-an-kinh-doanh]] · [[ke-hoach-kenh-ban-hang]]

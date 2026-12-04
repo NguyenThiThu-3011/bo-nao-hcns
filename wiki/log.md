@@ -136,3 +136,6 @@ tags: [nhat-ky]
 
 ## [2026-12-04] produce | Sổ tay chung ~/.claude/CLAUDE.md (Thu đồng ý)
 - Ghi vào `~/.claude/CLAUDE.md` của máy đám mây hiện tại (sẽ mất khi phiên kết thúc) và lưu bản để dán: `production/2026-12-04-so-tay-chung-claude.md`.
+
+## [2026-12-04] query | Phỏng vấn lượt 1: dự án kinh doanh đang ở bước nào
+- Ghi 5 ý vào [[du-an-kinh-doanh]] (nguồn: lời Thu kể 04/12/2026). Thu chuyển sang lượt sau → coi như đã duyệt. Lập trang Facebook để sau.

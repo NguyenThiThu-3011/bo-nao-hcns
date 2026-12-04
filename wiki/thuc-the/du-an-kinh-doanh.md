@@ -22,8 +22,10 @@ tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
 | Vốn | Chưa có tiền mua đồ decor mới để quay | Lời Thu kể 03/12/2026 |
 | Chia việc | Thu quay; Claude viết kịch bản, dựng video; Thu tự đăng | Thống nhất 03/12/2026 |
 | Gu nhà | Hiện đại ấm, be – nâu gỗ, nhiều cây xanh, đèn vàng | Ảnh Thu gửi 03/12/2026 |
-| Cho ai (khách hàng) | **Chưa rõ** | — |
-| Đang ở bước nào | **Chưa rõ** (phỏng vấn lượt 1) | — |
+| Cho ai (khách hàng) | **Mẹ bỉm sữa**; **người đang chuẩn bị làm nhà hoặc mới làm nhà** | Lời Thu kể 04/12/2026 |
+| Đang ở bước nào | TikTok **hơn 3.000 người theo dõi**, đã có đơn nhưng ít, ít video; **đã đăng ký gắn link** tiếp thị liên kết; trang Facebook **chưa lập** (để sau) | Lời Thu kể 04/12/2026 |
+| Thời gian làm kênh | **Thứ Bảy và Chủ nhật** | Lời Thu kể 04/12/2026 |
+| Việc cần nhất (đề xuất) | Đăng đều hơn: quay dồn cuối tuần, 7 video/tuần | Nhận định của Claude |
 
 ## Danh sách nên nạp (xếp theo ưu tiên)
 | # | Tài liệu | Để làm gì |
