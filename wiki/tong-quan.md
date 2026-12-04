@@ -2,7 +2,7 @@
 tieu_de: "Tổng quan wiki — Dự án Chuyên gia HCNS"
 loai: tong-quan
 ngay_tao: 2026-12-03
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 nguon:
   - raw/ho-so-nguyen-thi-thu-2026-12-03.md
   - raw/bo-luat-lao-dong-2019.doc
@@ -43,14 +43,14 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 ## Hiện trạng
 | Chỉ số | Giá trị |
 |---|---|
-| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) |
-| Số nguồn đã nạp | 27 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
+| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) + **4 lời thoại video YouTube** trong `raw/youtube/` + **2 trang web** trong `raw/web/` (04/12/2026) |
+| Số nguồn đã nạp | 33 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
 | Trang thực thể | 3 |
-| Trang khái niệm | 15 |
-| Trang tóm tắt nguồn | 24 |
+| Trang khái niệm | 19 |
+| Trang tóm tắt nguồn | 29 |
 | Trang so sánh | 1 |
 | Trang tổng hợp | 2 |
-| Cập nhật lần cuối | 2026-12-03 |
+| Cập nhật lần cuối | 2026-12-04 |
 
 ## Hệ thống văn bản đã nạp
 | Văn bản | Vai trò | Hiệu lực |
@@ -80,6 +80,7 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 - Trang dùng nhiều nhất: [[lich-nghia-vu-hcns]] (lịch hạn nộp và checklist khi đoàn kiểm tra đến).
 - Thay đổi cũ – mới: [[so-sanh-nghi-dinh-05-2015-va-145-2020]].
 - EHS: [[an-toan-hoa-chat]] (mốc **31/12/2026**) · [[phong-chay-chua-chay]] (mốc **01/7/2027**) · [[an-toan-ve-sinh-lao-dong]] · [[bao-ve-moi-truong]].
+- Học từ YouTube (04/12/2026): [[lam-video-ai-ban-hang-khong-lo-mat]] · [[tieng-han-bao-cao-cong-viec]] · [[dung-ai-lam-bao-cao-excel]].
 - Lương tối thiểu mới từ **01/01/2027**: [[nghi-dinh-399-2026-nd-cp]]. Lao động nước ngoài: [[lao-dong-nuoc-ngoai]].
 
 ## Khoảng trống cần bổ sung (nguồn nên tìm)

@@ -2,7 +2,7 @@
 tieu_de: "Mục lục wiki"
 loai: tong-quan
 ngay_tao: 2026-12-03
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 nguon: []
 tags: [muc-luc]
 ---
@@ -31,7 +31,11 @@ tags: [muc-luc]
 - [[phong-chay-chua-chay]] — 🔥 PCCC: bộ văn bản hiện hành, checklist 12 việc (báo cáo PC04 trước 15/6 và 15/12, thiết bị truyền tin báo cháy trước 01/7/2027).
 - [[an-toan-ve-sinh-lao-dong]] — 🦺 ATVSLĐ: checklist 13 việc hằng năm, 5 bước khi có tai nạn lao động, mức phạt công ty.
 - [[bao-ve-moi-truong]] — 🌿 Môi trường: chất thải nguy hại, quan trắc, kế hoạch ứng phó sự cố; phân biệt 2 loại quan trắc. Còn thiếu Luật BVMT.
+- [[ky-nang-dung-video-voi-claude]] — 🎬 Quy trình 6 bước nhờ Claude Code + HyperFrames dựng video từ clip điện thoại; prompt mẫu cho kênh decor, mẹ bé. Đã đóng gói thành skill `dung-video-claude`.
 - [[an-toan-hoa-chat]] — 🧪 Checklist 15 nghĩa vụ + 12 hồ sơ cho công ty sử dụng hóa chất; Kế hoạch hay Biện pháp; mốc 31/12/2026.
+- [[lam-video-ai-ban-hang-khong-lo-mat]] — 🎬 Quy trình 5 bước làm video affiliate bằng AI (ảnh trước, video sau, ghép CapCut) + câu lệnh mẫu cho kênh decor của Thu.
+- [[tieng-han-bao-cao-cong-viec]] — 🇰🇷 Khung 6 bước báo cáo sếp bằng tiếng Hàn, câu mẫu, bản đổi sang việc HCNS.
+- [[dung-ai-lam-bao-cao-excel]] — 📊 4 kiểu câu lệnh nhờ AI dựng báo cáo Excel (dựng bảng, nếu… thì…, tìm rủi ro, dữ liệu thô → tổng hợp).
 
 ## Tóm tắt nguồn
 - [[ho-so-nguyen-thi-thu-2026-12-03]] — Tóm tắt hồ sơ tự phỏng vấn của chị Thu ngày 03/12/2026.
@@ -58,6 +62,12 @@ tags: [muc-luc]
 - [[giay-phep-moi-truong-piusys-2023]] — 🏭 Giấy phép môi trường của công ty Thu (Piusys, 06/7/2023, hạn 10 năm): khí thải 12.000 m³/h, CTNH ≈ 17,6 tấn/năm, nước thải đấu nối KCN.
 - [[bao-cao-de-xuat-gpmt-piusys-2023]] — 🏭 Báo cáo đề xuất GPMT của công ty Thu: xác nhận không phải quan trắc khí thải, nước thải (tự động, định kỳ).
 - [[nghi-dinh-08-2022-nd-cp-vbhn-49-2026]] — Hướng dẫn Luật BVMT (bản hợp nhất 4/2026): chất thải, chất thải nguy hại, quan trắc nước thải, khí thải, sự cố môi trường.
+- [[2026-12-04-aislop-bo-hieu-ung-va-prompt]] — 🌐 Trang aislop.vn: 85 hiệu ứng HyperFrames (5 nhóm) + 8 prompt dựng video; hiệu ứng hợp kênh decor, mẹ bé.
+- [[2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes]] — ▶️ Video YouTube (Sang Huỳnh, 11/2026): dựng 3 dạng video bằng Claude + HyperFrames; 4 điều cần nhớ.
+
+- [[2026-12-04-xuan-chien-ai-video-ai-do-gia-dung]] — ▶️ Video YouTube (Xuân Chiến AI, 9/2026): làm video AI bán ấm siêu tốc bằng ChatGPT + Google Flow + CapCut.
+- [[2026-12-04-beo-korean-bao-cao-cong-viec-voi-cap-tren]] — ▶️ Video YouTube (BEO KOREAN, 11/2026): hội thoại tiếng Hàn báo cáo tiến độ, vấn đề, hẹn hạn với trưởng phòng.
+- [[2026-12-04-thinkview-claude-trong-excel]] — ▶️ Video YouTube (ThinkView, 3/2026): Claude trong Excel lập kế hoạch, chạy kịch bản, tạo dashboard.
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.

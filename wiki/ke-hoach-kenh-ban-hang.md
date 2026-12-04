@@ -2,7 +2,7 @@
 tieu_de: "Kế hoạch kênh bán hàng TikTok của chị Thu (bản nháp 1)"
 loai: tong-hop
 ngay_tao: 2026-12-03
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 nguon: []
 tags: [tiktok, ban-hang, decor, me-va-be, ke-hoach]
 ---
@@ -121,4 +121,5 @@ Lưu ý khi quay: tránh lộ mặt tiền, biển số xe, camera an ninh, côn
 - ~~Đã có tài khoản TikTok chưa?~~ → Có: thuthattha.review. Còn hỏi: đã bật TikTok Shop / tiếp thị liên kết chưa?
 
 ## Liên quan
+- [[ky-nang-dung-video-voi-claude]] — cách nhờ Claude dựng video có hiệu ứng chuyển động từ clip Thu quay
 - [[nguyen-thi-thu]] · [[lao-dong-nu-va-thai-san]]

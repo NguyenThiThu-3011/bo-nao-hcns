@@ -168,3 +168,29 @@ tags: [nhat-ky]
 - Ghi vào [[nguyen-thi-thu]]: giỏi nhất là giao tiếp; ngại nhất là giao tiếp bằng tiếng nước ngoài vì chưa biết (nguồn: lời Thu kể 04/12/2026). Thêm mục Lưu ý và câu hỏi mở về cách phiên dịch hiện nay.
 - Bổ sung: điểm yếu là học ngoại ngữ, đã học tiếng Hàn nhiều khóa chưa nói được (nguồn: lời Thu kể 04/12/2026). Gợi ý cách học câu mẫu theo công việc (đề xuất).
 - Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 7): 88% → 90%; thêm mảng "Thế mạnh và điểm ngại".
+
+## [2026-12-04] ingest | 3 video YouTube (Bài tập 2 – Cho Claude tự đi học YouTube)
+- Chủ đề chọn theo hồ sơ Thu: video AI bán hàng không lộ mặt, tiếng Hàn công sở, dùng AI làm báo cáo.
+- Lời thoại lấy bằng "Hiện bản chép lời" trên YouTube (phụ đề tự động), lưu trong raw/youtube/ (3 file).
+- Tạo trang tóm tắt nguồn: [[2026-12-04-xuan-chien-ai-video-ai-do-gia-dung]], [[2026-12-04-beo-korean-bao-cao-cong-viec-voi-cap-tren]], [[2026-12-04-thinkview-claude-trong-excel]].
+- Tạo trang khái niệm: [[lam-video-ai-ban-hang-khong-lo-mat]], [[tieng-han-bao-cao-cong-viec]], [[dung-ai-lam-bao-cao-excel]].
+- Cập nhật [[index]], [[tong-quan]]. Nạp hàng loạt theo bài tập, không dừng trao đổi từng nguồn.
+
+## [2026-12-04] produce | Bài học YouTube hôm nay
+- production/bai-hoc-youtube-2026-12-04.md: 5 điều học được, 3 việc tuần này, bài thực hành 15 phút, 3 câu hỏi tiếp.
+
+## [2026-12-04] ingest | Video YouTube "Hướng Dẫn Edit Tất Cả CÁC LOẠI Video chỉ với CLAUDE" (Sang Huỳnh)
+- Thu gửi link, yêu cầu học và tóm tắt thành kỹ năng làm video. Lời thoại lấy từ bảng chép lời YouTube (phụ đề tự động) + mô tả video, lưu raw/youtube/2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes.md.
+- Tạo: [[2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes]] (tóm tắt nguồn), [[ky-nang-dung-video-voi-claude]] (khái niệm: quy trình 6 bước + prompt mẫu decor, mẹ bé).
+- Sửa: [[index]], [[tong-quan]], [[ke-hoach-kenh-ban-hang]], [[du-an-kinh-doanh]], [[lam-video-ai-ban-hang-khong-lo-mat]] (liên kết hai chiều).
+- Ngoài vault: thêm references/dung-video-voi-claude.md vào skill chuyen-gia-tiktok.
+- Không có mâu thuẫn với nguồn cũ. Lưu ý rủi ro chế độ "bỏ qua quyền" và bản quyền nhạc.
+## [2026-12-04] produce | Trang báo cáo Bài tập 2 gửi cô Trang Cara
+- production/2026-12-04-bao-cao-bai-tap-2-gui-co-trang.html, đăng thành trang web (đang để riêng tư, Thu tự chia sẻ): https://claude.ai/artifact/WmZp6kUsKfRPVrqUK9L631
+
+## [2026-12-04] ingest | Trang aislop.vn: bộ 85 hiệu ứng + 8 prompt dựng video (Huỳnh Thanh Sang)
+- Thu gửi 2 link tác giả chia sẻ, yêu cầu lưu bộ hiệu ứng cùng kiến thức từ video thành skill. Claude đọc trang bằng trình duyệt, lưu raw/web/2026-12-04-aislop-bo-hieu-ung.md (danh mục 85 hiệu ứng: nhóm, mã, độ khó, đã thử) và raw/web/2026-12-04-aislop-prompt-3-kieu-video.md (8 prompt, công cụ, con số).
+- Tạo: [[2026-12-04-aislop-bo-hieu-ung-va-prompt]] (tóm tắt 2 nguồn, bảng hiệu ứng hợp kênh decor, mẹ bé).
+- Sửa: [[ky-nang-dung-video-voi-claude]], [[2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes]], [[index]], [[tong-quan]].
+- Ngoài vault: tạo skill mới `dung-video-claude` (SKILL.md + references/prompt-mau.md + references/bo-hieu-ung.md); skill chuyen-gia-tiktok trỏ sang skill mới.
+- Không mâu thuẫn với nguồn cũ. Chỉ lưu tên, mã hiệu ứng; mô tả chi tiết và prompt từng hiệu ứng xem trên trang gốc.

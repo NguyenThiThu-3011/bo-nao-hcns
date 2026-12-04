@@ -39,4 +39,4 @@ tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
 Nạp từng cái bằng câu: **"Nạp nguồn [tên file]"**.
 
 ## Liên quan
-- [[nguyen-thi-thu]] · [[ke-hoach-kenh-ban-hang]] · [[nhan-xet-trang-cara-2026-12-04]]
+- [[nguyen-thi-thu]] · [[ke-hoach-kenh-ban-hang]] · [[ky-nang-dung-video-voi-claude]] · [[lam-video-ai-ban-hang-khong-lo-mat]] · [[nhan-xet-trang-cara-2026-12-04]]
