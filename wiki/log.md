@@ -163,3 +163,8 @@ tags: [nhat-ky]
 ## [2026-12-04] query | Bổ sung: tính cách, thế mạnh
 - Ghi vào [[nguyen-thi-thu]]: cẩn thận, hoàn thành sớm, hạn chế sai sót, tìm hiểu kỹ lưỡng (nguồn: lời Thu kể 04/12/2026). Thêm quy tắc "độ chính xác" (đề xuất).
 - Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 6): 85% → 88%; thêm mảng "Tính cách"; Kinh nghiệm nghề lên Đầy đủ.
+
+## [2026-12-04] query | Bổ sung: việc giỏi nhất, việc ngại nhất
+- Ghi vào [[nguyen-thi-thu]]: giỏi nhất là giao tiếp; ngại nhất là giao tiếp bằng tiếng nước ngoài vì chưa biết (nguồn: lời Thu kể 04/12/2026). Thêm mục Lưu ý và câu hỏi mở về cách phiên dịch hiện nay.
+- Bổ sung: điểm yếu là học ngoại ngữ, đã học tiếng Hàn nhiều khóa chưa nói được (nguồn: lời Thu kể 04/12/2026). Gợi ý cách học câu mẫu theo công việc (đề xuất).
+- Cập nhật trang "Bộ não – nguyễn thị thu" (đánh giá lần 7): 88% → 90%; thêm mảng "Thế mạnh và điểm ngại".

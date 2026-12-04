@@ -21,6 +21,9 @@ tags: [nguoi-dung, ho-so, hcns]
 | Vị trí | Trưởng phòng HCNS, doanh nghiệp nước ngoài |
 | Kinh nghiệm | **11 năm làm HCNS** (tính đến năm 2026) (lời Thu kể 04/12/2026) |
 | Tính cách, thế mạnh | **Cẩn thận**; được giao việc thì **cố hoàn thành sớm**, **hạn chế sai sót**, **tìm hiểu kỹ lưỡng** trước khi làm (lời Thu kể 04/12/2026) |
+| Giỏi nhất | **Giao tiếp** (lời Thu kể 04/12/2026) |
+| Ngại nhất | **Giao tiếp bằng tiếng nước ngoài**, vì chưa biết ngoại ngữ (lời Thu kể 04/12/2026) |
+| Điểm yếu | **Học ngoại ngữ**: đã học **tiếng Hàn nhiều khóa nhưng vẫn chưa nói được** (lời Thu kể 04/12/2026) |
 | Địa điểm công ty | **Phường Đào Viên, Bắc Ninh**, trong khu công nghiệp → **vùng lương II** ([[nghi-dinh-399-2026-nd-cp]]) (Thu cho biết 03/12/2026) |
 | Công ty | **Công ty TNHH Piusys**, sản xuất Polyurethane 2.000 tấn/năm, Lô V-2.4 KCN Quế Võ II ([[giay-phep-moi-truong-piusys-2023]]) |
 | Nước thải | Sinh hoạt: xử lý tại chỗ 5 m³/ngày rồi **đấu nối KCN**; nước rửa bồn trộn: thuê đơn vị xử lý → không phải quan trắc nước thải ([[bao-ve-moi-truong]]) |
@@ -88,6 +91,10 @@ Facebook, TikTok, YouTube, ChatGPT, Canva, Google Drive, Word, Excel, Zalo. Dùn
 - Mức phạt, lương tối thiểu 2027, lao động nước ngoài: [[nghi-dinh-283-2026-nd-cp]], [[nghi-dinh-399-2026-nd-cp]], [[nghi-dinh-219-2025-nd-cp]].
 - EHS khác: [[phong-chay-chua-chay]], [[an-toan-ve-sinh-lao-dong]], [[bao-ve-moi-truong]].
 - Trang dùng hằng ngày: [[lich-nghia-vu-hcns]].
+
+## Lưu ý
+- Thu hay làm phiên dịch và đại diện cho Giám đốc, nhưng lại ngại nhất là nói tiếng nước ngoài vì chưa biết (lời Thu kể 04/12/2026). Câu hỏi mở: hiện Thu phiên dịch bằng cách nào (ứng dụng dịch, người hỗ trợ)? → Đây là chỗ máy giúp được nhiều nhất: bảng thuật ngữ Việt – Hàn, câu mẫu hay dùng với sếp, dịch sát nghĩa (đề xuất).
+- Học tiếng Hàn nhiều khóa chưa nói được → nên đổi cách học (đề xuất): học **câu mẫu dùng ngay trong công việc** (chào sếp, báo cáo, xin ý kiến), mỗi ngày 10 phút qua **video ngắn** (hợp cách học xem video), nói to theo, dùng lại ngay hôm đó.
 
 ## Câu hỏi mở
 - Doanh nghiệp thuộc ngành gì, quy mô bao nhiêu lao động? (ảnh hưởng nghĩa vụ luật áp dụng)
