@@ -122,4 +122,5 @@ Lưu ý khi quay: tránh lộ mặt tiền, biển số xe, camera an ninh, côn
 
 ## Liên quan
 - [[ky-nang-dung-video-voi-claude]] — cách nhờ Claude dựng video có hiệu ứng chuyển động từ clip Thu quay
+- [[lam-video-viral-tiktok]] — nguyên tắc video dễ lan tỏa, tương tác thật (không tự động)
 - [[nguyen-thi-thu]] · [[lao-dong-nu-va-thai-san]]

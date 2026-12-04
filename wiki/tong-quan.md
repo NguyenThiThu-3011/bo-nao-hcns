@@ -43,7 +43,7 @@ Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS �
 ## Hiện trạng
 | Chỉ số | Giá trị |
 |---|---|
-| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) + **4 lời thoại video YouTube** trong `raw/youtube/` + **2 trang web** trong `raw/web/` (04/12/2026) |
+| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) + **4 lời thoại video YouTube** trong `raw/youtube/` + **3 file web** trong `raw/web/` (04/12/2026) |
 | Số nguồn đã nạp | 33 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
 | Trang thực thể | 3 |
 | Trang khái niệm | 19 |

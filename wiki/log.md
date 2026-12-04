@@ -224,3 +224,9 @@ tags: [nhat-ky]
 ## [2026-12-04] query | Video cành lá giả đăng từ tối mới có 1 lượt xem
 - Wiki chưa có trang về thuật toán, phân phối video TikTok; Claude trả lời bằng danh sách kiểm tra chung (nhận định của Claude, chưa có nguồn): quyền riêng tư, trạng thái xét duyệt sản phẩm gắn giỏ, trạng thái tài khoản, nguồn lượt xem.
 - Chờ Thu gửi ảnh chụp phân tích video. Không lưu trang mới. Khoảng trống: cần nguồn về cách TikTok phân phối video.
+
+## [2026-12-04] ingest | Tìm kiếm web: chính sách tương tác giả của TikTok + cách làm video viral
+- Thu yêu cầu Claude tự động tương tác các video và học cách làm video viral. Claude từ chối phần tự động tương tác (TikTok cấm tự động hóa tăng tương tác, nội dung bị loại khỏi Dành cho bạn), đề xuất lịch tương tác thật 20 phút/ngày.
+- Lưu raw/web/2026-12-04-tim-kiem-tiktok-tuong-tac-va-video-viral.md (bản ghi kết quả tìm kiếm, 3 nhóm: chính sách, hook, thời lượng xem).
+- Tạo: [[lam-video-viral-tiktok]]. Sửa: [[index]], [[tong-quan]], [[ke-hoach-kenh-ban-hang]], [[ky-nang-dung-video-voi-claude]] (liên kết hai chiều).
+- Lưu ý: số liệu chủ yếu từ blog bên thứ ba, chỉ tham khảo. Không mâu thuẫn với nguồn cũ.

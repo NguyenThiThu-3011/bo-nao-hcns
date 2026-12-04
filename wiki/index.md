@@ -35,6 +35,7 @@ tags: [muc-luc]
 - [[an-toan-hoa-chat]] — 🧪 Checklist 15 nghĩa vụ + 12 hồ sơ cho công ty sử dụng hóa chất; Kế hoạch hay Biện pháp; mốc 31/12/2026.
 - [[lam-video-ai-ban-hang-khong-lo-mat]] — 🎬 Quy trình 5 bước làm video affiliate bằng AI (ảnh trước, video sau, ghép CapCut) + câu lệnh mẫu cho kênh decor của Thu.
 - [[tieng-han-bao-cao-cong-viec]] — 🇰🇷 Khung 6 bước báo cáo sếp bằng tiếng Hàn, câu mẫu, bản đổi sang việc HCNS.
+- [[lam-video-viral-tiktok]] — 📈 Video dễ lan tỏa: 8 nguyên tắc (3 giây đầu, khoe kết quả trước, chữ khung đầu, ngắn dễ xem hết); vì sao không dùng tương tác tự động; lịch tương tác thật 20 phút/ngày.
 - [[dung-ai-lam-bao-cao-excel]] — 📊 4 kiểu câu lệnh nhờ AI dựng báo cáo Excel (dựng bảng, nếu… thì…, tìm rủi ro, dữ liệu thô → tổng hợp).
 
 ## Tóm tắt nguồn

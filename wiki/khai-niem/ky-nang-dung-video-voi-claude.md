@@ -81,4 +81,5 @@ Kênh của Thu: decor nhà và mẹ bé, **không lộ mặt** ([[ke-hoach-kenh
 - Có cần cài HyperFrames trên máy này không? Thu quyết.
 
 ## Liên quan
+- [[lam-video-viral-tiktok]] — nguyên tắc để video dựng xong dễ lan tỏa
 - [[2026-12-04-sang-huynh-edit-video-voi-claude-hyperframes]] · [[2026-12-04-aislop-bo-hieu-ung-va-prompt]] · [[lam-video-ai-ban-hang-khong-lo-mat]] (cách khác: AI tạo ảnh, video từ ảnh sản phẩm, không cần quay) · [[ke-hoach-kenh-ban-hang]] · [[du-an-kinh-doanh]] · [[nguyen-thi-thu]]
