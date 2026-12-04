@@ -8,7 +8,7 @@ dua_tren:
 ---
 # Bài đăng video cành lá giả + bình hoa
 
-**File video:** `2026-12-04-video-canh-la-gia-binh-hoa-v3-clip-nhac.mp4` (9:16, 20,8 giây, có nhạc).
+**File video:** `2026-12-04-video-canh-la-gia-binh-hoa-v4-nhac-vui.mp4` (bản nhạc vui, nhịp 120, có vỗ tay — Thu chọn 04/12/2026). Bản nhạc nhẹ: `2026-12-04-video-canh-la-gia-binh-hoa-v3-clip-nhac.mp4`. Cả hai 9:16, 20,8 giây.
 - 0–6 giây: clip Thu quay vòng quanh góc tủ + câu hook trên màn hình.
 - 6–20,8 giây: các cảnh ảnh thật của bản 2 (lợi ích, cận bình, thẻ Tết, bóng lá, mẹo cắm, giỏ hàng).
 - **Nhạc nền:** Claude tự soạn bằng code (giai điệu ngũ cung nhẹ, đàn gảy, nhịp 88), không lấy của ai, nên không lo bản quyền. Muốn nhạc thịnh hành hơn thì khi đăng, Thu tắt âm gốc và chọn nhạc trong thư viện nhạc thương mại của TikTok.

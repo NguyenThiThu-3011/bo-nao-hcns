@@ -212,3 +212,7 @@ tags: [nhat-ky]
 - Thu gửi clip IMG_7692.mov (6,9 giây, quay vòng góc tủ). Dùng làm cảnh mở có câu hook, ghép với bản 2, thêm nhạc nền Claude tự soạn (không bản quyền bên thứ ba).
 - Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v3-clip-nhac.mp4 (20,8 giây), production/2026-12-04-bai-dang-video-canh-la-gia-binh-hoa.md (3 câu hook, mô tả, hashtag, việc trước khi đăng), production/2026-12-04-video-canh-la-gia-binh-hoa-v3-ma-nguon/.
 - Clip gốc không lưu vào kho.
+
+## [2026-12-04] produce | Video cành lá giả + bình hoa — bản 4 (nhạc vui tươi)
+- Thu yêu cầu đổi nhạc vui tươi. Claude tự soạn bản mới: nhịp 120, hợp âm Rê trưởng, trống đều, vỗ tay phách 2 và 4, giai điệu nảy, chuông nhẹ. Hình giữ nguyên bản 3.
+- Tạo: production/2026-12-04-video-canh-la-gia-binh-hoa-v4-nhac-vui.mp4, production/2026-12-04-video-canh-la-gia-binh-hoa-v3-ma-nguon/tao-nhac-vui.py. Sửa: production/2026-12-04-bai-dang-video-canh-la-gia-binh-hoa.md.
