@@ -197,3 +197,7 @@ tags: [nhat-ky]
 ## [2026-12-04] query | Cách tạo trợ lý AI tự động làm thao tác khi Thu ra lệnh
 - Wiki chưa có trang về chủ đề này; Claude trả lời từ hiểu biết về Claude Code (skill, việc theo lịch, kết nối Gmail/Lịch/Drive, điều khiển trình duyệt/máy tính).
 - Chưa lưu trang mới; chờ Thu chọn việc đầu tiên để tự động hóa.
+
+## [2026-12-05] ingest | 2 skill làm video: lam-video-viral, video-tu-dong
+- Cài vào `.claude/skills/` (sửa .gitignore để lưu thư mục skills lên kho; mọi phiên tự nạp). Đã soát mã: chỉ chạy localhost, không gửi dữ liệu ra ngoài.
+- Tạo [[skill-lam-video-viral]], [[skill-video-tu-dong]]; cập nhật [[index]], [[tong-quan]], [[ke-hoach-kenh-ban-hang]], [[ky-nang-dung-video-voi-claude]].

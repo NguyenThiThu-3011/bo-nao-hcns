@@ -68,6 +68,8 @@ tags: [muc-luc]
 - [[2026-12-04-xuan-chien-ai-video-ai-do-gia-dung]] — ▶️ Video YouTube (Xuân Chiến AI, 9/2026): làm video AI bán ấm siêu tốc bằng ChatGPT + Google Flow + CapCut.
 - [[2026-12-04-beo-korean-bao-cao-cong-viec-voi-cap-tren]] — ▶️ Video YouTube (BEO KOREAN, 11/2026): hội thoại tiếng Hàn báo cáo tiến độ, vấn đề, hẹn hạn với trưởng phòng.
 - [[2026-12-04-thinkview-claude-trong-excel]] — ▶️ Video YouTube (ThinkView, 3/2026): Claude trong Excel lập kế hoạch, chạy kịch bản, tạo dashboard.
+- [[skill-lam-video-viral]] — 🧰 Skill làm video bán hàng TikTok 9:16: chọn ngách, kịch bản 15–30 giây, giọng đọc, dựng, đăng (cài ở .claude/skills/).
+- [[skill-video-tu-dong]] — 🧰 Skill video kiến thức 16:9 bằng 2 lệnh `chude` và `video` (cài ở .claude/skills/).
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.

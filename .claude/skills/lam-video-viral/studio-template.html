@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Studio</title>
+<style>body{margin:0;background:#111;color:#eee;font:14px sans-serif}canvas{height:90vh;display:block;margin:8px auto;background:#000}#st{text-align:center}</style>
+</head><body>
+<div id="st">Đang tải…</div>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W=1080,H=1920,FPS=30;
+const cv=document.getElementById('c'),g=cv.getContext('2d');
+const st=t=>document.getElementById('st').textContent=t;
+const img=new Image(); img.src='nhanvat.webp';
+
+// ---------- timeline (seconds) ----------
+const S=[0,4.4,9.6,13.4,19]; // scene boundaries
+const DUR=S[4];
+const VOICE_AT=[0.35,4.6,9.8,13.6];
+
+// image is 1086x1448. Camera: center (cx,cy) in image px, scale (screen px per image px)
+const base=H/1448; // 1.326 => covers 1440x1920
+const cams=[
+  // scene1: face -> half body slow zoom out
+  {a:{cx:585,cy:640,s:base*1.9},b:{cx:575,cy:760,s:base*1.35}},
+  // scene2: pan down to mop
+  {a:{cx:600,cy:900,s:base*1.25},b:{cx:720,cy:1250,s:base*2.0}},
+  // scene3: close on mop head
+  {a:{cx:740,cy:1300,s:base*2.3},b:{cx:700,cy:1240,s:base*2.6}},
+  // scene4: reveal wide
+  {a:{cx:600,cy:900,s:base*1.5},b:{cx:543,cy:724,s:base*1.0}},
+];
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const easeOutBack=t=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+
+function scene(t){for(let i=0;i<4;i++) if(t<S[i+1]) return i; return 3;}
+
+function drawImage(t){
+  const i=scene(t), p=ease(clamp((t-S[i])/(S[i+1]-S[i]),0,1)), c=cams[i];
+  let cx=lerp(c.a.cx,c.b.cx,p), cy=lerp(c.a.cy,c.b.cy,p), s=lerp(c.a.s,c.b.s,p);
+  // handheld feel
+  cx+=Math.sin(t*1.3)*6+Math.sin(t*3.1)*2; cy+=Math.cos(t*1.1)*5;
+  const rot=Math.sin(t*0.9)*0.006;
+  // keep image covering the frame
+  s=Math.max(s,base*1.02);
+  const hw=W/2/s, hh=H/2/s;
+  cx=clamp(cx,hw,1086-hw); cy=clamp(cy,hh,1448-hh);
+  g.save(); g.translate(W/2,H/2); g.rotate(rot); g.scale(s,s); g.translate(-cx,-cy);
+  g.drawImage(img,0,0); g.restore();
+  // scene-3 "vắt" shake
+  return {i,cx,cy,s};
+}
+
+// ---------- particles ----------
+const petals=[...Array(38)].map((_,k)=>({x:Math.random()*W,y:Math.random()*H,r:10+Math.random()*16,v:90+Math.random()*120,ph:Math.random()*6,c:k%3?'#ff5d8f':'#ffd23f'}));
+function drawPetals(t,alpha){
+  g.save(); g.globalAlpha=alpha;
+  for(const p of petals){
+    const y=(p.y+t*p.v)%(H+60)-30, x=p.x+Math.sin(t*1.5+p.ph)*40;
+    g.save(); g.translate(x,y); g.rotate(t*1.2+p.ph);
+    g.fillStyle=p.c;
+    for(let k=0;k<5;k++){g.rotate(Math.PI*2/5); g.beginPath(); g.ellipse(0,-p.r*0.55,p.r*0.32,p.r*0.55,0,0,7); g.fill();}
+    g.fillStyle='#fff3'; g.beginPath(); g.arc(0,0,p.r*0.2,0,7); g.fill();
+    g.restore();
+  }
+  g.restore();
+}
+function drawSparkles(t,t0,n,alpha=1){
+  g.save();
+  for(let k=0;k<n;k++){
+    const seed=k*97.3, x=(Math.sin(seed)*0.5+0.5)*W, y=H*0.62+(Math.cos(seed*1.7)*0.5+0.5)*H*0.33;
+    const life=((t-t0)*1.4+k*0.37)%1, a=Math.sin(life*Math.PI)*alpha, r=18+28*Math.sin(life*Math.PI);
+    g.globalAlpha=a; g.fillStyle='#fff'; g.translate(x,y); g.rotate(life*2);
+    g.beginPath(); for(let j=0;j<8;j++){const rr=j%2?r*0.18:r; const an=j*Math.PI/4; g.lineTo(Math.cos(an)*rr,Math.sin(an)*rr);} g.fill();
+    g.setTransform(1,0,0,1,0,0);
+  }
+  g.restore();
+}
+function drawDrops(t,t0){
+  g.save();
+  for(let k=0;k<26;k++){
+    const life=((t-t0)*0.9+k*0.13)%1;
+    const x=W*0.5+Math.sin(k*12.9)*300+Math.sin(k)*life*120, y=H*0.45+life*life*900;
+    g.globalAlpha=(1-life)*0.9; g.fillStyle='#7fd3ff';
+    g.beginPath(); g.moveTo(x,y-26); g.quadraticCurveTo(x+16,y,x,y+14); g.quadraticCurveTo(x-16,y,x,y-26); g.fill();
+  }
+  g.restore();
+}
+
+// ---------- text ----------
+function wrapLines(txt){return txt.split('\n');}
+function bigText(txt,t,t0,y,opt={}){
+  const age=t-t0; if(age<0) return;
+  const sc=easeOutBack(clamp(age/0.45,0,1));
+  const size=opt.size||92;
+  g.save(); g.translate(W/2,y); g.scale(sc,sc); g.rotate((opt.tilt||0)*Math.PI/180);
+  g.font=`900 ${size}px "Segoe UI Black","Segoe UI",Arial,sans-serif`; g.textAlign='center'; g.textBaseline='middle';
+  const ls=wrapLines(txt);
+  ls.forEach((l,k)=>{
+    const yy=(k-(ls.length-1)/2)*size*1.15;
+    g.lineJoin='round'; g.lineWidth=size*0.22; g.strokeStyle=opt.stroke||'#b5001f'; g.strokeText(l,0,yy);
+    g.lineWidth=size*0.1; g.strokeStyle='#fff'; g.strokeText(l,0,yy);
+    g.fillStyle=opt.fill||'#ffd23f'; g.fillText(l,0,yy);
+  });
+  g.restore();
+}
+function subtitle(txt,t,t0,t1){
+  if(t<t0||t>t1) return;
+  const a=clamp((t-t0)/0.2,0,1)*clamp((t1-t)/0.2,0,1);
+  g.save(); g.globalAlpha=a; g.font='700 52px "Segoe UI",Arial,sans-serif'; g.textAlign='center'; g.textBaseline='middle';
+  const lines=wrapLines(txt), y0=H-330;
+  lines.forEach((l,k)=>{const w=g.measureText(l).width+48, y=y0+k*72;
+    g.fillStyle='rgba(0,0,0,.55)'; roundRect(W/2-w/2,y-34,w,68,18); g.fill();
+    g.fillStyle='#fff'; g.fillText(l,W/2,y);});
+  g.restore();
+}
+function roundRect(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
+function badge360(t,t0,x,y){
+  const age=t-t0; if(age<0) return;
+  const sc=easeOutBack(clamp(age/0.5,0,1));
+  g.save(); g.translate(x,y); g.scale(sc,sc);
+  g.fillStyle='#ff2e55'; g.beginPath(); g.arc(0,0,120,0,7); g.fill();
+  g.lineWidth=10; g.strokeStyle='#fff'; g.setLineDash([26,18]); g.lineDashOffset=-t*120; g.beginPath(); g.arc(0,0,100,0,7); g.stroke(); g.setLineDash([]);
+  g.fillStyle='#fff'; g.font='900 74px "Segoe UI Black",Arial'; g.textAlign='center'; g.textBaseline='middle'; g.fillText('360°',0,-6);
+  g.font='800 28px "Segoe UI",Arial'; g.fillText('XOAY',0,52);
+  g.restore();
+}
+function cta(t,t0){
+  const age=t-t0; if(age<0) return;
+  const sc=easeOutBack(clamp(age/0.5,0,1))*(1+Math.sin(t*8)*0.04);
+  g.save(); g.translate(W/2,H-560); g.scale(sc,sc);
+  g.shadowColor='rgba(0,0,0,.4)'; g.shadowBlur=30;
+  g.fillStyle='#ffcc00'; roundRect(-380,-80,760,160,80); g.fill(); g.shadowBlur=0;
+  g.fillStyle='#d10032'; g.font='900 66px "Segoe UI Black",Arial'; g.textAlign='center'; g.textBaseline='middle';
+  g.fillText('🛒 LINK Ở GIỎ HÀNG',0,4);
+  g.restore();
+  // bouncing arrow
+  g.save(); g.font='120px "Segoe UI Emoji"'; g.textAlign='center'; g.fillText('👇',W/2,H-380+Math.abs(Math.sin(t*6))*30); g.restore();
+}
+function flash(t,at){const d=t-at; if(d<0||d>0.25) return; g.save(); g.globalAlpha=(1-d/0.25)*0.8; g.fillStyle='#fff'; g.fillRect(0,0,W,H); g.restore();}
+
+function frame(t){
+  g.fillStyle='#000'; g.fillRect(0,0,W,H);
+  const cam=drawImage(t);
+  // vignette
+  const vg=g.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.75); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(0,0,0,.45)'); g.fillStyle=vg; g.fillRect(0,0,W,H);
+  const i=cam.i;
+  if(i===0){ drawPetals(t,1);
+    bigText('TẾT ĐẾN RỒI 🧧',t,0.3,330,{size:100,tilt:-3});
+    bigText('LAU NHÀ KIỂU NÀY NÈ!',t,0.9,470,{size:78,fill:'#fff',stroke:'#d10032'});
+  }
+  if(i===1){ drawPetals(t,0.35);
+    bigText('ĐẦU XOAY 360°',t,S[1]+0.2,300,{size:96});
+    bigText('Luồn gầm tủ, gầm sofa',t,S[1]+0.7,430,{size:62,fill:'#fff',stroke:'#0057b8'});
+    badge360(t,S[1]+1.4,W-190,700);
+  }
+  if(i===2){
+    drawDrops(t,S[2]);
+    bigText('KHÔNG ĐỤNG TAY 🙅‍♀️',t,S[2]+0.15,300,{size:88});
+    bigText('VẮT KHÔ CONG 💧',t,S[2]+0.8,440,{size:96,fill:'#7fd3ff',stroke:'#003a80'});
+  }
+  if(i===3){
+    drawPetals(t,0.6); drawSparkles(t,S[3],14);
+    bigText('SÀN BÓNG LOÁNG ✨',t,S[3]+0.2,300,{size:92});
+    bigText('ĐÓN TẾT THÔI!',t,S[3]+0.7,430,{size:84,fill:'#fff',stroke:'#d10032'});
+    cta(t,S[3]+1.6);
+  }
+  for(const at of S.slice(1,4)) flash(t,at);
+  // subtitles (voice)
+  subtitle('Tết đến nơi rồi, nhà rộng thế này\nmà lau vẫn nhẹ tênh!',t,VOICE_AT[0],S[1]);
+  subtitle('Đầu xoay 360°, luồn gầm tủ\ngầm sofa dễ ợt',t,VOICE_AT[1],S[2]);
+  subtitle('Kéo nhẹ một cái là\nbông lau khô cong',t,VOICE_AT[2],S[3]);
+  subtitle('Link ở giỏ hàng nha mọi người!',t,VOICE_AT[3]+2.2,DUR-0.2);
+  // progress bar
+  g.fillStyle='#ff2e55'; g.fillRect(0,H-10,W*t/DUR,10);
+}
+
+// ---------- audio ----------
+let ac,master,musicBus,voiceBus,dest;
+async function loadBuf(url){const r=await fetch(url); return ac.decodeAudioData(await r.arrayBuffer());}
+function noiseBuf(){const b=ac.createBuffer(1,ac.sampleRate*1,ac.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return b;}
+function scheduleMusic(t0){
+  const bpm=124, beat=60/bpm, nb=Math.ceil(DUR/beat)+2, nz=noiseBuf();
+  // pentatonic Tết-ish melody (C D E G A)
+  const mel=[72,74,76,79,76,74,72,69, 72,74,76,79,81,79,76,74, 79,81,79,76,74,76,72,74, 76,79,76,74,72,69,72,0];
+  const bass=[48,48,45,45,43,43,45,45];
+  const hz=m=>440*Math.pow(2,(m-69)/12);
+  for(let b=0;b<nb;b++){
+    const t=t0+b*beat;
+    // kick
+    const o=ac.createOscillator(),gg=ac.createGain(); o.frequency.setValueAtTime(140,t); o.frequency.exponentialRampToValueAtTime(45,t+0.15);
+    gg.gain.setValueAtTime(0.9,t); gg.gain.exponentialRampToValueAtTime(0.001,t+0.25); o.connect(gg).connect(musicBus); o.start(t); o.stop(t+0.3);
+    // hats on off-beats
+    const n=ac.createBufferSource(); n.buffer=nz; const hp=ac.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=7000; const hg=ac.createGain();
+    hg.gain.setValueAtTime(0.18,t+beat/2); hg.gain.exponentialRampToValueAtTime(0.001,t+beat/2+0.06); n.connect(hp).connect(hg).connect(musicBus); n.start(t+beat/2); n.stop(t+beat/2+0.08);
+    // clap on 2 & 4
+    if(b%2===1){const c=ac.createBufferSource(); c.buffer=nz; const bp=ac.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=1800; const cg=ac.createGain();
+      cg.gain.setValueAtTime(0.35,t); cg.gain.exponentialRampToValueAtTime(0.001,t+0.15); c.connect(bp).connect(cg).connect(musicBus); c.start(t); c.stop(t+0.2);}
+    // bass
+    const bo=ac.createOscillator(),bg=ac.createGain(); bo.type='triangle'; bo.frequency.value=hz(bass[Math.floor(b/2)%8]);
+    bg.gain.setValueAtTime(0.32,t); bg.gain.exponentialRampToValueAtTime(0.001,t+beat*0.9); bo.connect(bg).connect(musicBus); bo.start(t); bo.stop(t+beat);
+    // melody (8th notes) – plucky
+    for(let h=0;h<2;h++){const m=mel[(b*2+h)%mel.length]; if(!m) continue; const tt=t+h*beat/2;
+      const po=ac.createOscillator(),pg=ac.createGain(); po.type='square'; po.frequency.value=hz(m);
+      const lp=ac.createBiquadFilter(); lp.type='lowpass'; lp.frequency.value=2600;
+      pg.gain.setValueAtTime(0.07,tt); pg.gain.exponentialRampToValueAtTime(0.001,tt+0.22); po.connect(lp).connect(pg).connect(musicBus); po.start(tt); po.stop(tt+0.25);}
+  }
+}
+function whoosh(t){const n=ac.createBufferSource(); n.buffer=noiseBuf(); const f=ac.createBiquadFilter(); f.type='bandpass'; f.Q.value=2;
+  f.frequency.setValueAtTime(400,t-0.35); f.frequency.exponentialRampToValueAtTime(5000,t); const gg=ac.createGain();
+  gg.gain.setValueAtTime(0.001,t-0.35); gg.gain.exponentialRampToValueAtTime(0.6,t-0.02); gg.gain.exponentialRampToValueAtTime(0.001,t+0.15);
+  n.connect(f).connect(gg).connect(master); n.start(t-0.35); n.stop(t+0.2);}
+function ding(t,f0=1568){[1,2.01,3.02].forEach((m,k)=>{const o=ac.createOscillator(),gg=ac.createGain(); o.frequency.value=f0*m;
+  gg.gain.setValueAtTime(0.25/(k+1),t); gg.gain.exponentialRampToValueAtTime(0.001,t+0.9); o.connect(gg).connect(master); o.start(t); o.stop(t+1);});}
+function splash(t){const n=ac.createBufferSource(); n.buffer=noiseBuf(); const f=ac.createBiquadFilter(); f.type='lowpass'; f.frequency.setValueAtTime(3000,t); f.frequency.exponentialRampToValueAtTime(300,t+0.8);
+  const gg=ac.createGain(); gg.gain.setValueAtTime(0.5,t); gg.gain.exponentialRampToValueAtTime(0.001,t+0.9); n.connect(f).connect(gg).connect(master); n.start(t); n.stop(t+1);}
+function pop(t){const o=ac.createOscillator(),gg=ac.createGain(); o.frequency.setValueAtTime(300,t); o.frequency.exponentialRampToValueAtTime(900,t+0.08);
+  gg.gain.setValueAtTime(0.4,t); gg.gain.exponentialRampToValueAtTime(0.001,t+0.12); o.connect(gg).connect(master); o.start(t); o.stop(t+0.15);}
+
+async function render(){
+  ac=new AudioContext({sampleRate:48000});
+  dest=ac.createMediaStreamDestination();
+  master=ac.createGain(); master.gain.value=0.9; master.connect(dest); master.connect(ac.destination);
+  musicBus=ac.createGain(); musicBus.gain.value=0.55; musicBus.connect(master);
+  voiceBus=ac.createGain(); voiceBus.gain.value=1.6; voiceBus.connect(master);
+  const voices=await Promise.all([1,2,3,4].map(k=>loadBuf('voice'+k+'.wav')));
+  window.voiceDur=voices.map(v=>v.duration);
+
+  const vstream=cv.captureStream(FPS);
+  const stream=new MediaStream([...vstream.getVideoTracks(),...dest.stream.getAudioTracks()]);
+  const types=['video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4;codecs=avc1,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'];
+  const mime=types.find(t=>MediaRecorder.isTypeSupported(t));
+  const rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:12e6,audioBitsPerSecond:192e3});
+  const chunks=[]; rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  const done=new Promise(r=>rec.onstop=r);
+
+  const t0=ac.currentTime+0.3;
+  scheduleMusic(t0);
+  VOICE_AT.forEach((at,k)=>{const s=ac.createBufferSource(); s.buffer=voices[k]; s.connect(voiceBus); s.start(t0+at);
+    // duck music under voice
+    musicBus.gain.setTargetAtTime(0.22,t0+at-0.1,0.05); musicBus.gain.setTargetAtTime(0.55,t0+at+voices[k].duration,0.15);});
+  S.slice(1,4).forEach(at=>whoosh(t0+at));
+  pop(t0+0.3); pop(t0+0.9); pop(t0+S[1]+0.2); pop(t0+S[1]+1.4); pop(t0+S[2]+0.15);
+  splash(t0+S[2]+0.6); ding(t0+S[3]+0.3); ding(t0+S[3]+0.6,2093); pop(t0+S[3]+1.6);
+  musicBus.gain.setTargetAtTime(0.0001,t0+DUR-0.6,0.2);
+
+  frame(0); rec.start(250);
+  await new Promise(r=>{const loop=()=>{const t=ac.currentTime-t0; frame(clamp(t,0,DUR)); st('Đang ghi '+Math.max(0,t).toFixed(1)+' / '+DUR+'s'); if(t<DUR+0.15) requestAnimationFrame(loop); else r();}; loop();});
+  rec.stop(); await done;
+  const blob=new Blob(chunks,{type:mime});
+  const ext=mime.startsWith('video/mp4')?'mp4':'webm';
+  st('Đang lưu… '+(blob.size/1e6).toFixed(1)+'MB '+mime);
+  const res=await fetch('/save?name=cay-lau-tu-vat-tiktok.'+ext,{method:'POST',body:blob});
+  st('XONG: '+await res.text()+' | '+mime);
+  window.result={mime,size:blob.size,ok:res.ok};
+}
+img.onload=()=>{frame(0); st('Sẵn sàng. Gọi render()'); window.ready=true;};
+</script>
+</body></html>
