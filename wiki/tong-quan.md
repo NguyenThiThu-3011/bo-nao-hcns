@@ -2,7 +2,7 @@
 tieu_de: "Tổng quan wiki — Dự án Chuyên gia HCNS"
 loai: tong-quan
 ngay_tao: 2026-12-03
-ngay_cap_nhat: 2026-12-04
+ngay_cap_nhat: 2026-12-14
 nguon:
   - raw/ho-so-nguyen-thi-thu-2026-12-03.md
   - raw/bo-luat-lao-dong-2019.doc
@@ -29,6 +29,7 @@ nguon:
   - raw/luat-atvsld-2015-vbhn-14-2024-phan-2.pdf
   - raw/nghi-dinh-08-2022-nd-cp-vbhn-49-2026.pdf
   - raw/giay-phep-moi-truong-piusys-2023.pdf
+  - raw/youtube/2026-12-14-video-thay-doi-dang-ky-kinh-doanh-online.md
 tags: [tong-quan, hcns]
 ---
 # Tổng quan wiki — Dự án Chuyên gia HCNS
@@ -36,21 +37,22 @@ tags: [tong-quan, hcns]
 > Đây là "Bộ não thứ hai" của chị **Nguyễn Thị Thu** cho dự án **Chuyên gia HCNS** (Hành chính – Nhân sự): một wiki tri thức bền vững, liên kết chéo, được Claude biên dịch và cập nhật dần từ các nguồn thô.
 
 ## Wiki này nói về gì
-Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS ở doanh nghiệp FDI. Hiện có 2 mảng lớn:
+Tri thức chuyên môn hành chính – nhân sự cho trưởng phòng HCNS ở doanh nghiệp FDI. Hiện có 3 mảng lớn:
 - **Pháp luật lao động**: hợp đồng, chấm dứt hợp đồng, tiền lương (lương tối thiểu 2027), giờ làm, nội quy, kỷ luật, lao động nữ, đối thoại, báo cáo, **lao động nước ngoài (NĐ 219/2025)**, **mức phạt (NĐ 283/2026)**.
 - **EHS** (Environment – Health – Safety: môi trường, sức khỏe, an toàn): **hóa chất**, **PCCC**, **ATVSLĐ**, **môi trường**.
+- **Pháp lý doanh nghiệp**: thay đổi đăng ký kinh doanh qua mạng (công ty, hộ kinh doanh) — [[thay-doi-dang-ky-kinh-doanh-online]].
 
 ## Hiện trạng
 | Chỉ số | Giá trị |
 |---|---|
-| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) + **4 lời thoại video YouTube** trong `raw/youtube/` + **2 trang web** trong `raw/web/` (04/12/2026) + **2 skill làm video** trong `.claude/skills/` (05/12/2026) |
-| Số nguồn đã nạp | 35 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
+| Số nguồn trong `raw/` | **27 file** (1 hồ sơ + 7 văn bản lao động + 8 hóa chất + 5 PCCC + 2 file Luật ATVSLĐ + 1 môi trường + 2 hồ sơ môi trường của công ty) + **5 file video YouTube** trong `raw/youtube/` (4 ngày 04/12, 1 file ghi chép 6 video thay đổi đăng ký kinh doanh ngày 14/12) + **2 trang web** trong `raw/web/` (04/12/2026) + **2 skill làm video** trong `.claude/skills/` (05/12/2026) |
+| Số nguồn đã nạp | 36 (NĐ 69/2026 và 347/2026 tóm tắt trong trang NĐ 105, 106; Luật ATVSLĐ 2 file chung 1 trang) |
 | Trang thực thể | 3 |
-| Trang khái niệm | 19 |
-| Trang tóm tắt nguồn | 31 |
+| Trang khái niệm | 20 |
+| Trang tóm tắt nguồn | 32 |
 | Trang so sánh | 1 |
 | Trang tổng hợp | 2 |
-| Cập nhật lần cuối | 2026-12-04 |
+| Cập nhật lần cuối | 2026-12-14 |
 
 ## Hệ thống văn bản đã nạp
 | Văn bản | Vai trò | Hiệu lực |

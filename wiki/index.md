@@ -2,7 +2,7 @@
 tieu_de: "Mục lục wiki"
 loai: tong-quan
 ngay_tao: 2026-12-03
-ngay_cap_nhat: 2026-12-04
+ngay_cap_nhat: 2026-12-14
 nguon: []
 tags: [muc-luc]
 ---
@@ -36,6 +36,7 @@ tags: [muc-luc]
 - [[lam-video-ai-ban-hang-khong-lo-mat]] — 🎬 Quy trình 5 bước làm video affiliate bằng AI (ảnh trước, video sau, ghép CapCut) + câu lệnh mẫu cho kênh decor của Thu.
 - [[tieng-han-bao-cao-cong-viec]] — 🇰🇷 Khung 6 bước báo cáo sếp bằng tiếng Hàn, câu mẫu, bản đổi sang việc HCNS.
 - [[dung-ai-lam-bao-cao-excel]] — 📊 4 kiểu câu lệnh nhờ AI dựng báo cáo Excel (dựng bảng, nếu… thì…, tìm rủi ro, dữ liệu thô → tổng hợp).
+- [[thay-doi-dang-ky-kinh-doanh-online]] — 🏢 Tự nộp hồ sơ thay đổi đăng ký kinh doanh qua mạng (công ty + hộ kinh doanh): 6 bước, bộ hồ sơ theo loại hình, hạn 10 ngày, mức phạt NĐ 288/2026, sửa khi bị trả. Đã đóng gói thành skill `thay-doi-dang-ky-kinh-doanh`.
 
 ## Tóm tắt nguồn
 - [[ho-so-nguyen-thi-thu-2026-12-03]] — Tóm tắt hồ sơ tự phỏng vấn của chị Thu ngày 03/12/2026.
@@ -70,6 +71,7 @@ tags: [muc-luc]
 - [[2026-12-04-thinkview-claude-trong-excel]] — ▶️ Video YouTube (ThinkView, 3/2026): Claude trong Excel lập kế hoạch, chạy kịch bản, tạo dashboard.
 - [[skill-lam-video-viral]] — 🧰 Skill làm video bán hàng TikTok 9:16: chọn ngách, kịch bản 15–30 giây, giọng đọc, dựng, đăng (cài ở .claude/skills/).
 - [[skill-video-tu-dong]] — 🧰 Skill video kiến thức 16:9 bằng 2 lệnh `chude` và `video` (cài ở .claude/skills/).
+- [[2026-12-14-video-thay-doi-dang-ky-kinh-doanh-online]] — ▶️ 6 video YouTube (2022–2026): đổi trụ sở, giám đốc, địa chỉ sau sáp nhập, hộ kinh doanh, sửa đổi bổ sung hồ sơ; kèm tra cứu luật mới.
 
 ## So sánh
 - [[so-sanh-nghi-dinh-05-2015-va-145-2020]] — Bảng các điểm thay đổi giữa quy định cũ và hiện hành, kèm checklist rà soát văn bản nội bộ.

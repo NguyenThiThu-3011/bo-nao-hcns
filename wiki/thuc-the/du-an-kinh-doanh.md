@@ -2,7 +2,7 @@
 tieu_de: "Dự án kinh doanh phụ của chị Thu — kênh bán hàng tiếp thị liên kết"
 loai: thuc-the
 ngay_tao: 2026-12-04
-ngay_cap_nhat: 2026-12-04
+ngay_cap_nhat: 2026-12-14
 nguon:
   - raw/nhan-xet-trang-cara-2026-12-04.md
 tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
@@ -39,4 +39,5 @@ tags: [du-an, kinh-doanh, tiktok, facebook, tiep-thi-lien-ket]
 Nạp từng cái bằng câu: **"Nạp nguồn [tên file]"**.
 
 ## Liên quan
+- [[thay-doi-dang-ky-kinh-doanh-online]] — nếu sau này lập hộ kinh doanh cho kênh bán hàng: cách cập nhật ngành nghề, địa chỉ qua mạng.
 - [[nguyen-thi-thu]] · [[ke-hoach-kenh-ban-hang]] · [[ky-nang-dung-video-voi-claude]] · [[lam-video-ai-ban-hang-khong-lo-mat]] · [[nhan-xet-trang-cara-2026-12-04]]

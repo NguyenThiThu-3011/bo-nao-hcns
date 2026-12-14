@@ -201,3 +201,11 @@ tags: [nhat-ky]
 ## [2026-12-05] ingest | 2 skill làm video: lam-video-viral, video-tu-dong
 - Cài vào `.claude/skills/` (sửa .gitignore để lưu thư mục skills lên kho; mọi phiên tự nạp). Đã soát mã: chỉ chạy localhost, không gửi dữ liệu ra ngoài.
 - Tạo [[skill-lam-video-viral]], [[skill-video-tu-dong]]; cập nhật [[index]], [[tong-quan]], [[ke-hoach-kenh-ban-hang]], [[ky-nang-dung-video-voi-claude]].
+
+## [2026-12-14] ingest | 6 video YouTube dạy thay đổi thông tin đăng ký kinh doanh qua mạng
+- Thu gửi link trang tìm kiếm YouTube, yêu cầu học kỹ năng thay đổi đăng ký kinh doanh, tìm thêm video và tổng hợp thành skill.
+- Claude xem 6 video (PKT Studio, Lê Khánh, Hỗ trợ ĐKDN, Văn Đình Giáp ×2, Đăng ký kinh doanh Online) qua "Hiện bản chép lời"; ghi chép rút gọn theo mốc thời gian (không chép nguyên văn) vào raw/youtube/2026-12-14-video-thay-doi-dang-ky-kinh-doanh-online.md, kèm phụ lục tra cứu luật trên web (NĐ 168/2025, NĐ 296/2026, NĐ 288/2026, TT 47/2019, TT 64/2025).
+- Tạo: [[2026-12-14-video-thay-doi-dang-ky-kinh-doanh-online]] (tóm tắt nguồn), [[thay-doi-dang-ky-kinh-doanh-online]] (khái niệm).
+- Sửa: [[index]], [[tong-quan]] (thêm mảng Pháp lý doanh nghiệp), [[du-an-kinh-doanh]] (liên kết).
+- Tạo skill mới `thay-doi-dang-ky-kinh-doanh`: lưu trong kho ở .claude/skills/thay-doi-dang-ky-kinh-doanh/SKILL.md (mọi máy tự nạp) và bản cài trên máy ở ~/.claude/skills/.
+- Lưu ý: video cũ dẫn NĐ 01/2021 (đã hết hiệu lực); chưa xác minh được Điều 100 NĐ 168/2025 (hộ kinh doanh) và số hiệu mẫu Thông tư 68/2025. Nạp hàng loạt theo yêu cầu, không dừng trao đổi.
