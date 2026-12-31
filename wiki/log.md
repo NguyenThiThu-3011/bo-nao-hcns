@@ -219,3 +219,6 @@ tags: [nhat-ky]
 ## [2026-12-31] produce | Cập nhật báo cáo sử dụng và nhu cầu tuyển dụng lao động năm 2027
 - Thu xác nhận: tuyển kế toán trưởng, thay thế người nghỉ (tăng quy mô 0, thay thế 1); người lao động nước ngoài thuộc diện di chuyển nội bộ doanh nghiệp.
 - Còn mở: mẫu chỉ đếm người có hợp đồng lao động còn hiệu lực; cần hỏi Phòng Việc làm có tính người di chuyển nội bộ vào tổng 14 không.
+
+## [2026-12-31] produce | Bản in báo cáo lao động 2027 (Word và PDF)
+- production/2026-12-31-bao-cao-su-dung-va-tuyen-dung-lao-dong-2027.docx và .pdf: bỏ tô vàng, chừa dòng chấm cho số báo cáo, ngày, điện thoại, email. Giữ 14 lao động, 1 người nước ngoài di chuyển nội bộ.
