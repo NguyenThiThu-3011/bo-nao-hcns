@@ -209,3 +209,9 @@ tags: [nhat-ky]
 - Sửa: [[index]], [[tong-quan]] (thêm mảng Pháp lý doanh nghiệp), [[du-an-kinh-doanh]] (liên kết).
 - Tạo skill mới `thay-doi-dang-ky-kinh-doanh`: lưu trong kho ở .claude/skills/thay-doi-dang-ky-kinh-doanh/SKILL.md (mọi máy tự nạp) và bản cài trên máy ở ~/.claude/skills/.
 - Lưu ý: video cũ dẫn NĐ 01/2021 (đã hết hiệu lực); chưa xác minh được Điều 100 NĐ 168/2025 (hộ kinh doanh) và số hiệu mẫu Thông tư 68/2025. Nạp hàng loạt theo yêu cầu, không dừng trao đổi.
+
+## [2026-12-31] produce | Báo cáo tình hình sử dụng và nhu cầu tuyển dụng lao động năm 2027
+- production/2026-12-31-bao-cao-su-dung-va-tuyen-dung-lao-dong-2027.docx, theo Phụ lục I Công văn 8599/SNV-VL ngày 30/12/2026 của Sở Nội vụ thành phố Bắc Ninh. Hạn gửi: trước 10/01/2027.
+- Số liệu Thu cung cấp: 14 lao động, 7 ngoại tỉnh, 1 người nước ngoài; tuyển 1 người trình độ đại học trong quý I/2027.
+- Mã số doanh nghiệp, địa chỉ, ngành nghề lấy từ raw/giay-phep-moi-truong-piusys-2023.pdf (tr. 1) và raw/bao-cao-de-xuat-gpmt-piusys-2023.pdf (tr. 1).
+- Chỗ tô vàng chờ Thu xác nhận: số báo cáo, ngày, điện thoại, email, người khuyết tật, lao động thuê lại, tăng quy mô hay thay thế, tên vị trí, mục 4 và 5. Công văn chưa nạp vào raw/.
