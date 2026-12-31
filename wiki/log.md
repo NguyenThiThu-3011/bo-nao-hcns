@@ -215,3 +215,7 @@ tags: [nhat-ky]
 - Số liệu Thu cung cấp: 14 lao động, 7 ngoại tỉnh, 1 người nước ngoài; tuyển 1 người trình độ đại học trong quý I/2027.
 - Mã số doanh nghiệp, địa chỉ, ngành nghề lấy từ raw/giay-phep-moi-truong-piusys-2023.pdf (tr. 1) và raw/bao-cao-de-xuat-gpmt-piusys-2023.pdf (tr. 1).
 - Chỗ tô vàng chờ Thu xác nhận: số báo cáo, ngày, điện thoại, email, người khuyết tật, lao động thuê lại, tăng quy mô hay thay thế, tên vị trí, mục 4 và 5. Công văn chưa nạp vào raw/.
+
+## [2026-12-31] produce | Cập nhật báo cáo sử dụng và nhu cầu tuyển dụng lao động năm 2027
+- Thu xác nhận: tuyển kế toán trưởng, thay thế người nghỉ (tăng quy mô 0, thay thế 1); người lao động nước ngoài thuộc diện di chuyển nội bộ doanh nghiệp.
+- Còn mở: mẫu chỉ đếm người có hợp đồng lao động còn hiệu lực; cần hỏi Phòng Việc làm có tính người di chuyển nội bộ vào tổng 14 không.
